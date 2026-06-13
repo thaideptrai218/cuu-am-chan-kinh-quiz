@@ -1418,6 +1418,7 @@ function jumpToWrongPool(ids){
   state.reviewIds=new Set(ids);
   state.onlyMarked=false; state.onlyWrong=false; state.shuffle=false; state.smart=true;
   syncChips();
+  buildPool();          // build the transient review pool before showing Quiz
   setMode("quiz");
 }
 
@@ -1458,7 +1459,10 @@ function setMode(m){
   else if(m==="exam"){
     if(!exam.active){ $("#examSetup").classList.remove("hidden"); $("#examRun").classList.add("hidden"); $("#examResult").classList.add("hidden"); }
   }
-  else { buildPool(); render(); }
+  // Study modes keep the EXISTING pool & position across tab switches — just
+  // re-render. The pool is (re)built only when scope actually changes: at init,
+  // on filter/chapter change (refresh), on review-jump, and on session restore.
+  else { if(!state.pool.length && !state.reviewIds) buildPool(); render(); }
   saveSession();   // remember the chosen mode (exam is intentionally NOT persisted by saveSession)
 }
 
@@ -1571,8 +1575,9 @@ function restoreSession(){
     setMode("search");          // builds the search view; focuses input
     return;
   }
-  // quiz | flash — switch mode (rebuilds pool for the restored chapter), then
+  // quiz | flash — rebuild the pool for the restored chapter, switch mode, then
   // seek to the saved question id within the current pool order.
+  buildPool();
   setMode(s.mode);
   if(s.qid!=null){
     const pos=state.pool.findIndex(q=>q.id===s.qid);
