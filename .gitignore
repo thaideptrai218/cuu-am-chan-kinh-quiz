@@ -1,0 +1,11 @@
+# Verification artifacts (local browser screenshots)
+.verify/
+
+# Node / tooling
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

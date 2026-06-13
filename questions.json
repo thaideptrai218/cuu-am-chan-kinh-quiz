@@ -1,0 +1,4678 @@
+[
+ {
+  "id": 1,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 1,
+  "stem": "Triết học ra đời do đâu?",
+  "options": [
+   "Do ý muốn chủ quan của con người",
+   "Do lý tính thế giới quy định.",
+   "Do nhu cầu của thực tiễn.",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 2,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 2,
+  "stem": "Triết học ra đời khi nào?",
+  "options": [
+   "Ngay khi xuất hiện con người.",
+   "Khi khoa học xuất hiện.",
+   "Khi tư duy của con người đạt trình độ cao có khả năng trừu tượng hoá, khái quát hoá, rút ra cái chung qua vô vàn sự kiện riêng lẻ.",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 3,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 3,
+  "stem": "Tìm câu trả lời đúng nhất cho câu hỏi: triết học là gì?",
+  "options": [
+   "Là môn khoa học nghiên cứu về thế giới.",
+   "Là môn khoa học nghiên cứu về tư duy.",
+   "Là môn khoa học nghiên cứu về những quy luật chung nhất của tự nhiên, xã hội và tư duy.",
+   "Cả a, b và c."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 4,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 4,
+  "stem": "Đâu là định nghĩa đầy đủ và hợp lý nhất về triết học?",
+  "options": [
+   "Triết học là hệ thống tri thức của con người về thế giới",
+   "Triết học là tri thức lý luận của con người.",
+   "Triết học là hệ thống tri thức lý luận của con người về thế giới, về vị trí, vai trò của con người trong thế giới ấy.",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 5,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 5,
+  "stem": "Nhận định nào dưới đây là không đúng?",
+  "options": [
+   "Tự nhiên là đối tượng nghiên cứu của triết học.",
+   "Tự nhiên không phải là đối tượng nghiên cứu của triết học.",
+   "Tự nhiên là đối tượng nghiên cứu của khoa học tự nhiên và của triết học.",
+   "Cả a, b và c."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 6,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 6,
+  "stem": "Đâu là định nghĩa đúng về vấn đề cơ bản của triết học?",
+  "options": [
+   "Vấn đề cơ bản của triết học là vấn đề vật chất là gì, nó tồn tại như thế nào.",
+   "Vấn đề cơ bản của triết học là vấn đề ý thức là gì, nó có nguồn gốc từ đâu.",
+   "Vấn đề cơ bản của triết học là vấn đề quan hệ giữa tư duy và tồn tại, giữa ý thức và vật chất.",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 7,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 7,
+  "stem": "Trong các câu nói sau đây đâu là cách diễn đạt mặt thứ nhất của vấn đề cơ bản của triết học?",
+  "options": [
+   "Cảm giác của con người là hình ảnh chân thực, sinh động về sự vật.",
+   "Khái niệm và cảm",
+   "Giữa vật chất và ý thức cái nào có trước, cái nào có sau? cái nào quyết định cái nào?",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 8,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 8,
+  "stem": "Trong các câu sau, đâu là cách diễn đạt về mặt thứ hai của vấn đề cơ bản của triết học?",
+  "options": [
+   "Thế giới vật chất tồn tại khách quan độc lập với ý thức, quyết định sự tồn tại của ý thức.",
+   "Các sự vật trong thế giới liên hệ với nhau và luôn vận động phát triển.",
+   "Con người có thể nhận thức được thế giới hay không?",
+   "Nhận thức cảm tính có những hình thức cơ bản là cảm giác, tri giác, và biểu tượng."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 9,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 9,
+  "stem": "Chủ nghĩa duy tâm chủ quan là ?",
+  "options": [
+   "Thừa nhận vật chất tồn tại độc lập.",
+   "Thừa nhận thực thể tinh thần tồn tại độc lập và quy định sự tồn tại của vật chất.",
+   "Cho rằng cảm giác và ý thức của con người là cái có trước và tồn tại sẵn có trong con người, mọi sự vật hay thế giới vật chất chỉ là kết quả của sự phức hợp của cảm giác mà thôi.",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 10,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 10,
+  "stem": "Vị mặn của muối là do cảm giác của con người quy định. Luận điểm đó thuộc quan điểm của trào lưu triết học nào?",
+  "options": [
+   "CNDVSH",
+   "CNDVBC",
+   "CNDT chủ quan",
+   "CNDT khách quan"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 11,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 11,
+  "stem": "Không thể khẳng định một vật tồn tại khi không cảm nhận được nó. Đó là quan điểm của:",
+  "options": [
+   "CNDV SH",
+   "CNDVBC",
+   "CNDT khách quan",
+   "CNDT chủ quan"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 12,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 12,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy vật",
+  "options": [
+   "Vật chất là tính thứ nhất, ý thức là tính thứ hai",
+   "Vật chất có trước, ý thức có sau, vật chất quyết định ý thức",
+   "Ý thức tồn tại độc lập, không phụ thuộc vào vật chất",
+   "Phương án a và b."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 13,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 13,
+  "stem": "Chủ nghĩa duy vật có những hình thức cơ bản nào?",
+  "options": [
+   "Chủ nghĩa duy vật ngây thơ, chất phác",
+   "Chủ nghĩa duy vật siêu hình, máy móc",
+   "Chủ nghĩa duy vật biện chứng",
+   "Cả a, b và c."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 14,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 14,
+  "stem": "Triết học nào dưới đây thuộc các hình thức cơ bản của chủ nghĩa duy vật.",
+  "options": [
+   "Chủ nghĩa duy vật siêu hình",
+   "Chủ nghĩa duy vật tầm thường",
+   "Chủ nghĩa duy vật biện chứng",
+   "Phương án a và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 15,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 15,
+  "stem": "Trường phái triết học nào cho ý thức là tính thứ nhất quyết định sự tồn tại của vật chất?",
+  "options": [
+   "CNDT chủ quan",
+   "CNDT khách quan",
+   "CNDV",
+   "Phương án a và b"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 16,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 16,
+  "stem": "Đâu là triết học nhất nguyên?",
+  "options": [
+   "Vật chất là tính thứ nhất, quyết định sự tồn tại của ý thức.",
+   "Vật chất và ý thức song song tồn tại, không cái nào quyết định cái nào.",
+   "Ý thức là tính thứ nhất, quyết định sự tồn tại của vật chất.",
+   "a và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 17,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 17,
+  "stem": "Vấn đề cơ bản của triết học là vấn đề nào?",
+  "options": [
+   "Vấn đề quan hệ giữa tư duy và tồn tại.",
+   "Vấn đề quan hệ giữa tự nhiên và xã hội",
+   "Vấn đề quan hệ giữa con người và môi trường tự nhiên",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 18,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 18,
+  "stem": "Tại sao vấn đề quan hệ giữa tư duy và tồn tại là vấn đề cơ bản của triết học?",
+  "options": [
+   "Vì nó là nền tảng và điểm xuất phát để giải quyết các vấn đề triết học khác.",
+   "Vì Các nhà triết học quy ước với nhau như vậy.",
+   "Vì đó là vấn đề xuất hiện ngay khi triết học ra đời.",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 19,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 19,
+  "stem": "Có mấy vấn đề cơ bản của triết học?",
+  "options": [
+   "Một",
+   "Hai",
+   "Ba",
+   "Bốn"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 20,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 20,
+  "stem": "Vấn đề cơ bản của triết học gồm mấy mặt?",
+  "options": [
+   "Ba mặt, đó là: 1) vật chất là gì; 2) ý thức là gì; 3) khả năng nhận thức của con người như thế nào.",
+   "Hai mặt, đó là: 1) vật chất quyết định ý thức, hay ngược lai; 2) khả năng nhận thức của con người.",
+   "Hai mặt. Đó là 1) Vật chất là gì; 2) ý thức là gì.",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 21,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 21,
+  "stem": "Trong các nhận định sau đâu là triết học nhị nguyên",
+  "options": [
+   "Vật chất và ý thức song song tồn tại, không cái nào quyết định cái nào.",
+   "Vật chất tồn tại khách quan, quyết định ý thức.",
+   "Ý thức tồn tại khách quan, quyết định sự tồn tại của vật chất.",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 22,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 22,
+  "stem": "Đâu là đặc điểm của chủ nghĩa duy vật chất phác",
+  "options": [
+   "Đồng nhất vật chất với một số dạng vật chất cụ thể.",
+   "Viện đến thần linh thượng đế để giải thích thế giới.",
+   "Những kết luận dựa trên quan sát trực tiếp, cảm tính chưa có cơ sở khoa học nên còn rất ngây thơ, chất phác.",
+   "Phương án a và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 23,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 23,
+  "stem": "Cho rằng giới tự nhiên và xã hội tồn tại hoàn toàn độc lập với nhau, không quan hệ gì với nhau. Đó là quan điểm của triết học nào.",
+  "options": [
+   "CNDVBC",
+   "CNDT chủ quan",
+   "CNDT khách quan",
+   "CNDV siêu hình"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 24,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 24,
+  "stem": "Chủ nghĩa duy vật biện chứng xem xét thế giới như thế nào?",
+  "options": [
+   "Như một cỗ máy khổng lồ, các bộ phận của nó tách rời nhau.",
+   "Như một dòng sông trôi đi liên tục, các bộ phận đều đồng nhất với nhau",
+   "Thế giới vừa đa dạng vừa thống nhất biện chứng với nhau. Thế giới thống nhất ở tính vật chất của nó",
+   "Thế giới vừa đa dạng, vừa thống nhất. Thế giới thống nhất ở tính tồn tại của nó."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 25,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 25,
+  "stem": "Trong những nhận định sau, đâu là quan điểm của chủ nghĩa duy tâm khách quan?",
+  "options": [
+   "Ý niệm về cái nhà tồn tại độc lập, có trước cái nhà cụ thể và quyết định sự tồn tại của cái nhà cụ thể.",
+   "Cái nhà tồn tại là do con người cảm nhận được",
+   "Sự tồn tại của cái nhà cụ thể là do sự kết hợp các yếu tố vật chất quy định, không phải do ý niệm hay do cảm giác của con người quyết định.",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 26,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 26,
+  "stem": "Chủ nghĩa duy tâm có mấy loại?",
+  "options": [
+   "Hai loại",
+   "Ba loại",
+   "Bốn loại",
+   "Một loại"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 27,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 27,
+  "stem": "Các loại chủ nghĩa duy tâm giống nhau ở chỗ nào?",
+  "options": [
+   "Phủ nhận sự tồn tại khách quan của vật chất",
+   "Phủ nhận sự tồn tại độc lập của ý thức.",
+   "Thừa nhận tính thứ nhất của ý thức, thừa nhận ý thức tinh thần sáng tạo ra thế giới vật chất",
+   "Phương án a và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 28,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 28,
+  "stem": "Đâu là phương pháp biện chứng",
+  "options": [
+   "Xem xét sự vật trong trạng thái cô lập, tách rời.",
+   "Xem xét sự vật trong sự liên hệ tác động qua lại lẫn nhau",
+   "Xem xét sự vật trong trạng thái tĩnh tại, không vận động",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 29,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 29,
+  "stem": "Đâu là phương pháp siêu hình",
+  "options": [
+   "Xem xét sự vật trong trạng thái cô lập, tách rời.",
+   "Xem xét sự vật trong sự liên hệ tác động qua lại lẫn nhau",
+   "Xem xét sự vật trong trạng thái tĩnh tại, không vận động",
+   "a và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 30,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 30,
+  "stem": "Đâu là các hình thức cơ bản của phép biện chứng?",
+  "options": [
+   "Phép biện chứng tự phát thời kỳ cổ đại",
+   "Phép siêu hình",
+   "Phép biện chứng duy tâm",
+   "a và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 31,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 31,
+  "stem": "Đâu là các hình thức cơ bản của phép biện chứng?",
+  "options": [
+   "Phép biện chứng tự phát thời kỳ cổ đại",
+   "Phép biện chứng duy tâm",
+   "Phép biện chứng duy vật",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 32,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 32,
+  "stem": "Trường phái triết học nào thời kỳ cổ đại nêu ra thuyết nguyên tử?",
+  "options": [
+   "CNDV",
+   "CNDT",
+   "Thuyết nhị nguyên",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 33,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 33,
+  "stem": "Câu nói: không thể tắm hai lần trong cùng một dòng sông, là của nhà triết học nào?",
+  "options": [
+   "Xôcrát",
+   "Platon",
+   "Hêraclít",
+   "Đêmôcrít"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 34,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 34,
+  "stem": "Sắp xếp các hình thức thế giới quan như thế nào là đúng theo thứ tự thời gian xuất hiện từ sớm đến muộn",
+  "options": [
+   "Huyền thoại - triết học - tôn giáo",
+   "Triết học - tôn giáo - huyền thoại.",
+   "Huyền thoại - tôn giáo - triết học",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 35,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 35,
+  "stem": "Trường phái triết học nào cho rằng nước là cơ sở tồn tại của các sự vật trong thế giới",
+  "options": [
+   "CNDV biện chứng",
+   "CNDV siêu hình",
+   "CNDV chất phác",
+   "CNDT khách quan"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 36,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 36,
+  "stem": "Trường phái triết học nào dưới đây thừa nhận tính thống nhất của thế giới?",
+  "options": [
+   "Trường phái nhất nguyên luận.",
+   "Trường phái nhị nguyên luận.",
+   "Thuyết bất khả tri.",
+   "Cả ba trường phái trên."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 37,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 37,
+  "stem": "Trường phái triết học nào thừa nhận thế giới thống nhất ở yếu tố tinh thần?",
+  "options": [
+   "Chủ nghĩa duy vật.",
+   "Chủ nghĩa duy tâm.",
+   "Thuyết bất khả tri.",
+   "Cả ba trường phái trên."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 38,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 38,
+  "stem": "Chủ nghĩa duy vật biện chứng quan niệm thế nào về tính thống nhất của thế giới?",
+  "options": [
+   "Tính thống nhất của thế giới là sự tồn tại của nó.",
+   "Tính thống nhất của thế giới là yếu tố tinh thần.",
+   "Tính thống nhất thực sự của thế giới là ở tính vật chất của nó, điều này được chứng minh bằng sự phát triển lâu dài của triết học và khoa học tự nhiên.",
+   "Nhờ có sự phát triển của ý niệm tuyệt đối mà thế giới có sự thống nhất."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 39,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 39,
+  "stem": "Tính thống nhất vật chất của thế giới được thể hiện ở đặc điểm nào sau đây?",
+  "options": [
+   "Chỉ có một thế giới duy nhất và thống nhất là thế giới vật chất",
+   "Thế giới vật chất biểu hiện qua nhiều dạng khác nhau và giữa chúng có mối liên hệ với nhau",
+   "Thế giới vật chất tồn tại vĩnh viễn, vô hạn và vô tận, không sinh ra và không mất đi",
+   "Cả ba phương án trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 40,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 40,
+  "stem": "Quan niệm nào dưới đây mang tính chất siêu hình?",
+  "options": [
+   "Vật chất là nước",
+   "Vật chất là lửa",
+   "Vật chất là nguyên tử",
+   "Cả ba phương án trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 41,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 41,
+  "stem": "Vì sao nói quan niệm của các nhà triết học duy vật thời cổ đại mang tính trực quan, cảm tính?",
+  "options": [
+   "Vì họ đồng nhất vật chất với vật thể.",
+   "Vì họ sử dụng phương pháp quan sát trực tiếp và phỏng đoán",
+   "Vì họ không thừa nhận thế giới được tạo thành bởi yếu tố tinh thần, ý thức.",
+   "Cả ba phương án trên."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 42,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 42,
+  "stem": "Ưu điểm nổi bật trong quan niệm về thế giới của các nhà triết học duy vật thời cổ đại là gì?",
+  "options": [
+   "Họ giải thích thế giới bắt nguồn từ vật chất",
+   "Họ giải thích thế giới bắt nguồn từ ý niệm",
+   "Có quan niệm duy vật biện chứng về thế giới",
+   "Cả ba ý trên"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 43,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 43,
+  "stem": "Ưu điểm nổi bật trong quan niệm về thế giới của các nhà triết học duy vật thế kỷ XVII, XVIII là gì?",
+  "options": [
+   "Họ giải thích thế giới bắt nguồn từ vật chất.",
+   "Họ cho rằng nguyên tử là khởi nguyên của thế giới.",
+   "Có quan niệm duy vật biện chứng về thế giới.",
+   "Cả ba ý trên"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 44,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 44,
+  "stem": "Vì sao các nhà triết học duy vật thế kỷ XVII, XVIII lại rơi vào quan điểm siêu hình khi giải thích về khởi nguyên của thế giới?",
+  "options": [
+   "Vì bị ảnh hưởng bởi phương pháp nghiên cứu của khoa học tự nhiên thực nghiệm.",
+   "Vì bị ảnh hưởng bởi học thuyết nguyên tử thời cổ đại.",
+   "Vì họ cố gắng chống lại quan điểm của chủ nghĩa duy tâm.",
+   "Cả ba phương án trên."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 45,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 45,
+  "stem": "Quan niệm về phạm trù vật chất của các nhà triết học duy vật thế kỷ XVII, XVIII mang tính chất siêu hình vì họ:",
+  "options": [
+   "Đồng nhất vật chất với vật thể.",
+   "Coi vận động của vật chất là sự tăng lên thuần tuý về lượng.",
+   "Tách rời vật chất với vận động.",
+   "Cả ba phương án trên."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 46,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 46,
+  "stem": "Phát minh khoa học nào dưới đây chứng minh nguyên tử không phải là hạt nhỏ bé nhất?",
+  "options": [
+   "Định luật bảo toàn và chuyển hoá năng lượng.",
+   "Học thuyết tế bào.",
+   "Phát hiện ra điện tử.",
+   "Tìm ra tia X."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 47,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 47,
+  "stem": "Năm 1895, Rơnghen phát hiện ra tia X, điều này có ý nghĩa gì?",
+  "options": [
+   "Chứng minh nguyên tử là hạt nhỏ bé không phân chia được.",
+   "Chứng minh thế giới được tạo thành bởi những hạt vật chất vô cùng nhỏ bé.",
+   "Chứng minh thế giới còn được cấu tạo bởi sóng điện từ.",
+   "Chứng minh các dạng vật chất của thế giới có thể bị phân chia thành nhiều phần khác nhau."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 48,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 48,
+  "stem": "Những phát minh trong vật lý học cuối thế kỷ XIX, đầu thế kỷ XX có ý nghĩa gì đối với sự ra đời định nghĩa vật chất của Lênin?",
+  "options": [
+   "Chứng minh quan niệm của các nhà triết học duy vật trước Mác là chưa đúng đắn, chưa đầy đủ",
+   "Chứng minh vật lý học rơi vào cuộc khủng hoảng.",
+   "Tạo điều kiện để chủ nghĩa duy tâm công kích chủ nghĩa duy vật.",
+   "Cả ba phương án trên."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 49,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 49,
+  "stem": "Trong tác phẩm “Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán”, Lênin định nghĩa phạm trù vật chất với tư cách là một phạm trù triết học, điều đó có nghĩa gì?",
+  "options": [
+   "Vật chất là các dạng vật chất cụ thể của giới tự nhiên",
+   "Vật chất là một phạm trù rộng nhất, khái quát nhất",
+   "Vật chất là cái đối lập với ý thức",
+   "Cả ba phương án trên"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 50,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 50,
+  "stem": "Lênin sử dụng phương pháp nào để định nghĩa phạm trù vật chất?",
+  "options": [
+   "Phương pháp định nghĩa thông qua mặt đối lập",
+   "Phương pháp định nghĩa thông thường",
+   "Phương pháp so sánh",
+   "Cả ba phương pháp trên."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 51,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 51,
+  "stem": "Lênin sử dụng phạm trù nào sau đây để định nghĩa phạm trù vật chất?",
+  "options": [
+   "Giác quan.",
+   "Cảm giác (đại diện cho ý thức)",
+   "Nhận thức.",
+   "Cả ba phạm trù trên."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 52,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 52,
+  "stem": "Lênin nói: “Vật chất là thực tại khách quan” có nghĩa là gì?",
+  "options": [
+   "Vật chất là tất cả những gì tồn tại bên ngoài, độc lập với tư duy, ý thức của con người",
+   "Vật chất là nguyên tử và chân không",
+   "Vật chất là cái được phản ánh trong đầu óc con người",
+   "Vật chất là cái cảm giác được"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 53,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 53,
+  "stem": "yếu tố nào dưới đây là một biểu hiện của thế giới vật chất?",
+  "options": [
+   "Đạo đức của con người",
+   "Hình ảnh vật chất được tái hiện trong đầu óc con người.",
+   "Các quan hệ xã hội mang tính khách quan",
+   "Cả ba ý trên"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 54,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 54,
+  "stem": "Trong định nghĩa vật chất của Lênin, khi giải quyết mặt thứ nhất của vấn đề cơ bản của triết học, ông quan niệm thế nào?",
+  "options": [
+   "Vật chất được tạo ra bởi ý niệm tuyệt đối",
+   "Con người có thể nhận thức được thế giới",
+   "Vật chất được biểu hiện thông qua các dạng cụ thể và giữa chúng có mối liên hệ, tác động qua lại với nhau",
+   "Trong quan hệ với ý thức, vật chất là cái có trước và giữ vai trò quyết định đối với ý thức"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 55,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 55,
+  "stem": "Câu nào dưới đây thể hiện quan niệm cho rằng con người có khả năng nhận thức được thế giới?",
+  "options": [
+   "“Vật chất là phạm trù triết học”",
+   "“Vật chất là thực tại khách quan”",
+   "“Vật chất",
+   "“Vật chất .... được cảm giác của chúng ta chép lại, chụp lại, phản ánh và tồn tại không lệ thuộc vào cảm giác”"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 56,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 56,
+  "stem": "Yếu tố nào dưới đây không phải là vật chất?",
+  "options": [
+   "Những thông tin khoa học trên mạng Internet",
+   "Quan điểm của con người về CNXH",
+   "Quan hệ giữa các thành viên trong trường Đại học Bà Rịa Vũng Tàu được biểu hiện là tồn tại xã hội",
+   "Những bí ẩn của giới tự nhiên chưa được con người khám phá"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 57,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 57,
+  "stem": "Định nghĩa vật chất của Lênin có ý nghĩa gì?",
+  "options": [
+   "Khắc phục tính trực quan, siêu hình, máy móc trong quan niệm về vật chất của các nhà triết học duy vật trước Mác",
+   "Khắc phục cuộc khủng hoảng trong vật lý học cuối thế kỷ XIX, đầu thế kỷ XX",
+   "Phê phán, bác bỏ quan niệm của CNDT và thuyết bất khả tri trong việc giải quyết vấn đề cơ bản của triết học",
+   "Cả ba ý trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 58,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 58,
+  "stem": "Ăngghen cho rằng: vận động là “phương thức tồn tại của vật chất”, điều này có nghĩa là gì?",
+  "options": [
+   "Vận động và vật chất không tách rời nhau",
+   "Thế giới vật chất được biểu hiện thông qua quá trình vận động, phát triển của các dạng vật chất",
+   "Mọi sự vật, hiện tượng trong thế giới luôn vận động, biến đổi không ngừng",
+   "Cả ba phương án trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 59,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 59,
+  "stem": "Theo Ăng ghen, vận động được hiểu là gì?",
+  "options": [
+   "Vận động là sự di chuyển vị trí của sự vật trong không gian",
+   "Vận động là sự gia tăng số lượng các sự vật",
+   "Vận động hiểu theo nghĩa chung nhất bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ",
+   "Cả ba ý trên"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 60,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 60,
+  "stem": "Theo quan điểm của CNDVBC, các mệnh đề nào dưới đây là không đúng?",
+  "options": [
+   "Sự vật muốn vận động thì cần phải có một lực bên ngoài tác động vào nó",
+   "Vận động của vật chất biểu hiện rất đa dạng, phong phú, tuỳ vào kết cấu vật chất",
+   "Vận động của vật chất là vận động tự thân",
+   "Vận động và vật chất gắn liền với nhau"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 61,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 61,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nguyên nhân nào dẫn đến vận động của vật chất?",
+  "options": [
+   "Do mỗi sự vật, hiện tượng đều chứa đựng các mặt, các yếu tố cấu thành và giữa chúng có sự liên hệ, tác động qua lại với nhau",
+   "Do có một lực bên ngoài tác động vào các sự vật, hiện tượng đó.",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 62,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 62,
+  "stem": "Trong các hình thức vận động sau đây, hình thức nào không bao hàm vận động của các phân tử, các hạt cơ bản, vận động điện tử, các quá trình nhiệt, điện?",
+  "options": [
+   "Vận động cơ học",
+   "Vận động vật lý",
+   "Vận động hoá học",
+   "Vận động sinh học"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 63,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 63,
+  "stem": "Theo quan điểm của CNDVBC, phát biểu nào dưới đây là không đúng?",
+  "options": [
+   "Không gian của vật chất là một khoảng không trống rỗng",
+   "Không gian là hình thức tồn tại của vật chất, biểu hiện những thuộc tính như: cùng tồn tại và tách biệt, có kết cấu và quảng tính",
+   "Không gian gắn liền với vật chất đang vận động",
+   "Không gian có ba chiều"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 64,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 64,
+  "stem": "Trong lĩnh vực xã hội, không gian của vật chất được biểu hiện như thế nào?",
+  "options": [
+   "Môi trường tự nhiên mà con người đang sinh sống",
+   "Số lượng người đang quan hệ với nhau",
+   "Môi trường văn hoá, xã hội mà con người đang hoạt động",
+   "Cả ba phương án trên"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 65,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 65,
+  "stem": "Phạm trù nào sau đây biểu hiện những thuộc tính như: “độ sâu của sự biến đổi, trình tự xuất hiện và mất đi của các sự vật, các trạng thái khác nhau trong thế giới vật chất”.",
+  "options": [
+   "Vận động",
+   "Đứng im",
+   "Không gian",
+   "Thời gian"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 66,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 66,
+  "stem": "Ăng ghen nói rằng: Sau lao động và đồng thời với lao động là ngôn ngữ, đó là hai sức kích thích chủ yếu của sự chuyển biến bộ não của loài vật thành bộ não của con người, tâm lý động vật thành ý thức. Điều đó có nghĩa là gì?",
+  "options": [
+   "Con người chỉ có thể có ý thức khi anh ta tham gia sản xuất vật chất",
+   "Lao động là hoạt động cơ bản của xã hội để kích thích quá trình hình thành, phát triển ý thức con người",
+   "Lao động gắn bó chặt chẽ với ngôn ngữ",
+   "Cả ba ý trên"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 67,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 67,
+  "stem": "Lao động có vai trò gì đối với sự hình thành ý thức của con người?",
+  "options": [
+   "Lao động giúp con người tạo ra nguồn thức ăn giàu chất dinh dưỡng để nuôi dưỡng cơ thể và phát triển bộ óc của mình",
+   "Lao động giúp con người biết chế tạo và sử dụng công cụ lao động tác động vào giới tự nhiên theo mục đích của bản thân",
+   "Lao động giúp con người hình thành ngôn ngữ",
+   "Cả ba ý trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 68,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 68,
+  "stem": "Ngôn ngữ có vai trò gì đối với sự hình thành ý thức con người?",
+  "options": [
+   "Giúp con người có khả năng khái quát hoá, trừu tượng hoá",
+   "Giúp con người có khả năng suy nghĩ tách khỏi sự vật cảm tính",
+   "Giúp con người truyền đạt thông tin thuận lợi",
+   "Cả ba ý trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 69,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 69,
+  "stem": "Trong các ví dụ dưới đây, trường hợp nào không thuộc phạm trù ý thức?",
+  "options": [
+   "Truyền thống “uống nước nhớ nguồn” của người Việt",
+   "Thông tin khoa học trên mạng Internet",
+   "Tư tưởng chấp hành pháp luật của người dân Việt Nam",
+   "Cả ba ý trên"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 70,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 70,
+  "stem": "Thế nào là tính sáng tạo của ý thức?",
+  "options": [
+   "Trong quá trình phản ánh thế giới vật chất, ý thức giữ lại bản chất của các sự vật, hiện tượng",
+   "Trên cơ sở của sự phản ánh sự vật, hiện tượng vào các giác quan, con người ghi nhận nguyên si sự vật, hiện tượng đó",
+   "Cả a và b đều đúng",
+   "Cả a, b đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 71,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 71,
+  "stem": "Ý thức gồm yếu tố nào?",
+  "options": [
+   "Tri thức",
+   "Tình cảm",
+   "Cảm xúc",
+   "Tất cả các yếu tố trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 72,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 72,
+  "stem": "Trong các ví dụ dưới đây, trường hợp nào thuộc vô thức?",
+  "options": [
+   "Khả năng tự đánh giá, nhận xét bản thân mình",
+   "Giấc mơ",
+   "Khả năng sử dụng thành thạo các phương pháp nghiên cứu khoa học chuyên ngành",
+   "Tất cả các trường hợp trên"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 73,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 73,
+  "stem": "Vai trò của vô thức là gì?",
+  "options": [
+   "Giải toả những ức chế trong hoạt động thần kinh.",
+   "Điều khiển hành vi của con người",
+   "Giúp con người định hướng các hoạt động của mình",
+   "Tất cả các ý trên"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 74,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 74,
+  "stem": "Trong các ví dụ dưới đây, trường hợp nào thuộc tiềm thức?",
+  "options": [
+   "Khả năng tự đánh giá, nhận xét bản thân mình",
+   "Giấc mơ",
+   "Khả năng sử dụng thành thạo các phương pháp nghiên cứu khoa học chuyên ngành",
+   "Cả a, b và c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 75,
+  "chapter": "Chương I: CHỦ NGHĨA DUY VẬT VÀ CHỦ NGHĨA DUY VẬT BIỆN CHỨNG",
+  "chapterNum": "I",
+  "num": 75,
+  "stem": "Quan điểm của CNDVBC về mối quan hệ giữa vật chất và ý thức cho rằng: vật chất có trước, ý thức có sau, vật chất quyết định ý thức, điều đó có ý nghĩa gì trong nhận thức:",
+  "options": [
+   "Nhận thức của con người phải xuất phát từ hiện thực khách quan giới",
+   "Con người phải dựa vào hiểu biết của mình để tác động vào thế giới, cải tạo thế",
+   "Con người phải tạo ra các điều kiện vật chất để tác động vào thế giới",
+   "Cả ba ý trên"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 76,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 1,
+  "stem": "Mối liên hệ giữa các sự vật, hiện tượng có tính chất gì?",
+  "options": [
+   "Khách quan, tiền định.",
+   "Chủ quan, phổ biến.",
+   "Khách quan, phổ biến, đa dạng",
+   "Cả a, b và đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 77,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 2,
+  "stem": "Những mối liên hệ (MLH) nào giữ vai trò quyết định sự vận động, phát triển của sự vật, hiện tượng?",
+  "options": [
+   "MLH khách quan và chủ quan.",
+   "MLH bên ngoài.",
+   "MLH bên trong.",
+   "MLH cả bên trong lẫn bên ngoài."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 78,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 3,
+  "stem": "Quan niệm triết học mácxít coi phát triển là gì?",
+  "options": [
+   "Là sự biến đổi cả về chất của sự vật",
+   "Là sự tăng hay giảm về số lượng.",
+   "Là sự thay đổi luôn tiến bộ.",
+   "Là sự vận động từ thấp đến cao, từ đơn giản đến phức tạp."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 79,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 4,
+  "stem": "Phát triển có tính chất gì?",
+  "options": [
+   "Khách quan, phổ biến, đa dạng",
+   "Quy ước, phổ biến.",
+   "Tiền định, khách quan.",
+   "Chủ quan, phổ biến."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 80,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 5,
+  "stem": "Khi xem xét sự vật, quan điểm toàn diện yêu cầu điều gì?",
+  "options": [
+   "Phải nhấn mạnh mọi yếu tố, mọi mối liên hệ của sự vật.",
+   "Phải coi các yếu tố, các mối liên hệ của sự vật là ngang nhau.",
+   "Phải nhận thức sự vật như một hệ thống chỉnh thể bao gồm những mối liên hệ qua lại giữa các yếu tố của nó cũng như giữa nó với các sự vật khác.",
+   "Phải xem xét các yếu tố, các mối liên hệ cơ bản, quan trọng và bỏ qua những yếu tố, những mối liên hệ không cơ bản, không quan trọng."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 81,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 6,
+  "stem": "Khi xem xét sự vật, quan điểm phát triển yêu cầu điều gì?",
+  "options": [
+   "Phải xem xét sự vật trong sự vận động, phát triển của chính nó.",
+   "Phải thấy được sự vật sẽ như thế nào trong tương lai.",
+   "Phải thấy được sự tiến bộ mà không cần xem xét những bước thụt lùi của sự vật.",
+   "Cả a, b và c đều đúng."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 82,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 7,
+  "stem": "Quan điểm toàn diện đối lập với quan điểm gì?",
+  "options": [
+   "Quan điểm chiết trung.",
+   "Quan điểm ngụy biện.",
+   "Quan điểm phiến diện.",
+   "Cả a, b và c đều đúng."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 83,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 8,
+  "stem": "Quan điểm phát triển đối lập với quan điểm gì?",
+  "options": [
+   "Quan điểm bảo thủ, định kiến.",
+   "Quan điểm toàn diện.",
+   "Quan điểm lịch sử - cụ thể.",
+   "Quan điểm chủ quan, duy ý chí."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 84,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 9,
+  "stem": "Khi đánh giá một con người, quan điểm toàn diện đòi hỏi điều gì?",
+  "options": [
+   "Phải đặc biệt nhấn mạnh một mặt nào đó, bỏ qua những mặt còn lại.",
+   "Phải xuất phát từ mục đích và lợi ích của họ mà đánh giá.",
+   "Phải đặt họ vào những điều kiện, thời đại của mình mà đánh giá.",
+   "Phải đặt họ trong những mối quan hệ với những người khác, với những việc khác có thể ảnh hưởng đến sự phát triển của họ mà đánh giá."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 85,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 10,
+  "stem": "Trường phái triết học nào coi phát triển chỉ là sự thay đổi về lượng?",
+  "options": [
+   "Duy vật siêu hình.",
+   "Duy tâm khách quan.",
+   "Duy tâm chủ quan.",
+   "Duy vật biện chứng."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 86,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 11,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về chất của sự vật",
+  "options": [
+   "Chất của sự vật tồn tại khách quan bên ngoài sự vật, không phụ thuộc vào ý thức của con người",
+   "Chất của sự vật do cảm giác của con người quyết định",
+   "Chất là phạm trù triết học dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng, là sự thống nhất hữu cơ của những thuộc tính, những yếu tố cấu thành sự vật, hiện tượng, nói lên sự vật, hiện tượng đó là gì, phân biệt nó với các sự vật, hiện tượng khác",
+   "Chất của sự vật là thuộc tính của sự vật"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 87,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 12,
+  "stem": "Khẳng định có \"chất\" thuần tuý tồn tại khách quan bên ngoài sự vật là quan điểm của trường phái triết học nào?",
+  "options": [
+   "Chủ nghĩa duy vật biện chứng.",
+   "Chủ nghĩa duy tâm chủ quan.",
+   "Chủ nghĩa duy vật siêu hình.",
+   "Chủ nghĩa duy tâm khách quan"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 88,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 13,
+  "stem": "Khẳng định không có chất thuần tuý tồn tại mà chỉ có sự vật có chất, hơn nữa sự vật có vô vàn chất mới tồn tại. Đó là quan điểm của ai và thuộc trường phái triết học nào?",
+  "options": [
+   "Phơ-bách, chủ nghĩa duy vật",
+   "Hêghen, chủ nghĩa duy tâm",
+   "Ăngghen, CNDV biện chứng",
+   "Mác, CNDV biện chứng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 89,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 14,
+  "stem": "Cho rằng lượng của sự vật là do cảm giác của con người quyết định, đó là quan điểm của triết học nào?",
+  "options": [
+   "Triết học duy vật biện chứng.",
+   "Triết học duy tâm khách quan",
+   "Triết học duy tâm chủ quan",
+   "Triết học duy vật siêu hình."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 90,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 15,
+  "stem": "Cho rằng ý thức chúng ta kết hợp hai mặt đối lập bất kỳ đều tạo thành mâu thuẫn biện chứng là khẳng định của triết học nào?",
+  "options": [
+   "CNDVBC",
+   "Chủ nghĩa duy tâm",
+   "Chủ nghĩa duy vật siêu hình",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 91,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 16,
+  "stem": "Triết học nào cho rằng mâu thuẫn là một hiện tượng khách quan và phổ biến của thế giới vật chất?",
+  "options": [
+   "CNDV siêu hình",
+   "CNDT chủ quan",
+   "CNDVBC",
+   "CNDT khách quan"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 92,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 17,
+  "stem": "Đâu là quan niệm của chủ nghĩa duy tâm về mâu thuẫn",
+  "options": [
+   "Không tồn tại mâu thuẫn trong các sự vật một cách khách quan",
+   "Mâu thuẫn của sự vật là biểu hiện mâu thuẫn của lý tính thế giới",
+   "Mâu thuẫn của sự vật tồn tại khách quan trong sự vật, do sự kết hợp các mặt đối lập của bản thân sự vật",
+   "Phương án a và b"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 93,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 18,
+  "stem": "Phủ định biện chứng có tính chất gì?",
+  "options": [
+   "Tính khách quan",
+   "Có tính kế thừa",
+   "Cả a và b đều đúng",
+   "Cả a, b đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 94,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 19,
+  "stem": "Cái cũ không bị xoá bỏ hoàn toàn mà được bảo tồn trong cái mới dưới dạng cải biến đi, đó là tính chất gì của phủ định biện chứng?",
+  "options": [
+   "Tính khách quan",
+   "Tính Phức tạp",
+   "Tính kế thừa",
+   "Tính chu kỳ"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 95,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 20,
+  "stem": "Quy luật nào trong các quy luật của phép biện chứng duy vật cho biết phương thức của sự vận động, phát triển?",
+  "options": [
+   "Quy luật mâu thuẫn",
+   "Quy luật chuyển hoá từ những sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại",
+   "Quy luật phủ định của phủ định",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 96,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 21,
+  "stem": "Quy luật nào trong các quy luật của phép biện chứng duy vật cho biết nguồn gốc của sự vận động, phát triển?",
+  "options": [
+   "Quy luật mâu thuẫn",
+   "Quy luật chuyển hoá từ những sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại.",
+   "Quy luật phủ định của phủ định",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 97,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 22,
+  "stem": "Quy luật nào trong các quy luật của phép biện chứng duy vật cho biết khuynh hướng của sự phát triển?",
+  "options": [
+   "Quy luật mâu thuẫn",
+   "Quy luật chuyển hoá từ những sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại.",
+   "Quy luật phủ định của phủ định",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 98,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 23,
+  "stem": "Quy luật của phép biện chứng tác động trong những lĩnh vực nào sau đây?",
+  "options": [
+   "Tự nhiên",
+   "Xã hội",
+   "Tư duy",
+   "Cả a, b, và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 99,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 24,
+  "stem": "Trong những nhận định sau, đâu là nhận định sai?",
+  "options": [
+   "Quy luật tự nhiên, xã hội và tư duy đều tồn tại khách quan",
+   "Quy luật tự nhiên và xã hội là khách quan, còn quy luật tư duy là chủ quan",
+   "Biện chứng chủ quan là phản ánh biện chứng khách quan",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 100,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 25,
+  "stem": "Đặc điểm quan trọng nhất của quy luật phủ định của phủ định là gì?",
+  "options": [
+   "Tính khách quan",
+   "Tính kế thừa",
+   "Tính phổ biến",
+   "Tính lặp lại cái ban đầu trên cơ sở mới"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 101,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 26,
+  "stem": "Những quy luật của phép biện chứng không thể đưa từ bên ngoài vào giới tự nhiên, mà là phát hiện ra chúng trong giới tự nhiên và rút ra từ giới tự nhiên. Đó là luận điểm của",
+  "options": [
+   "CNDVBC",
+   "CNDVSH",
+   "CNDT khách quan",
+   "CNDT chủ quan"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 102,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 27,
+  "stem": "Luận điểm sau thuộc lập trường triết học nào: Quy luật trong các khoa học là sự sáng tạo của con người và được áp dụng vào tự nhiên và xã hội",
+  "options": [
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy vật siêu hình"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 103,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 28,
+  "stem": "Điền tập hợp từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm \"chất\": \"Chất là phạm trù triết học dùng để chỉ ... (1) ... khách quan ... (2) ... là sự thống nhất hữu cơ những thuộc tính làm cho sự vật là nó chứ không là cái khác\"",
+  "options": [
+   "(1) Tính quy định, (2) vốn có của sự vật",
+   "(1) mối liên hệ, (2) của các sự vật",
+   "(1) các nguyên nhân, (2) của các sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 104,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 29,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là không đúng?",
+  "options": [
+   "Chất là tính quy định vốn có của sự vật.",
+   "Chất là tổng hợp hữu cơ các thuộc tính của sự vật nói lên sự vật là cái gì.",
+   "Chất đồng nhất với thuộc tính",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 105,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 30,
+  "stem": "Nhận định nào là đúng trong số các nhận định sau?",
+  "options": [
+   "Chất đồng nhất với thuộc tính",
+   "Chất hoàn toàn khác thuộc tính",
+   "Chất và thuộc tính phân biệt với nhau một cách tương đối",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 106,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 31,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+  "options": [
+   "Thuộc tính của sự vật là những đặc tính vốn có của sự vật.",
+   "Thuộc tính của sự vật bộc lộ thông qua sự tác động giữa các sự vật",
+   "Thuộc tính của sự vật không phải là cái vốn có của sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 107,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 32,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+  "options": [
+   "Chất tồn tại khách quan bên ngoài sự vật",
+   "Chất tồn tại khách quan gắn liền với sự vật",
+   "Không có chất thuần tuý bên ngoài sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 108,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 33,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+  "options": [
+   "Mỗi sự vật có nhiều thuộc tính.",
+   "Mỗi thuộc tính biểu hiện một mặt chất của sự vật.",
+   "Mỗi thuộc tính có thể đóng vai trò là tính quy định về chất trong một quan hệ nhất định. sai?",
+   "Mỗi sự vật chỉ có một tính quy định về chất"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 109,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 34,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là",
+  "options": [
+   "Không có chất thuần tuý tồn tại bên ngoài sự vật",
+   "Chỉ có sự vật có chất mới tồn tại",
+   "Chỉ có sự vật có vô vàn chất mới tồn tại",
+   "Sự vật và chất hoàn toàn đồng nhất với nhau"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 110,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 35,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là đúng?",
+  "options": [
+   "Chất của sự vật được biểu hiện thông qua thuộc tính của sự vật",
+   "Mọi thuộc tính đều biểu hiện chất của sự vật",
+   "Thuộc tính thay đổi, luôn làm cho chất của sự vật thay đổi",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 111,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 36,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Chất của sự vật tồn tại do phương pháp quan sát sự vật của con người quyết định\"",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật siêu hình",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 112,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 37,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng",
+  "options": [
+   "Chất là cái vốn có của sự vật, tồn tại khách quan trong sự vật",
+   "Chất của sự vật phụ thuộc vào cách xem xét của con người, do vậy không tồn tại khách quan mà do ý muốn chủ quan con người quyết định",
+   "Chất của sự vật tồn tại khách quan trước khi sự vật tồn tại",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 113,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 38,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy tâm chủ quan",
+  "options": [
+   "Chất là cái vốn có của sự vật, tồn tại khách quan trong sự vật.",
+   "Chất của sự vật phụ thuộc vào cách xem xét của con người, do vậy không tồn tại khách quan mà do ý muốn chủ quan con người quyết định",
+   "Chất của sự vật tồn tại khách quan trước khi sự vật tồn tại",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 114,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 39,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy tâm khách quan",
+  "options": [
+   "Chất là cái vốn có của sự vật, tồn tại khách quan trong sự vật",
+   "Chất của sự vật phụ thuộc vào cách xem xét của con người, do vậy không tồn tại khách quan mà do ý muốn chủ quan con người quyếtt định",
+   "Chất của sự vật tồn tại khách quan trước khi sự vật tồn tại",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 115,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 40,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+  "options": [
+   "Chất của sự vật phụ thuộc vào số lượng các yếu tố tạo thành sự vật",
+   "Chất của sự vật phụ thuộc vào phương thức kết hợp các yếu tố của sự vật",
+   "Mọi sự thay đổi phương thức kết hợp các yếu tố của sự vật, đều không làm cho chất của sự vật thay đổi",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 116,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 41,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: Chất tồn tại khách quan trước khi sự vật tồn tại, quyết định đến sự tồn tại của sự vật",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật siêu hình",
+   "Chủ nghĩa duy vật biện chứng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 117,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 42,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Chất của sự vật phụ thuộc vào góc độ xem xét của con người, vậy chất của sự vật là cái do ý muốn con người quyết định\".",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật siêu hình",
+   "Chủ nghĩa duy vật biện chứng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 118,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 43,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Trong mọi quan hệ, mọi cách xem xét thì chất, lượng và thuộc tính để phân biệt hoàn toàn với nhau, không thể chuyển hoá cho nhau\"",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật siêu hình",
+   "Chủ nghĩa duy vật biện chứng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 119,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 44,
+  "stem": "Điền tập hợp từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm \"lượng\": Lượng là phạm trù triết học dùng để chỉ...(1) ... của sự vật về mặt ... (2) ... của sự vận động và phát triển cũng như các thuộc tính của sự vật.",
+  "options": [
+   "(1) tính quy định vốn có,(2) số lượng,quy mô, trình độ, nhịp điệu",
+   "(1) mối liên hệ và phụ thuộc,",
+   "(1) mức độ quy mô,",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 120,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 45,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng thể hiện trong những nhận định sau",
+  "options": [
+   "Lượng là cái vốn có của sự vật, không phụ thuộc vào ý chí của con người",
+   "Lượng của sự vật do cảm giác của con người xác định, không tồn tại khách quan",
+   "Lượng của sự vật tồn tại trước sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 121,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 46,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy tâm chủ quan thể hiện trong những nhận định sau",
+  "options": [
+   "Lượng là cái vốn có của sự vật, không phụ thuộc vào ý chí của con người.",
+   "Lượng của sự vật do cảm giác của con người xác định, không tồn tại khách quan",
+   "Lượng của sự vật tồn tại trước sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 122,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 47,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy tâm khách quan thể hiện trong những nhận định sau",
+  "options": [
+   "Lượng là cái vốn có của sự vật, không phụ thuộc vào ý chí của con người.",
+   "Lượng của sự vật do cảm giác của con người xác định, không tồn tại khách quan.",
+   "Lượng của sự vật tồn tại trước sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 123,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 48,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+  "options": [
+   "Lượng là tính quy định vốn có của sự vật",
+   "Lượng nói lên quy mô, trình độ phát triển của sự vật",
+   "Lượng phụ thuộc vào ý chí của con người",
+   "Lượng tồn tại khách quan gắn liền với sự vật"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 124,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 49,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là sai? sai?",
+  "options": [
+   "Chất và lượng của sự vật đều tồn tại khách quan",
+   "Không có chất lượng thuần tuý tồn tại bên ngoài sự vật",
+   "Sự phân biệt giữa chất và lượng phụ thuộc vào ý chí của con người",
+   "Sự phân biệt giữa chất và lượng của sự vật có tính chất tương đối"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 125,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 50,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là",
+  "options": [
+   "Sự vật nào cũng là sự thống nhất giữa mặt chất và lượng",
+   "Tính quy định về chất nào của sự vật cũng có tính quy định về lượng tương ứng",
+   "Tính quy định về chất không có tính ổn định",
+   "Tính quy định về lượng nói lên mặt thường xuyên biến đổi của sự vật"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 126,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 51,
+  "stem": "Theo quan điểm của CNDVBC luận điểm nào sau đây là đúng?",
+  "options": [
+   "Độ là phạm trù chỉ sự biến đổi của lượng",
+   "Độ là phạm trù chỉ sự biến đổi của chất",
+   "Độ là phạm trù triết học chỉ giới hạn biến đổi của lượng, trong đó chưa làm thay đổi chất của sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 127,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 52,
+  "stem": "Giới hạn từ 0oC đến 100oC được gọi là gì trong quy luật lượng - chất?",
+  "options": [
+   "Độ",
+   "Chất",
+   "Lượng",
+   "Bước nhảy"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 128,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 53,
+  "stem": "Khi nước chuyển từ trạng thái lỏng sang trạng thái khí tại 100oC được gọi là gì trong quy luật lượng - chất?",
+  "options": [
+   "Độ",
+   "Bước nhảy",
+   "Điểm nút",
+   "Tiệm tiến"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 129,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 54,
+  "stem": "Trong một mối quan hệ nhất định cái gì xác định sự vật?",
+  "options": [
+   "Tính quy định về lượng",
+   "Tính quy định về chất",
+   "Thuộc tính của sự vật",
+   "Cả a, b và c gì?"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 130,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 55,
+  "stem": "Tính quy định nói lên sự vật trong một mối quan hệ nhất định nào đó, gọi là",
+  "options": [
+   "Chất",
+   "Lượng",
+   "Độ",
+   "Bước nhảy"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 131,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 56,
+  "stem": "Tính quy định nói lên quy mô, trình độ phát triển của sự vật trong một mối quan hệ nhất định được gọi là gì?",
+  "options": [
+   "Chất",
+   "Lượng",
+   "Độ",
+   "Điểm nút"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 132,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 57,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là sai?",
+  "options": [
+   "Trong giới hạn của độ sự thay đổi của lượng chưa làm cho chất của sự vật biến đổi",
+   "Trong giới hạn của độ sự thay đổi của lượng đều đưa đến sự thay đổi về chất của sự vật",
+   "Chỉ khi lượng đạt đến giới hạn của độ mới làm cho chất của sự vật thay đổi",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 133,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 58,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là sai?",
+  "options": [
+   "Không phải mọi sự biến đổi của lượng đều đưa đến sự biến đổi của chất.",
+   "Sự thay đổi của lượng phải đạt đến một giới hạn nhất định mới làm cho chất của sự vật thay đổi.",
+   "Mọi sự thay đổi của lượng đều đưa đến sự thay đổi về chất của sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 134,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 59,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là đúng?",
+  "options": [
+   "Sự biến đổi về chất là kết quả sự biến đổi về lượng của sự vật",
+   "Không phải sự biến đổi về chất nào cũng là kết quả của sự biến đổi về lượng",
+   "Sự biến đổi về chất hoàn toàn không liên quan gì đến sự thay đổi của lượng",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 135,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 60,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là đúng?",
+  "options": [
+   "Phát triển của sự vật chỉ bao hàm sự thay đổi về lượng",
+   "Phát triển của sự vật chỉ bao hàm sự thay đổi về chất",
+   "Quá trình phát triển của sự vật là quá trình chuyển hoá từ sự thay đổi dần dần về lượng sang sự thay đổi về chất và ngược lại",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 136,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 61,
+  "stem": "Câu ca dao: Một cây làm chẳng nên non Ba cây chụm lại nên hòn núi cao, Thể hiện nội dung quy luật nào của phép biện chứng duy vật?",
+  "options": [
+   "Quy luật mâu thuẫn",
+   "Quy luật phủ định của phủ định",
+   "Quy luật chuyển hoá từ những sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 137,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 62,
+  "stem": "Trong hoạt động thực tiễn sai lầm của sự chủ quan, nóng vội là do không tôn trọng quy luật nào?",
+  "options": [
+   "Quy luật mâu thuẫn",
+   "Quy luật phủ định của phủ định",
+   "Quy luật lượng - chất",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 138,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 63,
+  "stem": "Trong hoạt động thực tiễn sai lầm của trì trệ bảo thủ là do không tôn trọng quy luật nào của phép biện chứng duy vật?",
+  "options": [
+   "Quy luật lượng - chất",
+   "Quy luật phủ định của phủ định",
+   "Quy luật mâu thuẫn",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 139,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 64,
+  "stem": "Lênin nói quy luật mâu thẫn có vị trí như thế nào trong phép biện chứng duy vật?",
+  "options": [
+   "Là hạt nhân của phép biện chứng duy vật, vạch ra nguồn gốc bên trong của sự vận động và phát triển",
+   "Vạch ra xu hướng của sự phát triển",
+   "Vạch ra cách thức của sự phát triển",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 140,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 65,
+  "stem": "Nhận định nào sau đây là sai?",
+  "options": [
+   "Sự vật là một thể thống nhất không có mâu thuẫn",
+   "Hai mặt đối lập nào kết hợp với nhau cũng tạo thành mâu thuẫn",
+   "Mâu thuẫn chỉ tồn tại trong tư duy không tồn tại trong hiện thực",
+   "Cả a, b, và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 141,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 66,
+  "stem": "Trong lý luận về mâu thuẫn người ta gọi quá trình đồng hoá và dị hoá trong cơ thể sống là gì?",
+  "options": [
+   "Những thuộc tính",
+   "Những sự vật",
+   "Hai yếu tố",
+   "Hai mặt đối lập"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 142,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 68,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là sai?",
+  "options": [
+   "Mặt đối lập là những mặt có đặc điểm trái ngược nhau, quan hệ mật thiết với nhau trong sự vật.",
+   "Mặt đối lập tồn tại khách quan trong các sự vật",
+   "Mỗi mặt đối lập tồn tại riêng biệt, không quan hệ gì với cái đối lập với nó và với sự vật",
+   "Mặt đối lập là vốn có của các sự vật, hiện tượng, không do ai sáng tạo ra"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 143,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 69,
+  "stem": "Theo quan điểm của CNDVBC các mặt đối lập do đâu mà có?",
+  "options": [
+   "Do ý thức cảm giác của con người tạo ra.",
+   "Do ý niệm tuyệt đối sinh ra",
+   "Là cái vốn có của thế giới vật chất, không do ai sáng tạo ra",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 144,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 70,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+  "options": [
+   "Các mặt đối lập nằm trong sự liên hệ với nhau, không có mặt đối lập nào tồn tại biệt lập",
+   "Không phải lúc nào các mặt đối lập cũng liên hệ với nhau",
+   "Các mặt đối lập liên hệ, tác động qua lại với nhau một cách khách quan",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 145,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 71,
+  "stem": "Luận điểm nào sau đây là không đúng",
+  "options": [
+   "Hai mặt đối lập của sự vật liên hệ với nhau tạo thành mâu thuẫn biện chứng",
+   "Ghép hai mặt đối lập lại với nhau là được mâu thuẫn biện chứng",
+   "Không phải ghép bất kỳ hai mặt đối lập lại với nhau là được mâu thuẫn biện chứng",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 146,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 72,
+  "stem": "Luận điểm nào sau đây là đúng",
+  "options": [
+   "Không có mặt đối lập nào của sự vật tồn tại biệt lập với mặt đối lập của nó",
+   "Mỗi mặt đối lập đều tồn tại riêng biệt.",
+   "Mặt đối lập không phải luôn luôn tồn tại riêng biệt.",
+   "Cả a, b và c."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 147,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 73,
+  "stem": "Hai mặt đối lập ràng buộc nhau, tạo tiền đề tồn tại cho nhau triết học gọi là gì?",
+  "options": [
+   "Sự đấu tranh của hai mặt đối lập",
+   "Sự thống nhất của hai mặt đối lập",
+   "Sự chuyển hoá của hai mặt đối lập",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 148,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 74,
+  "stem": "Theo quan điểm của CNDVBC sự thống nhất của các mặt đối lập có những biểu hiện gì?",
+  "options": [
+   "Sự cùng tồn tại, nương tựa nhau",
+   "Sự đồng nhất, có những điểm chung giữa hai mặt đối lập",
+   "Sự tác động ngang bằng nhau.",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 149,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 75,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Sự thống nhất của các mặt đối lập loại trừ sự đấu tranh của các mặt đối lập\"",
+  "options": [
+   "Chủ nghĩa duy vật siêu hình",
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy tâm biện chứng",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 150,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 76,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng thể hiện trong các nhận định sau",
+  "options": [
+   "Sự thống nhất không bao hàm sự đấu tranh giữa các mặt đối lập",
+   "Sự thống nhất bao hàm sự đấu tranh giữa các mặt đối lập",
+   "Sự thống nhất là sự thỏa hiệp giữa các mặt đối lập",
+   "Cả b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 151,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 77,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy tâm khách quan thể hiện trong các nhận định sau:",
+  "options": [
+   "Sự thống nhất và đấu tranh của các mặt đối lập được thực hiện trước, bên ngoài sự vật.",
+   "Sự vật chỉ là biểu hiện của quá trình thống nhất và đấu tranh của các mặt đối lập của lý tính thế giới",
+   "Cả a và b đều sai",
+   "Cả a và b đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 152,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 80,
+  "stem": "Sự tác động theo xu hướng nào thì được gọi là sự đấu tranh của các mặt đối lập?",
+  "options": [
+   "Ràng buộc nhau.",
+   "Nương tựa nhau",
+   "Phủ định, bài trừ nhau",
+   "Cả a, b và c sau sau"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 153,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 81,
+  "stem": "Theo quan điểm của CNDVBC nhận định nào là đúng trong các nhận định",
+  "options": [
+   "Thống nhất là tương đối, đấu tranh là tuyệt đối",
+   "Thống nhất là tuyệt đối, đấu tranh là tương đối",
+   "Cả a và b đều sai",
+   "Cả a, b đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 154,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 82,
+  "stem": "Theo quan điểm của CNDVBC, đâu là nhận định đúng trong các nhận định",
+  "options": [
+   "Chỉ có thống nhất giữa các mặt đôi lập là động lực của sự vận động và phát triển.",
+   "Chỉ có đấu tranh giữa các mặt đối lập là động lực của sự vận động và phát triển.",
+   "Thống nhất và đấu tranh giữa các mặt đối lập là động lực của sự vận động và phát triển của sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 155,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 83,
+  "stem": "Lập trường triết học nào cho rằng mâu thuẫn tồn tại là do tư duy, ý thức của con người quyết định?",
+  "options": [
+   "Chủ nghĩa duy vật siêu hình.",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy vật biện chứng."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 156,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 84,
+  "stem": "Quan điểm triết học nào cho rằng mâu thuẫn và quy luật mâu thuẫn là sự vận động của ý niệm tuyệt đối?",
+  "options": [
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy vật siêu hình",
+   "Cả a, b đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 157,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 85,
+  "stem": "Quan điểm nào sau đây là của CNDVBC?",
+  "options": [
+   "Mâu thuẫn tồn tại khách quan trong mọi sự vật, hiện tượng, quá trình của tự nhiên, xã hội và tư duy",
+   "Mâu thuẫn chỉ tồn tại trong tư duy",
+   "Mâu thuẫn chỉ tồn tại trong một số hiện tượng",
+   "Cả a, b đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 158,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 86,
+  "stem": "Trong mâu thuẫn biện chứng các mặt đối lập quan hệ với nhau như thế nào?",
+  "options": [
+   "Chỉ thống nhất với nhau.",
+   "Chỉ có mặt đấu tranh với nhau",
+   "Vừa thống nhất vừa đấu tranh với nhau",
+   "Cả a, b đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 159,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 87,
+  "stem": "Trong phép biện chứng duy vật sự thay thế sự vật này bằng sự vật kia (thí dụ: nụ thành hoa, hoa thành quả v.v.) được gọi là gì?",
+  "options": [
+   "Mâu thuẫn",
+   "Phủ định",
+   "Tồn tại",
+   "vận động"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 160,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 88,
+  "stem": "Sự tự thay thế sự vật này bằng sự vật kia không phụ thuộc vào ý thức con người trong phép biện chứng duy vật được gọi là gì?",
+  "options": [
+   "Vận động",
+   "Phủ định",
+   "Phủ định biện chứng",
+   "Phủ định của phủ định"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 161,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 89,
+  "stem": "Tôi nói \"bông hoa hồng đỏ\". Tôi lại nói \"bông hoa hồng không đỏ\" để phủ nhận câu nói trước của tôi. Đây có phải là phủ định biện chứng không?",
+  "options": [
+   "Không",
+   "Phải",
+   "Vừa phải vừa không phải",
+   "Cả a, b đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 162,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 90,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là sai?",
+  "options": [
+   "Phủ định biện chứng có tính khách quan",
+   "Phủ định biện chứng là kết quả giải quyết những mâu thuẫn bên trong sự vật",
+   "Phủ định biện chứng phụ thuộc vào ý thức của con người",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 163,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 91,
+  "stem": "Theo quan điểm của CNDVBC luận điểm nào sau đây là sai?",
+  "options": [
+   "Phủ định biện chứng xoá bỏ cái cũ hoàn toàn",
+   "Phủ định biện chứng không đơn giản xoá bỏ cái cũ",
+   "Phủ định biện chứng loại bỏ những yếu tố không thích hợp của cái cũ",
+   "Phủ định biện chứng giữ lại và cải biến những yếu tố còn thích hợp của cái cũ."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 164,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 92,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Cái mới ra đời trên cơ sở phá huỷ hoàn toàn cái cũ\"",
+  "options": [
+   "Quan điểm siêu hình",
+   "Quan điểm biện chứng duy vật",
+   "Quan điểm biện chứng duy tâm",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 165,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 93,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Cái mới ra đời trên cơ sở giữ nguyên cái cũ\"",
+  "options": [
+   "Quan điểm biện chứng duy vật",
+   "Quan điểm biện chứng duy tâm",
+   "Quan điểm siêu hình, phản biện chứng",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 166,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 94,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Triết học Mác ra đời trên cơ sở phủ định hoàn toàn các hệ thống triết học trong lịch sử\"",
+  "options": [
+   "Quan điểm duy tâm siêu hình",
+   "Quan điểm biện chứng duy vật",
+   "Quan điểm biện chứng duy tâm",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 167,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 95,
+  "stem": "Sự tự phủ định để đưa sự vật dường như quay lại điểm xuất phát ban đầu trong phép biện chứng được gọi là gì?",
+  "options": [
+   "Phủ định biện chứng",
+   "Phủ định của phủ định",
+   "Bước nhảy",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 168,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 96,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là sai?",
+  "options": [
+   "Phủ định của phủ định có tính khách quan và kế thừa",
+   "Phủ định của phủ định hoàn toàn lặp lại cái ban đầu",
+   "Phủ định của phủ định lặp lại cái ban đầu trên cơ sở mới cao hơn",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 169,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 97,
+  "stem": "Con đường phát triển của sự vật mà quy luật phủ định của phủ định vạch ra là con đường nào?",
+  "options": [
+   "Đường thẳng đi lên",
+   "Đường tròn khép kín",
+   "Đường xoáy ốc đi lên",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 170,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 98,
+  "stem": "Theo quan điểm của CNDVBC luận điểm nào sau đây là sai?",
+  "options": [
+   "Phủ định của phủ định kết thúc một chu kỳ phát triển của sự vật",
+   "Phủ định của phủ định kết thúc sự phát triển của sự vật",
+   "Phủ định của phủ định mở đầu một chu kỳ phát triển mới của sự vật",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 171,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 99,
+  "stem": "Vị trí của quy luật phủ định của phủ định trong phép biện chứng duy vật?",
+  "options": [
+   "Chỉ ra nguồn gốc của sự phát triển",
+   "Chỉ ra cách thức của sự phát triển",
+   "Chỉ ra xu hướng của sự phát triển",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 172,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 100,
+  "stem": "Các phạm trù số, hàm số, điểm, đường, mặt là phạm trù của khoa học nào?",
+  "options": [
+   "Vật lý",
+   "Hoá học",
+   "Toán học",
+   "Triết học"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 173,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 101,
+  "stem": "Các phạm trù: thực vật, động vật, tế bào, đồng hoá, dị hoá là những phạm trù của khoa học nào",
+  "options": [
+   "Toán học",
+   "Vật lý học",
+   "Sinh vật học",
+   "Triết học"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 174,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 102,
+  "stem": "Các phạm trù: vật chất, ý thức, vận động, mâu thuẫn, bản chất, hiện tượng là những phạm trù của khoa học nào?",
+  "options": [
+   "Kinh tế chính trị học",
+   "Luật học",
+   "Hoá học",
+   "Triết học"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 175,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 103,
+  "stem": "Thêm cụm từ nào vào chỗ trống của câu sau để được định nghĩa về phạm trù: \"phạm trù là những ........... phản ánh những mặt, những thuộc tính, những mối liên hệ chung, cơ bản nhất của các sự vật và hiện tượng thuộc một lĩnh vực nhất định\"",
+  "options": [
+   "Khái niệm",
+   "Khái niệm rộng nhất",
+   "Mối liên hệ cơ bản nhất",
+   "Gồm b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 176,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 104,
+  "stem": "Thêm cụm từ nào vào chỗ trống của câu sau để được định nghĩa phạm trù triết học: \"Phạm trù triết học là những khái niệm chung nhất phản ánh những mặt, những mối liên hệ cơ bản và phổ biến nhất của .....(2) hiện thực\"",
+  "options": [
+   "Các sự vật của",
+   "Một lĩnh vực của",
+   "Toàn bộ thế giới",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 177,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 105,
+  "stem": "Đâu là quan điểm siêu hình trong các luận điểm sau:",
+  "options": [
+   "Phạm trù triết học tồn tại độc lập không có liên hệ gì với phạm trù của các khoa học",
+   "Phạm trù triết học tồn tại trong mối liên hệ với phạm trù của các khoa học cụ thể",
+   "Cả a và b đều sai",
+   "Cả a, b đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 178,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 106,
+  "stem": "Quan điểm của chủ nghĩa duy vật biện chứng về quan hệ giữa phạm trù triết học và phạm trù của các khoa học cụ thể như thế nào?",
+  "options": [
+   "Không quan hệ gì với nhau",
+   "Là quan hệ giữa cái chung với cái chung",
+   "Là quan hệ giữa cái chung với cái riêng",
+   "Là quan hệ giữa cái riêng với cái riêng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 179,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 107,
+  "stem": "Trường phái triết học nào cho rằng phạm trù là những thực thể ý niệm tồn tại độc lập với ý thức con người và thế giới vật chất?",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật biện chứng",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 180,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 108,
+  "stem": "Trường phái triết học nào cho rằng phạm trù được hình thành trong quá trình hoạt động thực tiễn và hoạt động nhận thức của con người?",
+  "options": [
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy vật siêu hình thế kỷ XVII - XVIII"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 181,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 109,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng nội dung phạm trù có tính chất gì?",
+  "options": [
+   "Khách quan",
+   "Chủ quan",
+   "Vừa khách quan, vừa chủ quan",
+   "Cả a, b, c đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 182,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 110,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng hình thức của các phạm trù có tính chất gì?",
+  "options": [
+   "Tính khách quan",
+   "Tính chất chủ quan",
+   "Cả a và b đều sai",
+   "Cả a, b đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 183,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 111,
+  "stem": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được luận điểm của chủ nghĩa duy vật biện chứng về tính chất của các phạm trù: Nội dung của phạm trù có tính .. (1) ..., hình thức của phạm trù có tính...(2)..",
+  "options": [
+   "(1) chủ quan, (2) khách quan",
+   "(1) chủ quan, (2) chủ quan.",
+   "(1) khách quan, (2) chủ quan",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 184,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 112,
+  "stem": "Quan điểm triết học nào cho rằng các phạm trù hoàn toàn tách rời nhau, không vận động, phát triển?",
+  "options": [
+   "Quan điểm siêu hình",
+   "Quan điểm duy vật biện chứng",
+   "Quan điểm duy tâm biện chứng",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 185,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 113,
+  "stem": "Chọn cụm từ thích hợp điền vào chỗ trống của câu sau để được định nghĩa khái niệm cái riêng: \"cái riêng là phạm trù triết học dùng để chỉ \"",
+  "options": [
+   "Một sự vật, một quá trình riêng lẻ nhất định",
+   "Một đặc điểm chung của các sự vật",
+   "Nét đặc thù của một số các sự vật",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 186,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 114,
+  "stem": "Chọn cụm từ thích hợp điền vào chỗ trống của câu sau để được định nghĩa khái niệm cái chung: \"cái chung là phạm trù triết học dùng để chỉ ......., được lặp lại trong nhiều sự vật hay quá trình riêng lẻ\".",
+  "options": [
+   "Một sự vật, một quá trình",
+   "Những mặt, những thuộc tính",
+   "Những mặt, những thuộc tính không",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 187,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 115,
+  "stem": "Thêm cụm từ vào chỗ trống của câu sau để được định nghĩa khái niệm cái đơn nhất: \"Cái đơn nhất là phạm trù triết học dùng để chỉ \"",
+  "options": [
+   "Những mặt lặp lại trong nhiều sự vật",
+   "Một sự vật riêng lẻ",
+   "Những nét, những mặt chỉ có ở một sự vật",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 188,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 116,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về mối quan hệ giữa cái chung và cái riêng",
+  "options": [
+   "Chỉ có cái chung tồn tại khách quan và vĩnh viễn",
+   "Chỉ có cái riêng tồn tại khách quan và thực sự",
+   "Cái riêng và cái chung đều tồn tại khách quan và không tách rời nhau",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 189,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 117,
+  "stem": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về mối quan hệ giữa cái chung và cái riêng?",
+  "options": [
+   "Cái chung tồn tại khách quan, bên ngoài cái riêng",
+   "Cái riêng tồn tại khách quan không bao chứa cái chung",
+   "Không có cái chung thuần tuý tồn tại ngoài cái riêng, cái chung tồn tại thông qua cái riêng",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 190,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 118,
+  "stem": "Trong những luận điểm sau, đâu là luận điểm của chủ nghĩa duy vật biện chứng?",
+  "options": [
+   "Mỗi con người là một cái riêng, không có gì chung với người khác",
+   "Mỗi con người vừa là cái riêng, đồng thời có nhiều cái chung với người khác",
+   "Mỗi người chỉ là sự thể hiện của cái chung, không có cái đơn nhất của nó",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 191,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 119,
+  "stem": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm nguyên nhân: Nguyên nhân là phạm trù chỉ ....(1).. giữa các mặt trong một sự vật, hoặc giữa các sự vật với nhau gây ra ...(2)..",
+  "options": [
+   "(1) sự liên hệ lẫn nhau, (2) một sự vật mới",
+   "(1) sự thống nhất, (2) một sự vật mới",
+   "(1)sự tác động lẫn nhau, (2) một biến đổi nhất định nào đó",
+   "Cả a, b, c đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 192,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 120,
+  "stem": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm kết quả: \"Kết quả là ...(1).. do ...(2).. lẫn nhau giữa các mặt trong một sự vật hoặc giữa các sự vật với nhau gây ra\"",
+  "options": [
+   "(1) mối liên hệ, (2) kết hợp",
+   "(1) sự tác động, (2) những biến đổi",
+   "(1) những biến đổi xuất hiện, (2) sự tác động",
+   "Cả a, b, c đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 193,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 121,
+  "stem": "Xác định nguyên nhân của sự phát sáng của bóng đèn dây tóc.",
+  "options": [
+   "Nguồn điện",
+   "Dây tóc bóng đèn",
+   "Sự tác động giữa dòng điện và dây tóc bóng đèn",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 194,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 122,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng đâu là nguyên nhân của cách mạng vô sản.",
+  "options": [
+   "Sự xuất hiện giai cấp tư sản",
+   "Sự xuất hiện nhà nước tư sản",
+   "Sự xuất hiện giai cấp vô sản và Đảng của nó",
+   "Mâu thuẫn giữa giai cấp tư sản và giai cấp vô sản"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 195,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 123,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: Mối liên hệ nhân quả là do ý lý tính thế giới quyết định",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy vật siêu hình"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 196,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 124,
+  "stem": "Luận điểm sau đây là thuộc lập trường triết học nào: Mọi hiện tượng, quá trình đều có nguyên nhân tồn tại khách quan không phụ thuộc vào việc chúng ta có nhận thức được điều đó hay không.",
+  "options": [
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy vật biện chứng",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 197,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 125,
+  "stem": "Điền cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa phạm trù tất nhiên: tất nhiên là cái do ..(1).. của kết cấu vật chất quyết định và trong những điều kiện nhất định nó phải ...(2) chứ không thể khác được",
+  "options": [
+   "(1) nguyên nhân bên ngoài, (2) xảy ra như thế",
+   "(1) những nguyên nhân bên trong, (2) xảy ra như thế",
+   "(1) những nguyên nhân bên trong, (2) không xác định được",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 198,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 126,
+  "stem": "Điền cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm ngẫu nhiên: \"Ngẫu nhiên là cái không do ...(1)... kết cấu vật chất quyết định, mà do ... (2) quyết định\"",
+  "options": [
+   "(1) nguyên nhân, (2) hoàn cảnh bên ngoài",
+   "(1) Mối liên hệ bản chất bên trong, (2) nhân tố bên ngoài",
+   "(1) mối liên hệ bên ngoài, (2) mối liên hệ bên trong",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 199,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 127,
+  "stem": "Luận điểm nào sau đây là đúng?",
+  "options": [
+   "Mọi cái chung đều là cái tất yếu",
+   "Mọi cái chung đều không phải là cái tất yếu",
+   "Chỉ có cái chung được quyết định bởi bản chất nội tại của sự vật mới là cái tất yếu",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 200,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 128,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: Tất nhiên là cái chúng ta biết được nguyên nhân và chi phối được nó",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy vật siêu hình"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 201,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 129,
+  "stem": "Điền tập hợp từ vào chỗ trống của câu sau để được định nghĩa khái niệm nội dung: nội dung là những mặt, những yếu tố, những quá trình tạo nên sự vật",
+  "options": [
+   "Sự tác động",
+   "Sự kết hợp",
+   "Tổng hợp tất cả",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 202,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 130,
+  "stem": "Điền cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa phạm trù hình thức: Hình thức là ...(1)... của sự vật,là hệ thống ...(2)... giữa các yếu tố của sự vật.",
+  "options": [
+   "(1) các mặt các yếu tố,",
+   "(1) phương thức tồn tại và phát triển, (2) các mối liên hệ tương đối bền vững",
+   "(1) tập hợp tất cả những mặt, (2) mối liên hệ bền vững",
+   "Cả a, b, c đều sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 203,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 131,
+  "stem": "Điền cụm từ tích hợp vào câu sau để được khái niệm về hình thức: Hình thức là hệ thống giữa các yếu tố của sự vật.",
+  "options": [
+   "Mối liên hệ tương đối bền vững",
+   "Hệ thống các bước chuyển hoá",
+   "Mặt đối lập",
+   "Mâu thuẫn được thiết lập"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 204,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 132,
+  "stem": "Theo quan điểm của chủ nghĩa duy vật biện chứng luận điểm nào sau đây là sai?",
+  "options": [
+   "Không có hình thức tồn tại thuần tuý mà không chứa đựng nội dung",
+   "Nội dung nào cũng tồn tại trong một hình thức nhất định",
+   "Nội dung và hình thức hoàn toàn tách rời nhau",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 205,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 133,
+  "stem": "Điền cụm từ thích hợp vào câu sau để được định nghĩa khái niệm bản chất: Bản chất là tổng hợp tất cả những mặt, những mối liên hệ ...(1)...bên trong sự vật, quy định sự ...(2) của sự vật.",
+  "options": [
+   "(1) chung, (2) vận động và phát triển",
+   "(1) ngẫu nhiên, (2) tồn tại và biến đổi",
+   "(1) tất nhiên, tương đối ổn định, (2) vận động và phát triển",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 206,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 134,
+  "stem": "Điền cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm hiện tượng: Hiện tượng là của bản chất.",
+  "options": [
+   "Cơ sở",
+   "Nguyên nhân",
+   "Biểu hiện ra bên ngoài",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 207,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 135,
+  "stem": "Luận điểm sau đây thuộc lập trường triết học nào: \"Bản chất chỉ là tên gọi trống rỗng, do con người đặt ra, không tồn tại thực\"",
+  "options": [
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy vật biện chứng",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 208,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 136,
+  "stem": "Điền cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm hiện thực: \"Hiện thực là phạm trù triết học chỉ cái \"",
+  "options": [
+   "Mối liên hệ giữa các sự vật",
+   "Chưa có, chưa tồn tại",
+   "Hiện có đang tồn tại",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 209,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 137,
+  "stem": "Điền cụm từ thích hợp vào chỗ trống của câu sau để được định nghĩa khái niệm khả năng: \"Khả năng là phạm trù triết học chỉ khi có các điều kiện thích hợp\"",
+  "options": [
+   "Cái đang có, đang tồn tại",
+   "Cái chưa có, nhưng sẽ có",
+   "Cái không thể có",
+   "Cái tiền đề để tạo nên sự vật mới"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 210,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 138,
+  "stem": "Dấu hiệu để phân biệt khả năng với hiện thực là gì?",
+  "options": [
+   "Sự có mặt và không có mặt trên thực tế",
+   "Sự nhận biết được hay không nhận biết được",
+   "Sự xác định hay không xác định",
+   "Cả a, b, c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 211,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 139,
+  "stem": "Cho nhận thức chỉ là sự phức hợp những cảm giác của con người, đó là quan điểm của:",
+  "options": [
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy vật siêu hình"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 212,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 140,
+  "stem": "Luận điểm nào sau đây là quan điểm của chủ nghĩa duy vật biện chứng về bản chất của nhận thức",
+  "options": [
+   "Nhận thức là sự phản ánh hiện thực khách quan",
+   "Nhận thức là quá trình linh hồn hồi tưởng về thế giới ý niệm",
+   "Nhận thức là quá trình phản ánh một cách tích cực và sáng tạo hiện thực khách quan vào trong đầu óc con người và dựa trên cơ sở hoạt động thực tiễn",
+   "Cả a, b, c đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 213,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 141,
+  "stem": "Coi thực tiễn là cơ sở chủ yếu và trực tiếp nhất của nhận thức, là động lực, mục đích của nhận thức và là tiêu chuẩn của chân lý. Đây là một trong những nguyên tắc cơ bản của nhận thức luận của:",
+  "options": [
+   "CNDVBC",
+   "CNDV trước Mác",
+   "CNDT chủ quan",
+   "CNDT khách quan."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 214,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 142,
+  "stem": "Thực tiễn được hiểu là hoạt động vật chất của con người. Đó là quan niệm của",
+  "options": [
+   "CNDV trước Mác",
+   "CNDVBC",
+   "CNDT",
+   "a và b"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 215,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 143,
+  "stem": "Điền tập hợp từ thích hợp vào chỗ trống trong câu sau để được định nghĩa về phạm trù thực tiễn: \"Thực tiễn là toàn bộ những hoạt động , mang tính lịch sử - xã hội của con người nhằm cải biến tự nhiên và xã hội\"",
+  "options": [
+   "Vật chất",
+   "Tinh thần",
+   "Vật chất có mục đích",
+   "Tinh thần có mục đích"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 216,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 144,
+  "stem": "Điền tập hợp từ thích hợp vào chỗ trống trong câu sau để được định nghĩa về phạm trù thực tiễn: \"Thực tiễn là toàn bộ những hoạt động vật chất có mục đích, mang tính của con người nhằm cải tạo tự nhiên và xã hội\".",
+  "options": [
+   "Cá nhân",
+   "Tự giác",
+   "Lịch sử",
+   "Lịch sử - xã hội"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 217,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 145,
+  "stem": "Theo quan điểm của CNDVBC có bao nhiêu hình thức hoạt động thực tiễn cơ bản",
+  "options": [
+   "Có 2 hình thức",
+   "Có 3 hình thức",
+   "Có 4 hình thức",
+   "Có 5 hình thức."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 218,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 146,
+  "stem": "Những hình thức cơ bản của hoạt động thực tiễn",
+  "options": [
+   "Sản xuất vật chất.",
+   "Quan sát và thực nghiệm khoa học",
+   "Chính trị xã hội",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 219,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 147,
+  "stem": "Trong những hình thức cơ bản của hoạt động thực tiễn, hình thức nào là cơ bản nhất, có ý nghĩa quyết định đối với các hình thức khác",
+  "options": [
+   "Sản xuất vật chất",
+   "Chính trị xã hội",
+   "Quan sát và thực nghiệm khoa học",
+   "Không có hình thức nào"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 220,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 148,
+  "stem": "Hoạt động thực tiễn nào tạo ra của cải thiết yếu có tính quyết định đối với sự tinh tồn và phát triển con người",
+  "options": [
+   "Hoạt động sản xuất vật chất",
+   "Hoạt động chính trị xã hội",
+   "Hoạt động Thực nghiệm khoa học",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 221,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 149,
+  "stem": "Vai trò của thực tiễn đối với nhận thức là",
+  "options": [
+   "Thực tiễn là cơ sở, động lực và mục đích của nhận thức",
+   "Thực tiễn là tiêu chuẩn để kiểm tra chân lý",
+   "Thực tiễn là hiện thực hoá nhận thức",
+   "Phương án a và b"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 222,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 150,
+  "stem": "Quan điểm thực tiễn đòi hỏi nhận thức phải",
+  "options": [
+   "Xuất phát từ thực tiễn",
+   "Đi sâu vào thực tiễn",
+   "Coi trọng tổng kết thực tiễn",
+   "Cả a, b và"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 223,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 151,
+  "stem": "Giai đoạn nhận thức nào hình thành nên các cảm giác ở con người",
+  "options": [
+   "Nhận thức cảm tính",
+   "Nhận thức lý tính",
+   "Nhận thức lý luận",
+   "Cả a, b, và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 224,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 152,
+  "stem": "Giai đoạn nhận thức nào hình thành nên các tri giác",
+  "options": [
+   "Nhận thức cảm tính",
+   "Nhận thức lý tính.",
+   "Nhận thức lý luận",
+   "Phương án b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 225,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 153,
+  "stem": "Biểu tượng là hình thức nhận thức ở giai đoạn nào",
+  "options": [
+   "Nhận thức lý tính",
+   "Nhận thức khoa học",
+   "Nhận thức cảm tính",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 226,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 154,
+  "stem": "Nhận thức cảm tính có những hình thức nào",
+  "options": [
+   "Cảm giác",
+   "Tri giác",
+   "Biểu tượng",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 227,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 155,
+  "stem": "Nhận thức lý tính có những hình thức nào",
+  "options": [
+   "Khái niệm",
+   "Phán đoán",
+   "Suy luận",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 228,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 156,
+  "stem": "Khái niệm là hình thức nhận thức ở giai đoạn nào",
+  "options": [
+   "Cảm tính",
+   "Lý tính",
+   "Trực quan sinh động",
+   "Phương án a và b"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 229,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 157,
+  "stem": "Phán đoán là hình thức nhận thức ở giai đoạn nào",
+  "options": [
+   "Cảm tính",
+   "Lý tính",
+   "Cả a và b",
+   "Cả a,b,c đều sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 230,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 158,
+  "stem": "Suy luận là hình thức nhận thức thuộc giai đoạn nào",
+  "options": [
+   "Cảm tính",
+   "Lý tính",
+   "Cả a và b.",
+   "Cả a,b,c đều sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 231,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 159,
+  "stem": "Cảm giác màu sắc, mùi vị và nhiệt độ của sự vật là nhận thức thuộc giai đoạn nào",
+  "options": [
+   "Giai đoạn nhận thức cảm tính",
+   "Giai đoạn nhận thức Lý tính",
+   "Cả a và b đều đúng",
+   "Cả a,b đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 232,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 160,
+  "stem": "Nhận thức cảm tính có đặc điểm gì",
+  "options": [
+   "Phán ánh trực tiếp hiện thực khách quan",
+   "Phán ánh được những thuộc tính đa dạng, bên ngoài của sự vật",
+   "Chưa phản ánh được mối liên hệ bên trong, bản chất của sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 233,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 161,
+  "stem": "Nhận thức lý tính có những đặc điểm gì",
+  "options": [
+   "Phán ánh khái quát hiện thực khách quan",
+   "Phán ánh gián tiếp hiện thực khách quan",
+   "Phán ánh được những mối liên hệ bên trong bản chất của sự vật",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 234,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 162,
+  "stem": "Đâu là quan điểm về chân lý của chủ nghĩa duy vật biện chứng",
+  "options": [
+   "Chân lý là những luận điểm được nhiều người thừa nhận",
+   "Chân lý là luận điểm phản ánh đúng hiện thực khách quan và được thực tiễn kiểm nghiệm",
+   "Chân lý là những luận điểm của kẻ mạnh",
+   "Chân lý là những suy luận chính xác, không có mâu thuẫn"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 235,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 163,
+  "stem": "Chân lý có những tính chất gì",
+  "options": [
+   "Tính khách quan",
+   "Tính tương đối và tuyệt đối",
+   "Tính cụ thể",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 236,
+  "chapter": "Chương II: PHÉP BIỆN CHỨNG DUY VẬT",
+  "chapterNum": "II",
+  "num": 164,
+  "stem": "Để đề ra đường lối đúng đắn cho cách mạng Việt Nam, Đảng ta đã căn cứ vào đâu",
+  "options": [
+   "Điều kiện lịch sử cụ thể của đất nước",
+   "Những quan điểm lý luận của chủ nghĩa Mác - Lênin",
+   "Những kinh nghiệm của các nước trên thế giới",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 237,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 1,
+  "stem": "Bổ sung để được một câu đúng theo quan điểm triết học mácxít: “Sản xuất vật chất là đặc trưng của . . .”",
+  "options": [
+   "Con người hiện đại",
+   "Con người",
+   "Cả con người và động vật cao đẳng",
+   "Con người sống trong xã hội tư bản chủ nghĩa"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 238,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 2,
+  "stem": "Bổ sung để được một câu đúng theo quan điểm triết học mácxít: “Phương thức sản xuất là cách thức con người . . .”",
+  "options": [
+   "Quan hệ với tự nhiên.",
+   "Tái sản xuất giống loài.",
+   "Quan hệ với nhau trong sản xuất.",
+   "Thực hiện sản xuất vật chất ở mỗi giai đoạn lịch sử"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 239,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 3,
+  "stem": "Sản xuất xã hội là",
+  "options": [
+   "Sản xuất vật chất",
+   "Sản xuất tinh thần",
+   "Sản xuất ra chính bản thân con người",
+   "Cả a,b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 240,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 4,
+  "stem": "Lực lượng sản xuất biểu hiện mối quan hệ (MQH) nào?",
+  "options": [
+   "MQH giữa các yếu tố vật chất và tinh thần trong hoạt động sản xuất",
+   "MQH giữa con người với con người",
+   "MQH giữa con người với tự nhiên",
+   "MQH giữa con người với tự nhiên và với nhau"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 241,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 5,
+  "stem": "Quan hệ sản xuất biểu hiện mối quan hệ nào?",
+  "options": [
+   "MQH giữa các yếu tố tham gia vào quá trình sản xuất",
+   "MQH giữa con người với tự nhiên trong sản xuất",
+   "MQH giữa con người với con người trong sản xuất động",
+   "a, b và C đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 242,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 6,
+  "stem": "Lực lượng sản xuất bao gồm các yếu tố nào?",
+  "options": [
+   "Tư liệu sản xuất và người lao động",
+   "Tư liệu sản xuất, công cụ lao động và người lao động",
+   "Tư liệu sản xuất, công cụ lao động, người lao động và phương tiện lao",
+   "Tư liệu sản xuất, công cụ lao động, người lao động, phương tiện lao động và đối tượng lao động"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 243,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 7,
+  "stem": "Yếu tố mang tính cách mạng nhất trong lực lượng sản xuất là gì?",
+  "options": [
+   "Người lao động",
+   "Công cụ lao động",
+   "Phương tiện lao động",
+   "Tư liệu lao động"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 244,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 8,
+  "stem": "Quy luật (QL) xã hội nào giữ vai trò quyết định đối với sự vận động và phát triển của xã hội?",
+  "options": [
+   "QL về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất",
+   "QL tồn tại xã hội quyết định ý thức xã hội",
+   "QL cơ sở hạ tầng quyết định kiến trúc thượng tầng.",
+   "QL đấu tranh giai cấp"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 245,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 9,
+  "stem": "Thực chất của mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là gì?",
+  "options": [
+   "QH giữa đời sống vật chất và đời sống tinh thần xã hội",
+   "QH giữa kinh tế và chính trị",
+   "QH giữa các giai cấp có lợi ích đối kháng nhau",
+   "QH giữa tồn tại xã hội với ý thức xã hội"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 246,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 10,
+  "stem": "Theo quan điểm triết học mácxít, lực lượng sản xuất có thể có những tính chất gì?",
+  "options": [
+   "Tính quy mô lớn hay nhỏ.",
+   "Tính có tổ chức cao hay thấp.",
+   "Tính cá nhân hay tính xã hội.",
+   "Tính giản đơn hay phức tạp."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 247,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 11,
+  "stem": "Trình độ của lực lượng sản xuất biểu hiện ở chỗ nào?",
+  "options": [
+   "Nó sản xuất ra cái gì cho xã hội.",
+   "Trình độ của người lao động và công cụ lao động; việc tổ chức và phân công lao động.",
+   "Khối lượng sản phẩm nhiều hay ít mà xã hội tạo ra.",
+   "cả a, b, c đều đúng."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 248,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 12,
+  "stem": "Quan hệ nào có vai trò quyết định trong hệ thống các quan hệ sản xuất?",
+  "options": [
+   "Quan hệ sở hữu đối với tư liệu sản xuất.",
+   "Quan hệ tổ chức, quản lý quá trình sản xuất xã hội.",
+   "Quan hệ phân phối sản phẩm do xã hội sản xuất ra.",
+   "Cả a, b, c đều sai."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 249,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 13,
+  "stem": "Trong mối quan hệ biện chứng giữa lực lượng sản xuất (LLSX) và quan hệ sản xuất (QHSX) điều gì luôn xảy ra?",
+  "options": [
+   "LLSX quyết định QHSX.",
+   "QHSX quyết định LLSX.",
+   "Không cái nào quyết định cái nào.",
+   "Tùy thuộc vào điều kiện cụ thể của nền sản xuất xã hội mà xác định vai trò quyết định thuộc về QHSX hay LLSX."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 250,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 14,
+  "stem": "Vai trò của quan hệ sản xuất (QHSX) đối với lực lượng sản xuất (LLSX) biểu hiện như thế nào?",
+  "options": [
+   "QHSX kìm hãm LLSX.",
+   "QHSX thúc đẩy LLSX.",
+   "QHSX có thể thúc đẩy hay kìm hãm LLSX tuỳ thuộc vào sự phù hợp hay không phù hợp của nó với LLSX.",
+   "Lúc đầu, QHSX thúc đẩy LLSX, nhưng sau đó, QHSX kìm hãm LLSX."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 251,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 15,
+  "stem": "Cơ sở hạ tầng là khái niệm dùng để chỉ điều gì?",
+  "options": [
+   "Toàn bộ các quan hệ sản xuất của xã hội hợp thành kết cấu kinh tế của xã hội.",
+   "Toàn bộ lực lượng sản xuất của xã hội.",
+   "Toàn bộ lực lượng sản xuất và quan hệ sản xuất.",
+   "Các công trình được xây dựng phục vụ cho các hoạt động của xã hội"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 252,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 16,
+  "stem": "Bổ sung để được một câu đúng theo quan điểm triết học mácxít: “Cơ sở hạ tầng là nền tảng . . . của đời sống xã hội”.",
+  "options": [
+   "Vật chất - kỹ thuật",
+   "Tinh thần",
+   "Kinh tế",
+   "Vật chất và kinh tế"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 253,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 17,
+  "stem": "Đặc trưng của cơ sở hạ tầng được quy định bởi quan hệ sản xuất (QHSX) nào?",
+  "options": [
+   "QHSX tàn dư do xã hội trước để lại.",
+   "QHSX mầm mống của xã hội mai sau.",
+   "Tất cả các QHSX hiện có.",
+   "Cả a, b, c đều sai."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 254,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 18,
+  "stem": "Kiến trúc thượng tầng là khái niệm dùng để chỉ điều gì?",
+  "options": [
+   "Toàn bộ các quan hệ chính trị, pháp quyền hiện tồn trong xã hội.",
+   "Toàn bộ các tư tưởng và các tổ chức chính trị, pháp quyền của mọi giai cấp trong xã hội.",
+   "Toàn bộ các quan điểm, tư tưởng và các thiết chế xã hội tương ứng được hình thành trên cơ sở hạ tầng.",
+   "Toàn bộ các quan điểm, tư tưởng và các thiết chế của giai cấp thống trị trong xã hội được hình thành trên cơ sở hạ tầng."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 255,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 19,
+  "stem": "Trong mối quan hệ biện chứng giữa cơ sở hạ tầng (CSHT) và kiến trúc thượng tầng (KTTT) điều gì luôn xảy ra?",
+  "options": [
+   "CSHT quyết định KTTT.",
+   "KTTT quyết định CSHT.",
+   "Tuỳ thuộc vào thời đại kinh tế cụ thể mà xác định CSHT quyết định KTTT, hay KTTT quyết định CSHT.",
+   "Không cái nào quyết định cái nào"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 256,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 20,
+  "stem": "Lực lượng sản xuất có vai trò như thế nào trong một hình thái kinh tế - xã hội?",
+  "options": [
+   "Nền tảng vật chất - kỹ thuật của xã hội.",
+   "Bảo vệ trật tự kinh tế của xã hội.",
+   "Quy định thái độ và hành vi của con người trong xã hội.",
+   "Quy định mọi quan hệ xã hội"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 257,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 21,
+  "stem": "Phát triển bỏ qua chế độ tư bản chủ nghĩa (TBCN) ở nước ta hiện nay được hiểu như thế nào?",
+  "options": [
+   "Không xây dựng quan hệ sản xuất TBCN.",
+   "Bỏ qua mọi yếu tố gắn liền với phương thức sản xuất TBCN.",
+   "Bỏ qua việc xác lập vai trò thống trị của quan hệ sản xuất TBCN và sự thống trị của giai cấp tư sản.",
+   "Bỏ qua sự phát triển lực lượng sản xuất mang tính chất TBCN."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 258,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 22,
+  "stem": "Hình thức cộng đồng người đầu tiên trong lịch sử là",
+  "options": [
+   "Bộ lạc",
+   "Bộ tộc",
+   "Thị tộc",
+   "Dân tộc"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 259,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 23,
+  "stem": "Sắp xếp các hình thức cộng đồng người trong lịch sử theo thứ tự từ sớm đến muộn nhất.",
+  "options": [
+   "Thị tộc -\\> bộ tộc -\\> bộ lạc -\\> dân tộc",
+   "Bộ lạc -\\> bộ tộc -\\> thị tộc -\\> dân tộc",
+   "Thị tộc -\\> bộ lạc -\\> bộ tộc -\\> dân tộc",
+   "Thị tộc -\\> bộ lạc -\\> dân tộc -\\> bộ tộc"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 260,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 24,
+  "stem": "Sự khác nhau về địa vị của giai cấp trong hệ thống sản xuất là do cái gì quyết định?",
+  "options": [
+   "Do quan hệ đối với việc sở hữu tư liệu sản xuất",
+   "Do vai trò trong tổ chức, quản lý sản xuất và lao động xã hội",
+   "Do phương thức và quy mô thu nhập những sản phẩm lao động của xã hội.",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 261,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 25,
+  "stem": "Nguyên nhân quyết định trực tiếp cho sự ra đời giai cấp là gì? nào?",
+  "options": [
+   "Năng suất lao động cao có sản phẩm dư thừa",
+   "Sự phân công lao động xã hội đã phát triển",
+   "Chế độ tư hữu về tư liệu sản xuất",
+   "Công cụ bằng kim loại đã xuất hiện"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 262,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 26,
+  "stem": "Giai cấp đối kháng đầu tiên trong lịch sử xuất hiện trong xã hội",
+  "options": [
+   "Xã hội chiếm hữu nô lệ",
+   "Xã hội phomg kiến",
+   "Xã hội tư bản",
+   "Xã hội cộng sản nguyên thuỷ"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 263,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 27,
+  "stem": "Đâu là giai cấp cơ bản của một xã hội có giai cấp trong lịch sử?",
+  "options": [
+   "Những giai cấp gắn với phương thức sản xuất đang giữ địa vị thống trị.",
+   "Những giai cấp gắn với tàn dư của phương thức sản xuất cũ còn lại trong xã hội đương thời",
+   "Những giai cấp gắn với nhiều phương thức sản xuất trong lịch sử",
+   "Cả a.b.c đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 264,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 28,
+  "stem": "Trong xã hội chiếm hữu nô lệ, giai cấp nào là giai cấp cơ bản?",
+  "options": [
+   "Giai cấp chủ nô",
+   "Giai cấp nô lệ",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 265,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 29,
+  "stem": "Trong xã hội phong kiến giai cấp nào là giai cấp cơ bản",
+  "options": [
+   "Địa chủ phong kiến và nông dân",
+   "Chủ nô và nô lệ",
+   "Tư sản và vô sản",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 266,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 30,
+  "stem": "Trong xã hội tư bản giai cấp cơ bản là?",
+  "options": [
+   "Giai cấp tư sản và giai cấp địa chủ",
+   "Giai cấp vô sản",
+   "Giai cấp tư sản và vô sản",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 267,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 31,
+  "stem": "Giai cấp nào tiêu biểu cho bản chất của chế độ kinh tế - xã hội của xã hội tư bản chủ nghĩa?",
+  "options": [
+   "Giai cấp tư sản và vô sản",
+   "Giai cấp tư sản",
+   "Giai cấp vô sản",
+   "Tầng lớp trí thức"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 268,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 32,
+  "stem": "Thực chất của cuộc đấu tranh giai cấp là gì?",
+  "options": [
+   "Là cuộc đấu tranh giữa những bộ phận nhân dân này chống lại bộ phận nhân dân khác.",
+   "Là cuộc đấu tranh giành chính quyền nhà nước",
+   "Là cuộc đấu tranh giải quyết mâu thuẫn về lợi ích giữa quần chúng nhân dân bị áp bức, bóc lột chống lại giai cấp thống trị, bóc lột",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 269,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 33,
+  "stem": "Đấu tranh giai cấp xét đến cùng là nhằm mục đích gì?",
+  "options": [
+   "Phát triển sản xuất",
+   "Giải quyết mâu thuẫn giai cấp",
+   "Lật đổ sự thống trị của giai cấp thống trị",
+   "Giành lấy chính quyền nhà nước."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 270,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 34,
+  "stem": "Nguyên nhân khách quan của đấu tranh giai cấp là",
+  "options": [
+   "Sự bóc lột nặng nề của giai cấp thống trị",
+   "Sự trì trệ của chính quyền nhà nước",
+   "Sự tiến bộ của khoa học kỹ thuật",
+   "Mâu thuẫn giữa sự phát triển của lực lượng sản xuất đạt trình độ cao, mang tính xã hội hoá sâu rộng với quan hệ sản xuất dựa trên chế độ sở hữu tư nhân về tư liệu sản xuất đã trở nên lạc hậu"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 271,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 35,
+  "stem": "Nhận định nào sau đây là sai?",
+  "options": [
+   "Đấu tranh giai cấp là động lực duy nhất của sự phát triển của xã hội có giai cấp",
+   "Đấu tranh giai cấp là một trong những động lực phát triển của xã hội có giai cấp",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 272,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 36,
+  "stem": "Nhận định nào sau đây là sai?",
+  "options": [
+   "Đấu tranh giai cấp là động lực phát triển của mọi giai cấp.",
+   "Đấu tranh giai cấp chỉ là sự cản trở xã hội phát triển",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 273,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 37,
+  "stem": "Nhận định nào sau đây là đúng theo quan điểm của chủ nghĩa duy vật biện chứng?",
+  "options": [
+   "Đấu tranh giai cấp là một trong những động lực quan trọng của sự phát triển của xã hội có giai cấp.",
+   "Đấu tranh giai cấp không phải là động lực duy nhất của sự phát triển của xã hội có giai cấp",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 274,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 38,
+  "stem": "Trong quá trình phát triển của các phương thức sản xuất, giai cấp nào đại diện cho phương thức sản xuất mới tiến bộ",
+  "options": [
+   "Giai cấp tiên tiến cách mạng",
+   "Giai cấp thống trị bóc lột",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 275,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 39,
+  "stem": "Giai cấp nào thường bảo vệ quan hệ sản xuất đã lỗi thời?",
+  "options": [
+   "Giai cấp tiên tiến cách mạng",
+   "Giai cấp trung gian",
+   "Giai cấp thống trị bóc lột",
+   "Cả a, b và c đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 276,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 40,
+  "stem": "Vì sao giai cấp thống trị bóc lột lại bảo vệ quan hệ sản xuất đã lỗi thời?",
+  "options": [
+   "Lợi ích giai cấp thống trị gắn với quan hệ sản xuất lỗi thời",
+   "Vì không hiểu biết quy luật khách quan",
+   "Vì thói quen",
+   "Do cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 277,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 41,
+  "stem": "Nhận định nào sau đây là đúng?",
+  "options": [
+   "Đấu tranh giai cấp góp phần xoá bỏ các thế lực phản động",
+   "Đấu tranh giai cấp cải tạo bản thân giai cấp cách mạng",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 278,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 42,
+  "stem": "Cuộc đấu tranh giai cấp cuối cùng trong lịch sử loài người là cuộc đấu tranh giai cấp nào?",
+  "options": [
+   "Cuộc đấu tranh giữa chủ nô và nô lệ",
+   "Cuộc đấu tranh giữa tư sản và địa chủ phong kiến",
+   "Cuộc đấu tranh giữa tư sản và vô sản",
+   "Cả a,b và c đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 279,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 43,
+  "stem": "Nhận định nào sau đây là đúng?",
+  "options": [
+   "Hiện nay ở Việt Nam còn giai cấp và còn đấu tranh giai cấp",
+   "Hiện nay ở Việt Nam không còn giai cấp và đấu tranh giai cấp nữa",
+   "Hiện nay ở Việt Nam còn giai cấp nhưng không còn đấu tranh giai cấp",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 280,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 44,
+  "stem": "Nhận định nào sau đây trình bày đúng mục tiêu đấu tranh giai cấp ở Việt Nam hiện nay?",
+  "options": [
+   "Đấu tranh giai cấp ở nước ta hiện nay diễn ra trong điều kiện mới.",
+   "Đấu tranh giai cấp ở nước ta hiện nay có nội dung và hình thức mới.",
+   "Đấu tranh giai cấp ở nước ta hiện nay nhằm củng cố phát triển chế độ xã hội chủ nghĩa, bảo vệ độc lập dân tộc, chống áp bức bất công, chống bóc lột, chống nghèo nàn lạc hậu",
+   "Cả a, b và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 281,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 45,
+  "stem": "Đâu là nội dung cuộc đấu tranh giai cấp ở nước ta hiện nay?",
+  "options": [
+   "Khắc phục tình trạng nước nghèo kém phát triển",
+   "Giành chính quyền về tay nhân dân",
+   "Thực hiện công bằng xã hội, chống áp bức bất công",
+   "a và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 282,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 46,
+  "stem": "Đảng ta khẳng định động lực chủ yếu để phát triển đất nước hiện nay là gì?",
+  "options": [
+   "Đại đoàn kết toàn dân trên cơ sở liên minh giữa công nhân với nông dân và trí thức do Đảng lãnh đạo",
+   "Kết hợp hài hoà lợi ích cá nhân, tập thể và xã hội",
+   "Phát huy mọi tiềm năng của các thành phần kinh tế của toàn xã hội",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 283,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 47,
+  "stem": "Sự tồn tại các giai cấp đối kháng gắn với chế độ xã hội nào?",
+  "options": [
+   "Chế độ chiếm hữu nô lệ",
+   "chế độ phong kiến",
+   "Chế độ tư bản chủ nghĩa",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 284,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 48,
+  "stem": "Trong số các dấu hiệu về sự khác nhau của giai cấp sự khác nhau nào có ý nghĩa quyết định?",
+  "options": [
+   "Sự khác nhau về quan hệ của họ (giai cấp) đối với việc sở hữu những tư liệu sản xuất của xã hội",
+   "Khác nhau về vai trò của họ trong tổ chức quản lý quá trình sản xuất, tổ chức quản lý lao động xã hội",
+   "Khác nhau về phương thức và quy mô thu nhập những sản phẩm lao động xã hội",
+   "Cả a,b và c đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 285,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 49,
+  "stem": "Trong xã hội có giai cấp, giai cấp nào thống trị xã hội?",
+  "options": [
+   "Giai cấp chiếm phần đông đảo nhất trong dân cư",
+   "Giai cấp có tư tưởng tiến bộ nhất trong xã hội",
+   "Giai cấp nắm tư liệu sản xuất của xã hội",
+   "Giai cấp nắm được tri thức khoa học"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 286,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 50,
+  "stem": "Nhân tố chi phối sự phân hoá của các tầng lớp trung gian là gì?",
+  "options": [
+   "Do ý chí của giai cấp thống trị",
+   "Do mong muốn chủ quan của tầng lớp trung gian",
+   "Do lợi ích của các tầng lớp trung gian",
+   "Cả a,b và c đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 287,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 51,
+  "stem": "Trong mỗi giai đoạn phát triển cụ thể của lịch sử, lực lượng tiêu biểu và lãnh đạo dân tộc là ai?",
+  "options": [
+   "Giai cấp có tư tưởng tiên tiến",
+   "Giai cấp chiếm số đông đảo nhất trong dân cư",
+   "Giai cấp nào có lợi ích gắn liền với phương thức sản xuất thồng trị",
+   "Cả a,b và c đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 288,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 52,
+  "stem": "Lợi ích của giai cấp thống trị và lợi ích dân tộc quan hệ với nhau như thế nào?",
+  "options": [
+   "Luôn luôn thống nhất với nhau",
+   "Không phải khi nào cũng thống nhất với nhau",
+   "Có khi trái ngượi nhau",
+   "Phương án b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 289,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 53,
+  "stem": "Trong xã hội còn giai cấp đối kháng và còn đấu tranh giai cấp, vấn đề quan hệ giai cấp và dân tộc được giải quyết dựa trên cái gì?",
+  "options": [
+   "Trên lập trường giai cấp nhất định",
+   "Trên sự thoả thuận của các giai cấp",
+   "Trên ý muốn chủ quan của một cá nhân nhất định",
+   "Cả a,b và c đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 290,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 54,
+  "stem": "Trong xã hội xã hội chủ nghĩa lợi ích giai cấp và lợi ích dân tộc về cơ bản là?",
+  "options": [
+   "Đối lập nhau.",
+   "Phù hợp với nhau",
+   "a và b đều sai",
+   "Cả a và b đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 291,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 55,
+  "stem": "Nhận định nào sau đây đúng với quan điểm của CNDVBC?",
+  "options": [
+   "Ngày nay, ở nước ta mối quan hệ giữa các giai cấp và các tầng lớp chỉ là hợp tác, không còn đấu tranh",
+   "Ngày nay, ở nước ta mối quan hệ giữa các giai cấp và các tầng lớp chủ yếu là hợp tác và đấu tranh trong nội bộ nhân dân nhằm tăng cường đoàn kết",
+   "Cả a và b đều đúng",
+   "Cả a và b đều sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 292,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 56,
+  "stem": "Cơ sở khoa học tự nhiên của quan niệm “con người là sản phẩm của quá trình phát triển lâu dài của thế giới tự nhiên”",
+  "options": [
+   "Học thuyết tế bào",
+   "Học thuyết di truyền",
+   "Học thuyết tiến hoá",
+   "Cả a,b và c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 293,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 57,
+  "stem": "Yếu tố nào trong các yếu tố sau đây có vai quyết định quá trình con người tách ra khỏi tự nhiên?",
+  "options": [
+   "Lao động",
+   "Đạo đức",
+   "Sự thay đổi của điều kiện tự nhiên",
+   "Tình yêu"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 294,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 58,
+  "stem": "Xác định yếu tố căn bản nhất phân biệt con người với động vật?",
+  "options": [
+   "Tôn giáo",
+   "Ý thức",
+   "Đạo đức",
+   "Lao động"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 295,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 59,
+  "stem": "Tác giả của câu sau là ai? “Bản chất con người không phải là cái trừu tượng cố hữu của những cá nhân riêng biệt. Trong tính hiện thực của nó, bản chất con người là tổng hoà những mối quan hệ xã hội”",
+  "options": [
+   "C. Mác",
+   "Ph. Ăngghen",
+   "V.I. Lênin",
+   "Cả a,b và c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 296,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 60,
+  "stem": "Yếu tố nào trong các yếu tố sau là động lực chính của các cuộc cách mạng xã hội?",
+  "options": [
+   "Tư tưởng tiên tiến",
+   "Vĩ nhân",
+   "Quần chúng nhân dân",
+   "Chiến tranh"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 297,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 61,
+  "stem": "Xác định phẩm chất chung cho cả lãnh tụ và vĩ nhân trong những phẩm chất sau:",
+  "options": [
+   "Có năng lực tập hợp quần chúng nhân dân",
+   "Tri thức uyên bác",
+   "Tài năng kiệt xuất",
+   "Cả b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 298,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 62,
+  "stem": "Trong lịch sử dân tộc, chế độ nào sau đây ra đời đầu tiên?",
+  "options": [
+   "Mẫu quyền",
+   "Phụ quyền",
+   "Đồng thời",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 299,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 63,
+  "stem": "Mối quan hệ giữa mặt khách quan và mặt chủ quan của tiến trình lịch sử nhân loại đã được C.Mác đặt ra và giải quyết bằng những cặp phạm trù nào sau đây?",
+  "options": [
+   "Hoạt động tự giác và hoạt động tự phát trong sự phát triển lịch sử",
+   "Tồn tại xã hội và ý thức xã hội, tất yếu và tự do, điều kiện khách quan và nhân tố chủ quan.",
+   "Cả a và b.",
+   "Cá nhân và xã hội, dân tộc và nhân loại"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 300,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 64,
+  "stem": "Quy luật xã hội nào giữ vai trò quyết định đối với sự vận động, phát triển của xã hội?",
+  "options": [
+   "Quy luật về sự phù hợp của QHSX với trình độ của LLSX",
+   "Quy luật tồn tại xã hội quyết định ý thức xã hội",
+   "Quy luật cơ sở hạ tầng quyết định kiến trúc thượng tầng",
+   "Quy luật đấu tranh giai cấp"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 301,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 65,
+  "stem": "Hình thức vận động nào là cao nhất?",
+  "options": [
+   "Vận động sinh học",
+   "Vận động vật lý",
+   "Vận động xã hội",
+   "Cả a và c"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 302,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 66,
+  "stem": "Nền tảng chung của các cơ cấu xã hội cụ thể là:",
+  "options": [
+   "Trình độ phát triển của LLSX",
+   "Mối quan hệ kinh tế giữa người và người",
+   "Kiến trúc thượng tầng của xã hội",
+   "Cả a và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 303,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 67,
+  "stem": "Nhận định nào sau đây là sai?",
+  "options": [
+   "Xã hội loài người phát triển không tuân theo quy luật",
+   "Xã hội loài người phát triển theo những quy luật khách quan",
+   "Xã hội loài người phát triển theo những quy luật phổ biến và những quy luật đặc thù",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 304,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 68,
+  "stem": "Để tồn tại và phát triển...",
+  "options": [
+   "Xã hội loài người phải tuân theo những quy luật tự nhiên",
+   "Xã hội loài người phải tuân theo những quy luật xã hội",
+   "Xã hội loài người phải tuân theo những quy luật của tự nhiên và những quy luật của xã hội",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 305,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 69,
+  "stem": "Hãy tìm câu đúng.",
+  "options": [
+   "Chỉ có quy luật tự nhiên mang tính khách quan.",
+   "Chỉ có quy luật xã hội mang tính khách quan.",
+   "Cả quy luật tự nhiên và quy luật xã hội mang tính khách quan",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 306,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 70,
+  "stem": "Ý kiến nào sau đây là bất hợp lý?",
+  "options": [
+   "Thông qua lao động sản xuất, con người đã thu nhận các dòng vật chất, năng lượng từ môi trường tự nhiên.",
+   "Nền sản xuất xã hội là phương thức trao đổi chất giữa xã hội và tự nhiên",
+   "Cần sử dụng đến mức tối đa các nguồn tài nguyên thiên nhiên phục vụ cho nhu cầu của con người",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 307,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 71,
+  "stem": "Câu nào sau đây không đúng?",
+  "options": [
+   "Lực lượng sản xuất là đặc trưng cơ bản của mỗi hình thức kinh tế xã hội",
+   "LLSX biểu hiện trình độ chinh phục tự nhiên của con người.",
+   "LLSX là nguồn gốc sâu xa của những biến đổi to lớn trong xã hội",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 308,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 72,
+  "stem": "Hãy chỉ ra câu sai trong các câu sau đây?",
+  "options": [
+   "Quy luật xã hội diễn ra thông qua hoạt động của con người",
+   "Quy luật xã hội thường biến dạng theo hoàn cảnh lịch sử trong từng giai đoạn, từng nước khác nhau.",
+   "Quy luật xã hội thường diễn ra trong một thời gian rất dài.",
+   "Quy luật xã hội phụ thuộc vào ý thức chủ quan của con người"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 309,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 73,
+  "stem": "Mệnh đề nào sau đây là sai?",
+  "options": [
+   "Mối quan hệ giữa xã hội và tự nhiên phụ thuộc vào trình độ phát triển xã hội.",
+   "Mối quan hệ giữa xã hội và tự nhiên phụ thuộc vào trình độ nhận thức và vận dụng quy luật trong hoạt động thực tiễn.",
+   "Mối quan hệ giữa xã hội và tự nhiên phụ thuộc vào đặc điểm văn hoá truyền thống của mỗi nước",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 310,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 74,
+  "stem": "Quy luật quan hệ sản xuất phù hợp với trình độ của LLSX là quy luật:",
+  "options": [
+   "Hoạt động trong hiện thực khách quan",
+   "Hoạt động trong giới tự nhiên",
+   "Hoạt động trong xã hội",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 311,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 75,
+  "stem": "Quy luật xã hội là quy luật:",
+  "options": [
+   "Không mang tính khách quan, vì nó thể hiện thông qua hoạt động có ý thức của con người",
+   "Mang tính khách quan và tính phổ biến",
+   "Chỉ biểu hiện trong một số hình thái kinh tế xã hội",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 312,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 76,
+  "stem": "Quy luật đấu tranh giai cấp hoạt động trong xã hội nào?",
+  "options": [
+   "Công xã nguyên thuỷ",
+   "Trong xã hội phong kiến",
+   "Trong suốt quá trình lịch sử",
+   "Cả a và b"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 313,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 77,
+  "stem": "Câu nào sau đây là sai?",
+  "options": [
+   "Con người có thể sáng tạo ra quy luật",
+   "Con người có thể nhận thức quy luật",
+   "Con người có thể vận dụng quy luật",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 314,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 78,
+  "stem": "Theo quan niệm duy vật lịch sử,...",
+  "options": [
+   "Tự do là nhận thức và hành động theo quy luật của tính tất yếu",
+   "Tự do là tuỳ ý lựa chọn những quy luật khách quan.",
+   "Tự do là theo đuổi những mục đích của mình trong quá trình chinh phục tự nhiên",
+   "Cả a, b,c đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 315,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 79,
+  "stem": "C.Mác viết: “Trong tính hiện thực của nó, bản chất con người là tổng hòa những mối quan hệ xã hội”. Điều này có nghĩa gì?",
+  "options": [
+   "C.Mác bác bỏ mặt tự nhiên, sinh học trong đời sống con người.",
+   "C.Mác nhấn mạnh bản chất xã hội của con người.",
+   "Mác nhấn mạnh bản chất của con người mang tính trừu tượng.",
+   "Cả a, b và c"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 316,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 80,
+  "stem": "Theo quan niệm triết học mácxít, con người là gì?",
+  "options": [
+   "Là sản phẩm của lịch sử.",
+   "Là chủ thể của lịch sử.",
+   "Vừa là sản phẩm vừa là chủ thể của lịch sử.",
+   "Vừa là sản phẩm vừa là chủ thể của tự nhiên."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 317,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 81,
+  "stem": "Quan điểm coi “con người là chủ thể của lịch sử” được hiểu như thế nào?",
+  "options": [
+   "Con người là trung tâm của vũ trụ.",
+   "Con người là ông chủ, các loài sinh vật khác là nô lệ.",
+   "Con người nắm vững và vận dụng sáng tạo các quy luật khách quan tác động vào tự nhiên, xã hội thúc đẩy nó phát triển phù hợp với nhu cầu của mình.",
+   "Con người có thể điều khiển lịch sử phát triển theo ý muốn tốt đẹp của riêng mình."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 318,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 82,
+  "stem": "Quần chúng nhân dân là ai?",
+  "options": [
+   "Là những người sản xuất ra của cải vật chất, những bộ phận dân cư chống lại giai cấp thống trị, những bộ phận thúc đẩy sự tiến bộ xã hội.",
+   "Chỉ những người thuộc giai cấp bị trị.",
+   "Quần chúng nhân dân là bộ phân có cùng chung lợi ích căn bản bao gồm những thành phần, những tầng lớp và những giai cấp liên kết lại thành tập thể dưới sự lãnh đạo của một cá nhân, một tổ chức hay một đảng phái nhằm giải quyết những vấn đề kinh tế, chính trị, xã hội của một thời đại nhất định.",
+   "Chỉ những bộ phận nghèo khổ, thất học trong xã hội."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 319,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 83,
+  "stem": "Theo quan điểm triết học mácxít, vai trò quyết định lịch sử thuộc về ai trong xã hội?",
+  "options": [
+   "Các lãnh tụ, vĩ nhân kiệt xuất.",
+   "Quần chúng nhân dân.",
+   "Các giai cấp bị trị có tinh thần cách mạng triệt để nhất.",
+   "Các chính đảng cách mạng, có sự ủng hộ đông đảo của quần chúng nhân dân trong xã hội."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 320,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 84,
+  "stem": "Bổ sung để được một câu đúng theo quan điểm triết học mácxít: “Hình thái kinh tế - xã hội là phạm trù của chủ nghĩa duy vật lịch sử dùng để chỉ xã hội…”",
+  "options": [
+   "Ở từng giai đoạn lịch sử nhất định.",
+   "Cộng sản nguyên thuỷ, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa và xã hội chủ nghĩa.",
+   "Có giai cấp đối kháng nhau.",
+   "Cả a, b và c đều đúng."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 321,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 85,
+  "stem": "Về cấu trúc, hình thái kinh tế - xã hội bao gồm những bộ phận nào?",
+  "options": [
+   "Giai cấp cơ bản và giai cấp không cơ bản.",
+   "Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng.",
+   "Nhà nước, chính đảng, đoàn thể.",
+   "Các quan hệ sản xuất của xã hội."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 322,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 86,
+  "stem": "Lực lượng sản xuất có vai trò như thế nào trong một hình thái kinh tế - xã hội?",
+  "options": [
+   "Nền tảng vật chất - kỹ thuật của xã hội.",
+   "Bảo vệ trật tự kinh tế của xã hội.",
+   "Quy định thái độ và hành vi của con người trong xã hội.",
+   "Quy định mọi quan hệ xã hội."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 323,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 87,
+  "stem": "Kiến trúc thượng tầng có vai trò gì trong một hình thái kinh tế - xã hội? gì?",
+  "options": [
+   "Duy trì, bảo vệ cho cơ sở hạ tầng sinh ra nó.",
+   "Luôn kìm hãm sự phát triển cơ sở hạ tầng.",
+   "Luôn thúc đẩy sự phát triển cơ sở hạ tầng.",
+   "Cả a, b và c"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 324,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 88,
+  "stem": "Triết học Mác dựa trên điều gì để phân chia lịch sử của nhân loại?",
+  "options": [
+   "Hình thức nhà nước.",
+   "Hình thức tôn giáo.",
+   "Hình thái ý thức xã hội.",
+   "Hình thái kinh tế - xã hội."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 325,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 89,
+  "stem": "Nguồn gốc vận động và phát triển của hình thái kinh tế - xã hội là",
+  "options": [
+   "Sự tăng lên không ngừng của năng xuất lao động.",
+   "Sự phát triển liên tục của lực lượng sản xuất.",
+   "Quần chúng nhân dân không ngừng nổi dậy đấu tranh chống các thế lực phản động trong xã hội. hóa.",
+   "Mâu thuẫn giai - tầng trong xã hội, sự thay đổi của quan hệ sản xuất."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 326,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 90,
+  "stem": "Sự vận động của hình thái kinh tế - xã hội bị chi phối bởi cái gì?",
+  "options": [
+   "Điều kiện, tình hình của thế giới; môi trường tự nhiên, truyền thống văn",
+   "Các quy luật khách quan của xã hội.",
+   "Ý muốn tốt đẹp của các vĩ nhân, lãnh tụ; khát vọng cháy bỏng của đông đảo quần chúng nhân dân nghèo khổ.",
+   "Cả a, b và c"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 327,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 91,
+  "stem": "Giá trị khoa học của học thuyết hình thái kinh tế - xã hội là gì?",
+  "options": [
+   "Giúp hiểu bản chất con người và xã hội loài người.",
+   "Chỉ ra quy luật vận động của tự nhiên và xã hội.",
+   "Giúp hiểu đầy đủ, cụ thể từng thời đại lịch sử, từng quốc gia dân tộc.",
+   "Chỉ ra sự phát triển của lịch sử nhân loại là một quá trình lịch sử - tự nhiên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 328,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 92,
+  "stem": "Điều gì là nguyên nhân trực tiếp làm xuất hiện nhà nước?",
+  "options": [
+   "Sự thỏa thuận của mọi tầng lớp trong xã hội.",
+   "Những mâu thuẫn giai cấp không thể điều hòa được.",
+   "Lý tưởng cao đẹp của các lãnh tụ cách mạng kết hợp các giai tầng lại với nhau.",
+   "Do sự xung đột của các thế lực tôn giáo trong xã hội."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 329,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 93,
+  "stem": "Vấn đề cơ bản đòi hỏi mọi cuộc cách mạng xã hội phải giải quyết là gì?",
+  "options": [
+   "Giành chính quyền.",
+   "Xây dựng lực lượng vũ trang.",
+   "Cải cách hiệu quả chính quyền cũ.",
+   "Tiêu diệt hoàn toàn giai cấp thống trị phản cách mạng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 330,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 94,
+  "stem": "Giai cấp (GC) nào có thể trở thành GC lãnh đạo cách mạng xã hội?",
+  "options": [
+   "GC có mâu thuẫn với giai cấp thống trị và có những lãnh tụ kiệt xuất.",
+   "GC đại biểu cho phương thức sản xuất mới.",
+   "GC có mâu thuẫn gay gắt với giai cấp thống trị.",
+   "GC cấp vô sản."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 331,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 95,
+  "stem": "Cách mạng xã hội chỉ có thể giành thắng lợi khi nào?",
+  "options": [
+   "Khi có lãnh tụ kiệt xuất lãnh đạo.",
+   "Khi tình thế và thời cơ cách mạng xuất hiện đầy đủ.",
+   "Khi xuất hiện điều kiện khách quan và sự chín muồi của nhân tố chủ quan.",
+   "Khi nhân tố chủ quan chín muồi, lãnh tụ kiệt xuất xuất hiện."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 332,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 96,
+  "stem": "Yếu tố nào không thuộc về ý thức xã hội?",
+  "options": [
+   "Quan điểm, tư tưởng của con người.",
+   "Truyền thống văn hóa của một dân tộc.",
+   "Môi trường sống của con người.",
+   "Tình cảm, tâm trạng của các giai - tầng."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 333,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 97,
+  "stem": "Theo quan điểm triết học mácxít, luận điểm nào đúng?",
+  "options": [
+   "Tồn tại xã hội và ý thức xã hội đều bị chi phối bởi Thượng đế.",
+   "Ý thức xã hội quyết định tồn tại xã hội.",
+   "Tồn tại xã hội và ý thức xã hội không ảnh hưởng gì đến nhau.",
+   "Cả a, b và c đều sai."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 334,
+  "chapter": "Chương III: CHỦ NGHĨA DUY VẬT LỊCH SỬ",
+  "chapterNum": "III",
+  "num": 98,
+  "stem": "Theo quan điểm triết học mácxít, luận điểm nào sai?",
+  "options": [
+   "Ý thức xã hội có tính độc lập tương đối.",
+   "Ý thức xã hội quyết định tồn tại xã hội.",
+   "Ý thức xã hội phản ánh tồn tại xã hội.",
+   "Không phải bất cứ tư tưởng, quan niệm lý luận nào cũng phản ánh rõ ràng và trực tiếp những quan hệ kinh tế của thời đại."
+  ],
+  "answer": 1
+ }
+]

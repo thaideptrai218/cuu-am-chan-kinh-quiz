@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#170d0b">
+<title>Tam Quốc Chiến Kinh — Ôn tập Triết học Mác-Lênin</title>
+
+<!-- Fonts (display=swap + strong system fallbacks so the app stays readable when opened offline from disk):
+     · Lora        — display serif for title/stems (full Vietnamese subset).
+     · Be Vietnam Pro — UI/body, built for Vietnamese.
+     · Ma Shan Zheng — Chinese brush-calligraphy, used ONLY for Han ornaments
+                       (banners, seals, Xiangqi piece glyphs). Latin-only weight; CJK
+                       system fallback covers it if the network is unavailable.
+     Vietnamese diacritics always render via Lora / Be Vietnam Pro — never the Han font. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+
+<style>
+/* =====================================================================
+   THEME TOKENS — "Sơn mài đêm trận" (dark, default) & "Bản đồ hành quân" (light)
+   Tam Quốc Chiến: vermilion/imperial RED dominates, imperial GOLD is the key
+   accent (banners · frames · victory · correct), bronze + a touch of jade are
+   secondary. Correct = gold/jade · Wrong = ember red. Never pure black/neon.
+   NOTE: legacy var names --jade / --gold / --cinnabar are preserved so the whole
+   stylesheet keeps working; their VALUES are retuned for the war palette.
+   New semantic aliases (--red / --ember / --bronze) layer on top.
+   ===================================================================== */
+:root[data-theme="dark"]{
+  --ink-0:#0d0705;          /* deepest void behind the page */
+  --ink-1:#170d0b;          /* page base — deep warm lacquer, not #000 */
+  --paper:#22130f;          /* panel / card surface — lacquered wood */
+  --paper-2:#2c1813;        /* raised surface (options, inputs) */
+  --paper-3:#3a201a;        /* hover / active fill */
+  --line:#5a3327;           /* hairline borders — bronze-on-lacquer */
+  --line-soft:#3d231b;
+  --text:#f3e7d4;           /* warm ivory ink on lacquer */
+  --text-strong:#fdf3e0;
+  --muted:#c0a487;          /* faded parchment */
+  --muted-2:#8a6b54;
+  /* "jade" alias kept; now the imperial GOLD used for correct/structure/frames */
+  --jade:#e8c873;
+  --jade-deep:#d4af37;
+  --jade-fill:rgba(212,175,55,.16);
+  --jade-line:rgba(212,175,55,.5);
+  /* "gold" alias kept; now bronze/secondary structure */
+  --gold:#e8c873;
+  --gold-soft:rgba(212,175,55,.16);
+  /* "cinnabar" alias kept; now imperial RED — the dominant color + wrong/ember */
+  --cinnabar:#d4332e;
+  --cinnabar-deep:#9c2420;
+  --cinnabar-fill:rgba(193,39,45,.18);
+  --cinnabar-line:rgba(212,51,46,.55);
+  /* new semantic aliases */
+  --red:#c1272d;            /* imperial vermilion — banners, seal, dominant */
+  --red-bright:#d4332e;
+  --red-deep:#7e1c19;
+  --ember:#a32a22;          /* darker ember for wrong-answer fills */
+  --bronze:#b9824a;
+  --bronze-soft:rgba(185,130,74,.16);
+  --jade-acc:#5bbfa0;       /* the literal jade accent (secondary highlight) */
+  --gold-pure:#e8c873;
+  --gold-deep:#d4af37;
+  --shadow:0 20px 44px -22px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,221,160,.05);
+  --inner:inset 0 2px 9px rgba(0,0,0,.45);
+  --grain-op:.06;           /* paper grain strength */
+  --vignette: radial-gradient(120% 80% at 50% -8%, rgba(212,175,55,.08), transparent 58%);
+  /* "Tĩnh & tinh tế" calm-battlefield layer tints (retuned for daylight below).
+     Kept LOW so body text contrast never drops in either theme. */
+  --dust-op:.10;               /* gold-dust speckle strength (dark) */
+  --vig-warm:radial-gradient(140% 96% at 50% 118%, rgba(126,28,25,.22), transparent 60%); /* warm hearth glow at the foot */
+}
+:root[data-theme="light"]{
+  --ink-0:#e7d8b6;
+  --ink-1:#efe1c2;          /* aged war-map parchment cream */
+  --paper:#f8efd6;          /* card surface — lighter parchment */
+  --paper-2:#f0e3c2;
+  --paper-3:#e7d5ac;
+  --line:#cdb583;
+  --line-soft:#ddca9f;
+  --text:#2a1d12;           /* warm ink-black */
+  --text-strong:#1d130a;
+  --muted:#7a6242;
+  --muted-2:#a78f63;
+  --jade:#a67c1f;           /* gold retuned for daylight (correct/structure) */
+  --jade-deep:#8a6414;
+  --jade-fill:rgba(166,124,31,.14);
+  --jade-line:rgba(166,124,31,.45);
+  --gold:#a67c1f;
+  --gold-soft:rgba(166,124,31,.15);
+  --cinnabar:#b62a25;       /* imperial red for daylight */
+  --cinnabar-deep:#8d1f1b;
+  --cinnabar-fill:rgba(182,42,37,.11);
+  --cinnabar-line:rgba(182,42,37,.42);
+  --red:#b62a25;
+  --red-bright:#c1272d;
+  --red-deep:#7e1c19;
+  --ember:#9c2420;
+  --bronze:#8a6232;
+  --bronze-soft:rgba(138,98,50,.14);
+  --jade-acc:#2f9277;
+  --gold-pure:#b8902c;
+  --gold-deep:#8a6414;
+  --shadow:0 16px 34px -22px rgba(80,50,15,.42), inset 0 1px 0 rgba(255,250,235,.55);
+  --inner:inset 0 2px 6px rgba(120,80,30,.13);
+  --grain-op:.05;
+  --vignette: radial-gradient(120% 80% at 50% -8%, rgba(166,124,31,.1), transparent 58%);
+  /* Daylight retune — ink ridges read as soft sepia haze on parchment; the
+     gold dust is fainter still so it never muddies the bright background. */
+  --dust-op:.06;
+  --vig-warm:radial-gradient(140% 96% at 50% 118%, rgba(138,98,50,.12), transparent 60%);
+}
+:root{
+  --radius:16px; --radius-sm:11px; --radius-lg:22px;
+  --serif:"Lora", Georgia, "Times New Roman", "Noto Serif", serif;
+  --sans:"Be Vietnam Pro", system-ui, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  /* Han brush-calligraphy ornament font — decorative Chinese glyphs ONLY.
+     Never used for Vietnamese content; CJK system fonts cover the fallback. */
+  --han:"Ma Shan Zheng","KaiTi","STKaiti","Songti SC","Noto Serif SC",serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --step:clamp(1px,.4vw,3px);
+}
+
+/* ===================== RESET / BASE ===================== */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; font-family:var(--sans); color:var(--text);
+  line-height:1.55; font-size:16px; letter-spacing:.005em;
+  background:var(--ink-1);
+  transition:background-color .5s var(--ease), color .35s var(--ease);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  min-height:100dvh;
+}
+/* Atmospheric layers (CSS-only, fixed, no scroll repaint):
+   ::before — lacquer vignette + warm red/gold field-glow + faint cloud (雲)
+              lattice + a quiet WARM HEARTH glow at the very foot, all low-opacity.
+   ::after  — fine turbulence paper grain.
+   The layered INK-MOUNTAIN ranges and the slow GOLD-DUST drift live on the
+   dedicated `.ambient` element below so the dust can animate on its own GPU
+   layer without ever repainting these static gradients (60fps, no scroll cost).
+   "Tĩnh & tinh tế": every layer stays faint so body contrast holds in BOTH themes. */
+body::before, body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0}
+body::before{
+  background:
+    var(--vignette),
+    var(--vig-warm),
+    radial-gradient(95% 55% at 50% 0%, rgba(193,39,45,.10), transparent 62%),
+    radial-gradient(85% 65% at 100% 0%, rgba(212,175,55,.06), transparent 60%),
+    /* cloud-scroll lattice, very faint */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='130' height='130'%3E%3Cg fill='none' stroke='%23d4af37' stroke-width='1.1' opacity='0.05'%3E%3Cpath d='M10 40 q14 -16 28 0 q14 16 28 0'/%3E%3Cpath d='M70 95 q14 -16 28 0 q14 16 28 0'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:auto,auto,auto,auto,130px 130px;
+}
+body::after{
+  opacity:var(--grain-op); mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:160px 160px;
+}
+
+/* ===== AMBIENT SCENE — "battlefield at rest" (calm, near-static) =====
+   Three faint distant INK-MOUNTAIN ranges pinned to the foot of the viewport
+   (parallax-of-stillness: far ridges sit higher & lighter), plus a barely-
+   perceptible drifting GOLD-DUST / ember speckle. Fixed, behind everything,
+   pointer-events:none. Ridge tint follows --mtn-* per theme; dust follows
+   --dust-color / --dust-op so the scene re-tunes for dark vs daylight.
+   Mountains are static (no animation); only the dust layer drifts, extremely
+   slowly, and is frozen entirely under prefers-reduced-motion. */
+.ambient{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ambient i{position:absolute;inset:0;display:block}
+/* gold-dust / ember speckle — tileable SVG of scattered dots; the dot fill is
+   black so the layer can be TINTED entirely by --dust-op (strength) on a warm
+   `background-color`-free layer; dark uses gold dots, light uses bronze dots
+   via the theme-scoped fills below. Drifts up-and-sideways over minutes, loops. */
+.ambient .dust{
+  opacity:var(--dust-op);
+  background-size:260px 260px;
+  background-repeat:repeat;
+  animation:dust-drift 130s linear infinite;
+  will-change:transform;
+}
+:root[data-theme="dark"] .ambient .dust{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cg fill='%23e8c873'%3E%3Ccircle cx='30' cy='44' r='1.4'/%3E%3Ccircle cx='120' cy='20' r='1'/%3E%3Ccircle cx='210' cy='70' r='1.6'/%3E%3Ccircle cx='75' cy='130' r='1.1'/%3E%3Ccircle cx='180' cy='160' r='1.3'/%3E%3Ccircle cx='240' cy='210' r='1'/%3E%3Ccircle cx='40' cy='200' r='1.5'/%3E%3Ccircle cx='150' cy='240' r='1.2'/%3E%3Ccircle cx='100' cy='90' r='.9'/%3E%3C/g%3E%3C/svg%3E");}
+:root[data-theme="light"] .ambient .dust{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cg fill='%238a6232'%3E%3Ccircle cx='30' cy='44' r='1.4'/%3E%3Ccircle cx='120' cy='20' r='1'/%3E%3Ccircle cx='210' cy='70' r='1.6'/%3E%3Ccircle cx='75' cy='130' r='1.1'/%3E%3Ccircle cx='180' cy='160' r='1.3'/%3E%3Ccircle cx='240' cy='210' r='1'/%3E%3Ccircle cx='40' cy='200' r='1.5'/%3E%3Ccircle cx='150' cy='240' r='1.2'/%3E%3Ccircle cx='100' cy='90' r='.9'/%3E%3C/g%3E%3C/svg%3E");}
+/* the three ridge silhouettes, each its own pinned SVG band. The silhouette
+   fill is set per theme (near-black ink on lacquer · warm sepia on parchment)
+   and each band's own opacity gives the layered-distance fade. */
+.ambient .ridge{background-repeat:no-repeat;background-position:bottom center;background-size:100% auto}
+.ambient .ridge.r3{opacity:.55;height:46%;top:auto;bottom:0}  /* farthest — highest, faintest */
+.ambient .ridge.r2{opacity:.7;height:34%;top:auto;bottom:0}   /* middle range */
+.ambient .ridge.r1{opacity:1;height:24%;top:auto;bottom:0}    /* nearest, darkest, lowest crests */
+:root[data-theme="dark"] .ambient .ridge.r3{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 L0 120 L150 96 L300 128 L470 72 L640 120 L800 60 L980 110 L1140 78 L1200 100 L1200 200 Z' fill='%23000' opacity='.55'/%3E%3C/svg%3E");}
+:root[data-theme="dark"] .ambient .ridge.r2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 L0 150 L120 120 L260 165 L380 95 L520 150 L660 70 L820 140 L960 90 L1080 150 L1200 110 L1200 200 Z' fill='%23000' opacity='.7'/%3E%3C/svg%3E");}
+:root[data-theme="dark"] .ambient .ridge.r1{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 L0 168 L160 142 L320 174 L460 132 L620 168 L760 122 L920 164 L1080 138 L1200 168 L1200 200 Z' fill='%23000' opacity='.78'/%3E%3C/svg%3E");}
+:root[data-theme="light"] .ambient .ridge.r3{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 L0 120 L150 96 L300 128 L470 72 L640 120 L800 60 L980 110 L1140 78 L1200 100 L1200 200 Z' fill='%234a341c' opacity='.30'/%3E%3C/svg%3E");}
+:root[data-theme="light"] .ambient .ridge.r2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 L0 150 L120 120 L260 165 L380 95 L520 150 L660 70 L820 140 L960 90 L1080 150 L1200 110 L1200 200 Z' fill='%234a341c' opacity='.40'/%3E%3C/svg%3E");}
+:root[data-theme="light"] .ambient .ridge.r1{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 L0 168 L160 142 L320 174 L460 132 L620 168 L760 122 L920 164 L1080 138 L1200 168 L1200 200 Z' fill='%234a341c' opacity='.50'/%3E%3C/svg%3E");}
+@keyframes dust-drift{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(-130px,-260px,0)}   /* 0.5×/1× of the 260px tile so it loops seamlessly */
+}
+.wrap{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:18px 16px calc(96px + env(safe-area-inset-bottom));}
+
+/* ===================== CURSOR — "bút lông" (calligraphy brush) =====================
+   A small (~30px) brush: pale bamboo handle on a slant with a loaded ink tip at
+   the TOP-LEFT — that tip is the hotspot (4 4). Clickable elements swap to an
+   "inked/pressed" variant (darker, fuller ink bead + a fresh ink dab) so a click
+   feels like the brush touching paper. Always falls back to a real system cursor
+   (`, auto` / `, pointer`). Typing surfaces keep their native cursors so the brush
+   never sits over text entry. Touch devices ignore `cursor:` entirely — harmless. */
+body{
+  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Cg transform='rotate(20 7 7)'%3E%3Crect x='9' y='9' width='4.4' height='15' rx='2.2' fill='%23caa05a' stroke='%23735224' stroke-width='.8'/%3E%3Cpath d='M11.2 6 C8.4 9 8 14 9.6 18 C10.6 20 12.2 20 13 18 C14.4 14 14 9 11.2 6 Z' fill='%231a1410'/%3E%3Cpath d='M11.2 16 C11 18.5 11 21 11.2 23.5 C11.4 21 11.4 18.5 11.2 16 Z' fill='%23000'/%3E%3C/g%3E%3C/svg%3E") 4 4, auto;
+}
+/* Inked / pressed brush over anything clickable (and on :active anywhere). */
+button, .opt, .chip, .seg, .jcell, .star, .theme-toggle, [role="tab"], [role="button"], a,
+body:active{
+  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Cg transform='rotate(26 7 7)'%3E%3Crect x='9' y='10' width='4.4' height='14' rx='2.2' fill='%23b98a3e' stroke='%235e3f18' stroke-width='.8'/%3E%3Cpath d='M11.2 5 C7.8 8.4 7.4 14 9.4 18.6 C10.6 21.2 12.4 21.2 13.2 18.6 C15 14 14.6 8.4 11.2 5 Z' fill='%23000'/%3E%3Ccircle cx='11.2' cy='24.5' r='2' fill='%23c1272d' opacity='.85'/%3E%3C/g%3E%3C/svg%3E") 4 4, pointer;
+}
+/* Typing surfaces NEVER get the brush — keep the OS text/pointer cursor. */
+input, select, textarea{cursor:auto}
+input[type=text]{cursor:text}
+select{cursor:pointer}
+button:disabled, .btn:disabled{cursor:not-allowed}
+
+/* Brush-stroke divider used between sections (inline SVG, imperial gold ink). */
+.brush{height:14px;margin:2px 0 16px;border:0;background:no-repeat center/100% 100%;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 14' preserveAspectRatio='none'%3E%3Cpath d='M4 8 C120 2 180 12 300 7 C420 2 500 12 596 6' stroke='%23d4af37' stroke-width='2.4' fill='none' stroke-linecap='round' opacity='.55'/%3E%3C/svg%3E");opacity:.85}
+
+/* ===================== HEADER ===================== */
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:10px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+
+/* Vertical hanging WAR BANNER with a Han glyph — unfurls on load. */
+.banner{flex:none;width:46px;border-radius:7px 7px 4px 4px;position:relative;
+  padding:11px 0 16px;display:flex;flex-direction:column;align-items:center;gap:7px;
+  color:var(--gold-pure);font-family:var(--han);font-size:1.42rem;line-height:1.05;
+  background:linear-gradient(180deg,var(--red-bright),var(--red),var(--red-deep));
+  box-shadow:var(--inner),0 10px 22px -10px rgba(193,39,45,.7);
+  border:1px solid rgba(212,175,55,.45);
+  transform-origin:top center; animation:banner-unfurl .9s var(--ease) both;}
+.banner::before{content:"";position:absolute;left:50%;top:-7px;transform:translateX(-50%);
+  width:60%;height:7px;border-radius:3px;background:var(--gold-deep);box-shadow:0 1px 2px rgba(0,0,0,.4)}
+.banner::after{content:"";position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);
+  border-left:23px solid transparent;border-right:23px solid transparent;border-top:9px solid var(--red-deep)}
+.banner span{position:relative;z-index:1;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+@keyframes banner-unfurl{from{transform:scaleY(.04);opacity:0}60%{opacity:1}to{transform:scaleY(1);opacity:1}}
+
+/* Vermilion imperial SEAL chop with a 戰 (chiến / war) glyph — the campaign's chop. */
+.seal{flex:none;width:54px;height:54px;border-radius:12px;display:grid;place-items:center;position:relative;
+  color:#fff2e6;font-family:var(--han);font-weight:400;font-size:1.85rem;line-height:1;
+  background:linear-gradient(155deg,var(--red-bright),var(--red-deep));
+  box-shadow:var(--inner),0 8px 18px -8px rgba(193,39,45,.7);
+  border:1.5px solid rgba(212,175,55,.45);
+  animation:seal-pop .7s var(--ease) .15s both;}
+.seal::after{content:"";position:absolute;inset:5px;border:1.5px solid rgba(255,236,200,.4);border-radius:7px}
+.seal span{position:relative;z-index:1;transform:translateY(1px)}
+@keyframes seal-pop{0%{transform:scale(.3) rotate(-14deg);opacity:0}70%{transform:scale(1.08) rotate(3deg)}to{transform:none;opacity:1}}
+
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.42rem,4.8vw,1.95rem);margin:0;color:var(--text-strong);
+  letter-spacing:.01em;line-height:1.08}
+h1 .han{font-family:var(--han);color:var(--gold-pure);font-weight:400;margin-left:.18em;font-size:.92em;
+  text-shadow:0 0 14px var(--gold-soft)}
+.sub{color:var(--muted);font-size:.82rem;margin-top:3px}
+.sub b{color:var(--gold-pure);font-weight:600}
+
+/* Theme toggle — a small lantern/moon switch in a gold ring. */
+.theme-toggle{flex:none;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);
+  background:var(--paper);color:var(--gold-pure);cursor:pointer;display:grid;place-items:center;font-size:1.25rem;
+  box-shadow:var(--shadow);transition:.3s var(--ease)}
+.theme-toggle:hover{border-color:var(--jade-line);transform:rotate(-12deg)}
+.theme-toggle:active{transform:scale(.92)}
+/* Header toggle cluster (sound + theme). */
+.head-actions{flex:none;display:flex;align-items:center;gap:9px}
+/* Sound toggle lights up with a gold war-drum glow when armed. */
+#soundBtn[aria-pressed="true"]{border-color:var(--jade-line);color:var(--gold-pure);
+  box-shadow:var(--shadow),0 0 0 2px var(--jade-fill)}
+#soundBtn:hover{transform:scale(1.06) rotate(0)}
+
+/* ===================== TABS (tablist) ===================== */
+.tabs{display:flex;gap:5px;background:var(--paper);padding:6px;border-radius:var(--radius);
+  margin-bottom:14px;border:1px solid var(--line-soft);box-shadow:var(--inner)}
+.tabs button{flex:1;padding:11px 6px;border:0;border-radius:11px;background:transparent;
+  color:var(--muted);font-family:var(--sans);font-weight:600;cursor:pointer;font-size:.86rem;
+  letter-spacing:.01em;transition:.25s var(--ease);position:relative;white-space:nowrap}
+.tabs button .ic{display:block;font-size:1.15rem;margin-bottom:2px}
+.tabs button:hover{color:var(--text)}
+/* Active tab = a raised vermilion banner with a gold hairline + underline flag.
+   The flag swaps in with a quick wipe whenever the tab changes. */
+.tabs button[aria-selected="true"]{color:#fff2e6;
+  background:linear-gradient(180deg,var(--red-bright),var(--red-deep));
+  box-shadow:inset 0 0 0 1.5px var(--jade-line),0 6px 14px -8px rgba(193,39,45,.65)}
+.tabs button[aria-selected="true"]::after{content:"";position:absolute;left:24%;right:24%;bottom:5px;height:2.5px;
+  border-radius:2px;background:var(--gold-pure);
+  animation:flag-wipe .35s var(--ease) both}
+@keyframes flag-wipe{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ===================== CONTROLS ===================== */
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+select,input[type=text]{font-family:var(--sans);background:var(--paper-2);color:var(--text);
+  border:1.5px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;font-size:16px;
+  transition:.2s var(--ease);box-shadow:var(--inner)}
+select{cursor:pointer;max-width:100%}
+input[type=text]{flex:1;min-width:180px}
+select:focus,input[type=text]:focus{outline:none;border-color:var(--jade-line);box-shadow:0 0 0 3px var(--jade-fill)}
+.chip{background:var(--paper-2);border:1.5px solid var(--line);color:var(--muted);
+  padding:9px 14px;border-radius:999px;font-size:.82rem;font-weight:600;cursor:pointer;user-select:none;
+  transition:.2s var(--ease);display:inline-flex;align-items:center;gap:5px}
+.chip:hover{color:var(--text);border-color:var(--muted-2)}
+.chip[aria-pressed="true"]{background:var(--jade-fill);color:var(--gold-pure);border-color:var(--jade-line)}
+.chip.brain[aria-pressed="true"]{background:var(--cinnabar-fill);color:var(--red-bright);border-color:var(--cinnabar-line)}
+.btn{font-family:var(--sans);background:var(--paper-2);border:1.5px solid var(--line);color:var(--text);
+  padding:11px 16px;border-radius:var(--radius-sm);cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:.2s var(--ease);display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn:hover{border-color:var(--jade-line);color:var(--text-strong)}
+.btn:active{transform:scale(.97)}
+/* Primary = imperial vermilion war banner with a gold rim. */
+.btn.primary{background:linear-gradient(180deg,var(--red-bright),var(--red-deep));
+  border-color:var(--gold-deep);color:#fff2e6;box-shadow:0 8px 18px -10px rgba(193,39,45,.7),inset 0 1px 0 rgba(255,230,190,.18)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.danger:hover{border-color:var(--cinnabar-line);color:var(--cinnabar)}
+.btn.ghost{background:transparent}
+.btn:disabled{opacity:.38;cursor:not-allowed;transform:none}
+:focus-visible{outline:2.5px solid var(--gold-pure);outline-offset:2px;border-radius:6px}
+
+/* ===================== STAT BAR + PROGRESS ===================== */
+.statbar{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);
+  background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:11px 14px;margin-bottom:10px;box-shadow:var(--inner)}
+.statbar b{color:var(--text-strong);font-weight:600}
+.statbar .due{color:var(--gold-pure)}
+.statbar .due b{color:var(--gold-pure)}
+.statbar .momentum{color:var(--red-bright)}
+.statbar .momentum b{color:var(--red-bright)}
+.statbar .wins b{color:var(--gold-pure)}
+.progress{height:8px;background:var(--paper-2);border-radius:999px;overflow:hidden;margin-bottom:16px;box-shadow:var(--inner)}
+.progress>i{display:block;height:100%;width:0;border-radius:999px;
+  background:linear-gradient(90deg,var(--red-deep),var(--red-bright) 55%,var(--gold-pure));
+  transition:width .45s var(--ease)}
+
+/* ===================== BATTLE BOARD — "Chiến tuyến" =====================
+   Xiangqi front line: 帥 (your general, red/gold) advances left→right toward
+   the enemy 將 across a track of steps split by the river (楚河 漢界).
+   Study mode = consecutive-correct streak. Exam mode = answered progress.
+   Animates transform only; collapses to a compact bar under 520px. */
+.battlefield{position:relative;background:linear-gradient(180deg,var(--paper),var(--paper-2));
+  border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px 13px;margin-bottom:16px;
+  box-shadow:var(--inner);overflow:hidden}
+.battlefield::before{content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;
+  background-image:repeating-linear-gradient(90deg,transparent 0,transparent calc(12.5% - 1px),var(--line-soft) calc(12.5% - 1px),var(--line-soft) 12.5%);}
+.bf-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px;position:relative;z-index:1}
+.bf-title{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--gold-pure);
+  display:flex;align-items:center;gap:6px}
+.bf-title .han{font-family:var(--han);font-size:1rem;letter-spacing:0}
+.bf-status{font-size:.74rem;color:var(--muted);font-weight:600}
+.bf-status b{color:var(--red-bright)}
+/* The track: a horizontal river line with a step grid; generals sit on it. */
+.bf-track{position:relative;height:46px;border-radius:9px;z-index:1;
+  background:linear-gradient(180deg,var(--paper-3),var(--paper-2));
+  border:1px solid var(--line-soft);box-shadow:var(--inner)}
+/* river band (楚河漢界) running through the middle */
+.bf-track::before{content:"楚 河    漢 界";position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);
+  text-align:center;font-family:var(--han);font-size:.86rem;letter-spacing:.12em;
+  color:var(--bronze);opacity:.32;white-space:nowrap}
+.bf-track::after{content:"";position:absolute;left:6%;right:6%;top:50%;height:2px;transform:translateY(-50%);
+  background:linear-gradient(90deg,transparent,var(--jade-line),transparent)}
+/* generals — circular Xiangqi "coins" */
+.general{position:absolute;top:50%;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--han);font-size:1.18rem;line-height:1;z-index:3;
+  border:2px solid;box-shadow:0 4px 10px -4px rgba(0,0,0,.6);
+  transform:translate(-50%,-50%);}
+#genYou{left:6%;color:#fff2e6;background:radial-gradient(circle at 35% 30%,var(--red-bright),var(--red-deep));
+  border-color:var(--gold-pure);transform:translate(-50%,-50%);
+  transition:left .5s var(--ease),transform .25s var(--ease)}
+#genYou.advance{animation:gen-step .5s var(--ease)}
+#genYou.retreat{animation:gen-retreat .55s var(--ease)}
+@keyframes gen-step{0%{transform:translate(-50%,-50%) scale(1)}40%{transform:translate(-50%,-78%) scale(1.18) rotate(-8deg)}to{transform:translate(-50%,-50%) scale(1)}}
+@keyframes gen-retreat{0%,100%{transform:translate(-50%,-50%)}25%{transform:translate(-58%,-50%) rotate(6deg)}60%{transform:translate(-46%,-50%) rotate(-4deg)}}
+#genFoe{right:6%;left:auto;color:#0d0705;background:radial-gradient(circle at 35% 30%,#2a3a36,#101a17);
+  border-color:var(--jade-acc);transform:translate(50%,-50%)}
+#genFoe.topple{animation:foe-topple .8s var(--ease) both}
+@keyframes foe-topple{0%{transform:translate(50%,-50%) rotate(0)}40%{transform:translate(50%,-50%) rotate(0)}100%{transform:translate(60%,30%) rotate(82deg);opacity:.25}}
+/* gold spark ripple emitted on a correct step */
+.bf-spark{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;z-index:2;pointer-events:none;
+  background:radial-gradient(circle,var(--gold-pure),transparent 70%);transform:translate(-50%,-50%) scale(0);}
+.bf-spark.go{animation:spark .55s var(--ease) both}
+@keyframes spark{0%{transform:translate(-50%,-50%) scale(.2);opacity:1}to{transform:translate(-50%,-50%) scale(3.2);opacity:0}}
+/* "Phá trận!" mini-victory flash overlay */
+.bf-victory{position:absolute;inset:0;z-index:5;display:grid;place-items:center;pointer-events:none;opacity:0;
+  background:radial-gradient(circle,rgba(212,175,55,.32),transparent 70%)}
+.bf-victory.show{animation:bf-win 1.25s var(--ease) both}
+.bf-victory .han{font-family:var(--han);font-size:2.6rem;color:var(--gold-pure);
+  text-shadow:0 2px 14px rgba(212,175,55,.7),0 0 4px var(--red-deep)}
+@keyframes bf-win{0%{opacity:0;transform:scale(.4)}30%{opacity:1;transform:scale(1.05)}70%{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(1.1)}}
+/* gold particle burst nodes (created in JS) */
+.bf-particle{position:absolute;top:50%;left:50%;width:7px;height:7px;border-radius:50%;z-index:4;pointer-events:none;
+  background:var(--gold-pure);box-shadow:0 0 6px var(--gold-pure)}
+.bf-particle.go{animation:particle-fly .85s var(--ease) both}
+@keyframes particle-fly{0%{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  to{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.3)}}
+@media (max-width:520px){
+  .battlefield{padding:10px 12px}
+  .bf-track{height:38px}
+  .general{width:28px;height:28px;font-size:1rem}
+  .bf-track::before{font-size:.7rem;letter-spacing:.06em}
+}
+
+/* ===================== CARD ===================== */
+.card{background:linear-gradient(180deg,var(--paper),var(--paper) 70%,color-mix(in srgb,var(--paper) 90%, #000));
+  border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px 22px;box-shadow:var(--shadow);
+  position:relative;overflow:hidden;animation:card-rise .6s var(--ease) both}
+@keyframes card-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* vermilion ribbon down the left edge */
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:linear-gradient(180deg,var(--red-bright),transparent);opacity:.65}
+/* decorative gold corner brackets ⌜ ⌝ ⌞ ⌟ */
+.card>.bracket{position:absolute;font-family:var(--serif);color:var(--gold-pure);opacity:.42;
+  font-size:1.4rem;line-height:1;pointer-events:none;z-index:2}
+.card>.bracket.tl{left:8px;top:6px}.card>.bracket.tr{right:8px;top:6px}
+.card>.bracket.bl{left:8px;bottom:6px}.card>.bracket.br{right:8px;bottom:6px}
+.qmeta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;position:relative;z-index:1}
+.qtag{font-family:var(--sans);color:var(--muted);font-size:.74rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.08em;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qtag .badge{background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:2px 9px;
+  letter-spacing:.02em;text-transform:none;font-size:.72rem}
+.qtag .badge.c{color:var(--jade)} .qtag .badge.w{color:var(--cinnabar)}
+.star{cursor:pointer;font-size:1.5rem;line-height:1;color:var(--muted-2);background:none;border:0;padding:2px 4px;
+  transition:.2s var(--ease)}
+.star:hover{transform:scale(1.15);color:var(--gold)}
+.star.on{color:var(--gold);text-shadow:0 0 12px var(--gold-soft)}
+.stem{font-family:var(--serif);font-size:clamp(1.12rem,3.6vw,1.34rem);font-weight:600;line-height:1.4;
+  margin-bottom:18px;color:var(--text-strong);white-space:pre-wrap;letter-spacing:.005em}
+
+/* Options — each label tile is a round Xiangqi "coin" carrying a piece glyph
+   (A→車 B→馬 C→砲 D→卒) with the small Latin letter kept for clarity & keys 1-4.
+   Pieces are decoration; correctness is shown by .correct/.wrong + a ✓/✗ glyph.
+   Entrance: troops forming a line, staggered slide-in. */
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;gap:13px;align-items:flex-start;text-align:left;width:100%;font-family:var(--sans);
+  background:var(--paper-2);border:1.5px solid var(--line);color:var(--text);
+  padding:13px 14px;border-radius:var(--radius-sm);cursor:pointer;font-size:1rem;line-height:1.45;
+  transition:border-color .18s var(--ease),background-color .18s var(--ease),transform .12s var(--ease);
+  position:relative;min-height:54px;
+  animation:optIn .45s var(--ease) both}
+.opt:nth-child(1){animation-delay:.05s}.opt:nth-child(2){animation-delay:.12s}
+.opt:nth-child(3){animation-delay:.19s}.opt:nth-child(4){animation-delay:.26s}
+@keyframes optIn{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.opt:hover:not(.locked){border-color:var(--jade-line);background:var(--paper-3)}
+.opt:active:not(.locked){transform:scale(.99)}
+/* Xiangqi coin: bronze rim, Han glyph centered, latin letter as a tiny corner mark */
+.opt .lbl{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;position:relative;
+  font-family:var(--han);font-weight:400;font-size:1.2rem;color:var(--bronze);
+  background:radial-gradient(circle at 38% 32%,var(--paper),var(--paper-3));
+  border:2px solid var(--bronze);box-shadow:inset 0 0 0 1px var(--line-soft),0 2px 4px -2px rgba(0,0,0,.5);
+  transition:.18s var(--ease)}
+.opt .lbl::after{content:attr(data-letter);position:absolute;bottom:-3px;right:-3px;
+  font-family:var(--sans);font-weight:700;font-size:.6rem;line-height:1;color:var(--text);
+  background:var(--paper-2);border:1px solid var(--line);border-radius:50%;width:15px;height:15px;
+  display:grid;place-items:center}
+.opt .txt{flex:1;padding-top:5px}
+.opt .glyph{flex:none;font-weight:700;font-size:1.15rem;opacity:0;transition:.2s var(--ease);align-self:center}
+/* CORRECT = imperial gold coin + gold tint */
+.opt.correct{background:var(--jade-fill);border-color:var(--jade-line);
+  animation:opt-flash .55s var(--ease)}
+.opt.correct .lbl{background:radial-gradient(circle at 38% 32%,var(--gold-pure),var(--gold-deep));
+  color:var(--red-deep);border-color:var(--gold-deep);box-shadow:0 0 14px var(--gold-soft)}
+.opt.correct .glyph{opacity:1;color:var(--gold-deep)}
+@keyframes opt-flash{0%{box-shadow:0 0 0 0 var(--gold-pure)}40%{box-shadow:0 0 0 5px rgba(212,175,55,.35)}to{box-shadow:none}}
+/* WRONG = ember red coin + shake */
+.opt.wrong{background:var(--cinnabar-fill);border-color:var(--cinnabar-line);
+  animation:opt-shake .42s var(--ease)}
+.opt.wrong .lbl{background:radial-gradient(circle at 38% 32%,var(--red-bright),var(--ember));
+  color:#fff2e6;border-color:var(--red-deep)}
+.opt.wrong .glyph{opacity:1;color:var(--red-bright)}
+@keyframes opt-shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-7px)}30%{transform:translateX(6px)}45%{transform:translateX(-5px)}60%{transform:translateX(4px)}80%{transform:translateX(-2px)}}
+.opt.chosen{box-shadow:0 0 0 1.5px var(--jade-line)}
+.opt.locked{cursor:default}
+/* Latin letter for screen readers / keyboard map; coin shows it visually via data-letter. */
+.sr-letter{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.feedback{margin-top:15px;font-weight:600;font-size:.95rem;min-height:1.3em;font-family:var(--sans);
+  display:flex;align-items:center;gap:7px}
+.feedback.ok{color:var(--jade)} .feedback.bad{color:var(--cinnabar)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+.nav .btn{flex:1}
+
+/* ===================== SEARCH ===================== */
+.result{background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:15px 16px;margin-bottom:10px;box-shadow:var(--inner);animation:optIn .3s var(--ease) both}
+.result .meta{color:var(--muted);font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.result .stem{font-family:var(--serif);font-size:1.02rem;font-weight:500;margin:0 0 8px;white-space:pre-wrap}
+.result .ans{color:var(--jade);font-weight:600;font-size:.92rem;display:flex;gap:6px}
+.empty{color:var(--muted);text-align:center;padding:46px 16px;font-size:.95rem;line-height:1.6}
+.empty .big{font-size:2.4rem;display:block;margin-bottom:8px;opacity:.6}
+mark{background:var(--gold-soft);color:var(--gold);padding:0 3px;border-radius:4px;font-weight:600}
+
+/* ===================== EXAM MODE ===================== */
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:22px 20px;box-shadow:var(--shadow)}
+.panel h2{font-family:var(--serif);font-size:1.3rem;margin:0 0 4px;color:var(--text-strong)}
+.panel .lead{color:var(--muted);font-size:.88rem;margin:0 0 18px}
+.field{margin-bottom:18px}
+.field>label{display:block;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--gold);margin-bottom:9px}
+.segrow{display:flex;flex-wrap:wrap;gap:8px}
+.seg{font-family:var(--sans);background:var(--paper-2);border:1.5px solid var(--line);color:var(--text);
+  padding:10px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;transition:.2s var(--ease)}
+.seg:hover{border-color:var(--muted-2)}
+.seg[aria-pressed="true"]{background:var(--jade-fill);color:var(--jade);border-color:var(--jade-line)}
+.exambar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;
+  background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:10px 14px;margin-bottom:12px;box-shadow:var(--inner);font-size:.84rem}
+.timer{font-family:var(--serif);font-weight:700;font-size:1.1rem;color:var(--gold);letter-spacing:.03em;
+  display:flex;align-items:center;gap:6px}
+.timer.warn{color:var(--cinnabar);animation:pulse 1s var(--ease) infinite}
+@keyframes pulse{50%{opacity:.5}}
+/* Jump grid — answered cells get a jade tint, current cell a ring. */
+.jump{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin-bottom:14px}
+.jcell{aspect-ratio:1;border:1.5px solid var(--line);border-radius:9px;background:var(--paper-2);color:var(--muted);
+  font-family:var(--sans);font-weight:600;font-size:.82rem;cursor:pointer;transition:.18s var(--ease);
+  display:grid;place-items:center}
+.jcell:hover{border-color:var(--jade-line);color:var(--text)}
+.jcell.answered{background:var(--jade-fill);color:var(--jade);border-color:var(--jade-line)}
+.jcell.cur{box-shadow:0 0 0 2px var(--gold);border-color:var(--gold);color:var(--text-strong)}
+.jcell.flag{position:relative}
+.jcell.flag::after{content:"";position:absolute;top:3px;right:3px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+/* exam options reuse .opt but with a selectable (not graded) state — gold coin */
+.opt.sel{background:var(--jade-fill);border-color:var(--jade-line)}
+.opt.sel .lbl{background:radial-gradient(circle at 38% 32%,var(--gold-pure),var(--gold-deep));
+  color:var(--red-deep);border-color:var(--gold-deep)}
+
+/* Results — score ring reframed as a war MEDALLION / seal (gold rim on lacquer). */
+.score-ring{width:132px;height:132px;margin:6px auto 14px;border-radius:50%;display:grid;place-items:center;
+  position:relative;background:conic-gradient(var(--gold-pure) calc(var(--p,0)*1%),var(--paper-2) 0);
+  box-shadow:0 6px 18px -8px rgba(0,0,0,.6)}
+.score-ring::before{content:"";position:absolute;inset:-4px;border-radius:50%;
+  border:2px dashed var(--bronze);opacity:.4}
+.score-ring::after{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--paper);
+  border:1.5px solid var(--gold-soft)}
+.score-ring .inner{position:relative;z-index:1;text-align:center}
+.score-ring .pct{font-family:var(--serif);font-weight:700;font-size:1.95rem;color:var(--text-strong);line-height:1}
+.score-ring .lab{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+
+/* Battle-outcome seal STAMP that slams onto the results header (勝 / 退). */
+.battle-verdict{text-align:center;margin:0 0 6px}
+.battle-verdict .stamp{display:inline-grid;place-items:center;width:88px;height:88px;border-radius:14px;
+  font-family:var(--han);font-size:3rem;line-height:1;margin-bottom:8px;position:relative;
+  transform-origin:center}
+.battle-verdict .stamp.win{color:#fff2e6;background:linear-gradient(155deg,var(--red-bright),var(--red-deep));
+  border:2.5px solid var(--gold-pure);box-shadow:0 8px 22px -8px rgba(193,39,45,.7);
+  animation:stamp-slam .55s cubic-bezier(.3,1.4,.5,1) both}
+.battle-verdict .stamp.hold{color:var(--gold-pure);background:var(--paper-2);
+  border:2.5px solid var(--gold-deep)}
+.battle-verdict .stamp.loss{color:var(--muted);background:var(--paper-2);border:2.5px dashed var(--muted-2);opacity:.85}
+@keyframes stamp-slam{0%{transform:scale(2.4) rotate(-18deg);opacity:0}55%{transform:scale(.9) rotate(4deg);opacity:1}75%{transform:scale(1.06) rotate(-2deg)}to{transform:none}}
+.battle-verdict h2{margin:0}
+/* gold burst behind a victory stamp */
+.gold-burst{position:relative;display:inline-block}
+.gold-burst span{position:absolute;top:50%;left:50%;width:8px;height:8px;border-radius:50%;
+  background:var(--gold-pure);box-shadow:0 0 8px var(--gold-pure);
+  animation:burst-fly 1s var(--ease) both}
+@keyframes burst-fly{0%{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  to{opacity:0;transform:translate(calc(-50% + var(--bx)),calc(-50% + var(--by))) scale(.2)}}
+.res-meta{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
+.res-meta .pill{background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.82rem}
+.res-meta .pill b{color:var(--text-strong)}
+.chap-break{margin:0 0 18px}
+.chap-break .row{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:.86rem}
+.chap-break .name{flex:1;color:var(--text);font-weight:600}
+.chap-break .meter{flex:0 0 110px;height:7px;background:var(--paper-2);border-radius:999px;overflow:hidden}
+.chap-break .meter>i{display:block;height:100%;background:linear-gradient(90deg,var(--jade-deep),var(--jade));border-radius:999px}
+.chap-break .frac{flex:none;font-variant-numeric:tabular-nums;color:var(--muted);font-size:.82rem;min-width:48px;text-align:right}
+.review-item{background:var(--paper);border:1px solid var(--line-soft);border-left:3px solid var(--jade);
+  border-radius:var(--radius-sm);padding:13px 15px;margin-bottom:9px}
+.review-item.bad{border-left-color:var(--cinnabar)}
+.review-item .rmeta{display:flex;justify-content:space-between;gap:8px;align-items:center;color:var(--muted);
+  font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.review-item .rstem{font-family:var(--serif);font-size:.98rem;margin-bottom:8px;white-space:pre-wrap}
+.review-item .ln{font-size:.86rem;margin-top:3px;display:flex;gap:6px}
+.review-item .ln.you{color:var(--cinnabar)} .review-item .ln.cor{color:var(--jade)}
+.review-item .ln .k{flex:none;font-weight:700;width:74px;text-transform:none;letter-spacing:0}
+.section-title{font-family:var(--serif);font-size:1.05rem;font-weight:600;color:var(--text-strong);margin:22px 0 12px}
+
+.hidden{display:none!important}
+footer{text-align:center;color:var(--muted-2);font-size:.74rem;margin-top:30px;line-height:1.7}
+footer b{color:var(--muted)}
+
+@media (max-width:520px){
+  .wrap{padding:14px 12px 90px}
+  .seal{width:48px;height:48px;font-size:1.45rem}
+  .tabs button{font-size:.74rem;padding:9px 3px}
+  .card,.panel{padding:18px 15px}
+  .nav{flex-direction:column-reverse}
+}
+
+/* Respect reduced-motion — kill entrances/animation, keep instant feedback. */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<!-- Ambient "battlefield at rest" scene: distant ink-mountain ranges + a slow
+     gold-dust drift. Purely decorative, fixed behind all content. -->
+<div class="ambient" aria-hidden="true">
+  <i class="dust"></i>
+  <i class="ridge r3"></i>
+  <i class="ridge r2"></i>
+  <i class="ridge r1"></i>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="banner" aria-hidden="true"><span>三</span><span>國</span></div>
+      <div class="seal" aria-hidden="true"><span>戰</span></div>
+      <div>
+        <h1>Tam Quốc Chiến Kinh<span class="han" aria-hidden="true">三國戰</span></h1>
+        <div class="sub">Binh thư ôn luyện Triết học Mác-Lênin — <b id="total">0</b> chiến đề</div>
+      </div>
+    </div>
+    <div class="head-actions">
+      <button class="theme-toggle" id="soundBtn" type="button" aria-pressed="false" aria-label="Bật/tắt tiếng trận & rung" title="Tiếng trận (mặc định tắt)">🔇</button>
+      <button class="theme-toggle" id="themeBtn" type="button" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện">🌙</button>
+    </div>
+  </header>
+
+  <hr class="brush" aria-hidden="true">
+
+  <!-- Tabs as a tablist for assistive tech -->
+  <div class="tabs" role="tablist" aria-label="Chế độ ôn tập">
+    <button role="tab" id="tab-quiz"   data-mode="quiz"   aria-selected="true"  aria-controls="studyControls"><span class="ic" aria-hidden="true">⚔️</span>Xuất trận</button>
+    <button role="tab" id="tab-flash"  data-mode="flash"  aria-selected="false" aria-controls="studyControls"><span class="ic" aria-hidden="true">🪖</span>Quân lệnh</button>
+    <button role="tab" id="tab-search" data-mode="search" aria-selected="false" aria-controls="searchPanel"><span class="ic" aria-hidden="true">🔍</span>Tra binh thư</button>
+    <button role="tab" id="tab-exam"   data-mode="exam"   aria-selected="false" aria-controls="examPanel"><span class="ic" aria-hidden="true">🏯</span>Tỷ thí</button>
+  </div>
+
+  <!-- ===================== QUIZ / FLASHCARD ===================== -->
+  <section id="studyControls" role="tabpanel" aria-labelledby="tab-quiz">
+    <div class="controls">
+      <select id="chapter" aria-label="Chọn chương"></select>
+      <span class="chip" id="cShuffle" role="button" tabindex="0" aria-pressed="false">🔀 Xáo trộn</span>
+      <span class="chip" id="cMarked"  role="button" tabindex="0" aria-pressed="false">⭐ Đã đánh dấu</span>
+      <span class="chip" id="cWrong"   role="button" tabindex="0" aria-pressed="false">⚠️ Hay sai</span>
+      <span class="chip brain" id="cSmart" role="button" tabindex="0" aria-pressed="false" title="Ưu tiên câu chưa gặp & hay sai">🧠 Ôn thông minh</span>
+      <button class="btn ghost danger" id="resetBtn" type="button" title="Xoá tiến độ & thống kê">♻️ Reset</button>
+    </div>
+
+    <!-- BATTLE BOARD — advance 帥 toward 將 on a streak of correct answers. -->
+    <div class="battlefield" id="battlefield" aria-hidden="true">
+      <div class="bf-head">
+        <span class="bf-title"><span class="han">戰</span> Chiến tuyến</span>
+        <span class="bf-status"><span id="bfStatus">Khí thế</span> <b id="bfStreak">0</b>/8</span>
+      </div>
+      <div class="bf-track" id="bfTrack">
+        <div class="general" id="genFoe" title="Tướng địch">將</div>
+        <div class="general" id="genYou" title="Chủ tướng của bạn">帥</div>
+        <div class="bf-spark" id="bfSpark"></div>
+        <div class="bf-victory" id="bfVictory"><span class="han">勝</span></div>
+      </div>
+    </div>
+
+    <div class="statbar" aria-live="polite">
+      <span>Chiến đề <b id="pos">0</b>/<b id="poolN">0</b></span>
+      <span id="scoreWrap">Chiến công: <b id="score">0</b>/<b id="answered">0</b> (<b id="pct">0</b>%)</span>
+      <span class="momentum">Khí thế <b id="streakStat">0</b> · Phá trận <b class="wins" id="winsStat">0</b></span>
+      <span>Thông tỏ binh thư: <b id="seenAll">0</b> · Đánh dấu: <b id="markN">0</b></span>
+      <span class="due">Cần ôn: <b id="dueN">0</b></span>
+    </div>
+    <div class="progress" role="progressbar" aria-label="Tiến độ"><i id="bar"></i></div>
+
+    <article class="card" id="card">
+      <span class="bracket tl" aria-hidden="true">⌜</span><span class="bracket tr" aria-hidden="true">⌝</span>
+      <span class="bracket bl" aria-hidden="true">⌞</span><span class="bracket br" aria-hidden="true">⌟</span>
+      <div class="qmeta">
+        <span class="qtag" id="qtag"></span>
+        <button class="star" id="star" type="button" aria-pressed="false" title="Đánh dấu chiến đề khó" aria-label="Đánh dấu câu này">☆</button>
+      </div>
+      <div class="stem" id="stem"></div>
+      <div class="opts" id="opts"></div>
+      <div class="feedback" id="feedback" aria-live="assertive"></div>
+      <div class="nav">
+        <button class="btn" id="prevBtn" type="button">← Đề trước</button>
+        <button class="btn primary" id="nextBtn" type="button">Đề sau →</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===================== SEARCH ===================== -->
+  <section id="searchPanel" role="tabpanel" aria-labelledby="tab-search" class="hidden">
+    <div class="controls">
+      <input type="text" id="searchInput" inputmode="search" placeholder="Gõ từ khoá trong nội dung câu hỏi / đáp án…" aria-label="Tìm kiếm câu hỏi">
+    </div>
+    <div id="searchResults" aria-live="polite"></div>
+  </section>
+
+  <!-- ===================== EXAM ===================== -->
+  <section id="examPanel" role="tabpanel" aria-labelledby="tab-exam" class="hidden">
+    <!-- Setup -->
+    <div class="panel" id="examSetup">
+      <h2>🏯 Tỷ thí — Đại chiến</h2>
+      <p class="lead">Chọn mặt trận và số chiến đề để xuất quân. Đáp án chỉ hé lộ khi nộp bài.</p>
+      <div class="field">
+        <label for="examChapter">Mặt trận</label>
+        <select id="examChapter" aria-label="Phạm vi đề thi"></select>
+      </div>
+      <div class="field">
+        <label>Số chiến đề</label>
+        <div class="segrow" id="examCountRow" role="group" aria-label="Số câu"></div>
+      </div>
+      <div class="field">
+        <label>Thời hạn</label>
+        <div class="segrow" id="examTimeRow" role="group" aria-label="Giới hạn thời gian"></div>
+      </div>
+      <button class="btn primary" id="examStart" type="button" style="width:100%;padding:14px">Xuất quân tỷ thí ⚔️</button>
+    </div>
+
+    <!-- Run -->
+    <div id="examRun" class="hidden">
+      <div class="exambar">
+        <span>Đã đánh <b id="examAnsweredN">0</b>/<b id="examTotalN">0</b> chiến đề</span>
+        <span class="timer hidden" id="examTimer" aria-live="off">⏳ <span id="timerText">--:--</span></span>
+        <button class="btn primary" id="examSubmit" type="button">Thu quân nộp bài</button>
+      </div>
+      <!-- BATTLE BOARD (exam) — advances by answered progress (correctness hidden). -->
+      <div class="battlefield" id="examBattlefield" aria-hidden="true">
+        <div class="bf-head">
+          <span class="bf-title"><span class="han">陣</span> Tiến quân</span>
+          <span class="bf-status" id="examBfStatus">Áp sát đại bản doanh</span>
+        </div>
+        <div class="bf-track" id="examBfTrack">
+          <div class="general" id="examGenFoe" title="Đại bản doanh địch">將</div>
+          <div class="general" id="examGenYou" title="Chủ tướng của bạn">帥</div>
+        </div>
+      </div>
+      <div class="jump" id="examJump" aria-label="Điều hướng câu hỏi"></div>
+      <article class="card" id="examCard">
+        <span class="bracket tl" aria-hidden="true">⌜</span><span class="bracket tr" aria-hidden="true">⌝</span>
+        <span class="bracket bl" aria-hidden="true">⌞</span><span class="bracket br" aria-hidden="true">⌟</span>
+        <div class="qmeta">
+          <span class="qtag" id="examQtag"></span>
+          <button class="star" id="examStar" type="button" aria-pressed="false" aria-label="Đánh dấu câu này">☆</button>
+        </div>
+        <div class="stem" id="examStem"></div>
+        <div class="opts" id="examOpts"></div>
+        <div class="nav">
+          <button class="btn" id="examPrev" type="button">← Trước</button>
+          <button class="btn" id="examNext" type="button">Sau →</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- Results -->
+    <div id="examResult" class="hidden"></div>
+  </section>
+
+  <footer>
+    Chiến công lưu trên trình duyệt này — <b>không cần mạng</b>. Bấm <b>Reset</b> để rút quân về số 0.<br>
+    <span style="opacity:.7">Tam Quốc Chiến Kinh 三國戰 · ôn tập Triết học Mác-Lênin</span>
+  </footer>
+</div>
+
+<script>
+/* =====================================================================
+   DATA (embedded by build_html.py — do NOT touch the token below).
+   ===================================================================== */
+const QUESTIONS = /*__QUESTIONS__*/[];
+const LETTERS = ["A","B","C","D"];
+/* Xiangqi piece glyphs decorating each option coin (A→車 B→馬 C→砲 D→卒).
+   Pure decoration — correctness is never conveyed by the piece. */
+const PIECES  = ["車","馬","砲","卒"];
+const BATTLE_STEPS = 8;   // streak length that "phá trận" (breaks the line)
+
+/* =====================================================================
+   PERSISTENT STORE (localStorage) — backward compatible.
+   - cak.marked : JSON array of ids (unchanged)
+   - cak.stats  : id -> {c,w[,t]}  (t = last-seen ms timestamp; additive)
+   - cak.theme  : "dark" | "light" (new)
+   - cak.wins   : integer — lifetime "phá trận" battle wins (new, additive)
+   Old data without `t` is read fine; t is treated as oldest.
+   ===================================================================== */
+const LS = {
+  marked: new Set(JSON.parse(localStorage.getItem("cak.marked")||"[]")),
+  stats: JSON.parse(localStorage.getItem("cak.stats")||"{}"),
+  wins: parseInt(localStorage.getItem("cak.wins")||"0",10) || 0,
+  save(){
+    localStorage.setItem("cak.marked", JSON.stringify([...this.marked]));
+    localStorage.setItem("cak.stats", JSON.stringify(this.stats));
+  },
+  saveWins(){ localStorage.setItem("cak.wins", String(this.wins)); },
+  stat(id){ return this.stats[id] || (this.stats[id]={c:0,w:0}); },
+  /* Record an answer outcome and stamp last-seen. Used by quiz + exam. */
+  record(id, correct){
+    const s=this.stat(id);
+    if(correct) s.c++; else s.w++;
+    s.t=Date.now();
+    this.save();
+  }
+};
+
+/* =====================================================================
+   BATTLE SOUND + HAPTICS — "Tiếng trận" (WebAudio, no asset files)
+   All sounds are SYNTHESIZED at runtime so the app stays 100% offline.
+   · DEFAULT OFF. State persists in cak.sound ("on"|"off").
+   · The AudioContext is created/resumed LAZILY on the first user gesture
+     (toggling sound on, or any click once armed) to satisfy autoplay policy.
+   · When muted: zero sound, zero vibration (full no-op).
+   · prefers-reduced-motion does NOT mute sound (sound ≠ motion); it only
+     suppresses sound-driven visual shakes elsewhere.
+   Voices:
+     correct  → bright blade "cling": two quick detuned triangle pings, fast decay.
+     wrong    → low war-drum "thud": short low sine thump + a noise transient.
+     victory  → gong/cymbal swell: layered detuned sines + filtered noise wash,
+                longer decay. Used for "Phá trận!" and exam ĐẠI THẮNG (pct>=80).
+   Haptics: navigator.vibrate(...) with a distinct pattern per voice, guarded.
+   ===================================================================== */
+const sfx = {
+  on: localStorage.getItem("cak.sound")==="on",   // default OFF
+  ctx: null,
+  /* Lazily build/resume the AudioContext on a user gesture. */
+  ensure(){
+    if(this.ctx){ if(this.ctx.state==="suspended") this.ctx.resume(); return this.ctx; }
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if(!AC) return null;
+    try{ this.ctx = new AC(); }catch(e){ this.ctx=null; }
+    return this.ctx;
+  },
+  setOn(v){
+    this.on = !!v;
+    localStorage.setItem("cak.sound", this.on?"on":"off");
+    const b=$("#soundBtn");
+    if(b){ b.setAttribute("aria-pressed", this.on); b.textContent = this.on?"🔊":"🔇"; }
+    if(this.on) this.ensure();   // arm audio on the enabling gesture
+  },
+  toggle(){ this.setOn(!this.on); },
+  /* short distinct vibration patterns (ms); harmless / no-op on desktop. */
+  buzz(pattern){
+    if(!this.on) return;
+    if("vibrate" in navigator){ try{ navigator.vibrate(pattern); }catch(e){} }
+  },
+  /* one decaying oscillator voice */
+  tone(ctx, {type="sine", freq=440, t0=0, dur=.25, gain=.18, glideTo=null}){
+    const now=ctx.currentTime + t0;
+    const o=ctx.createOscillator(), g=ctx.createGain();
+    o.type=type; o.frequency.setValueAtTime(freq, now);
+    if(glideTo) o.frequency.exponentialRampToValueAtTime(Math.max(1,glideTo), now+dur);
+    g.gain.setValueAtTime(0.0001, now);
+    g.gain.exponentialRampToValueAtTime(gain, now+0.008);
+    g.gain.exponentialRampToValueAtTime(0.0001, now+dur);
+    o.connect(g).connect(ctx.destination);
+    o.start(now); o.stop(now+dur+0.02);
+  },
+  /* short filtered white-noise burst (drum/cymbal transient) */
+  noise(ctx, {t0=0, dur=.18, gain=.12, type="lowpass", freq=1200}){
+    const now=ctx.currentTime + t0;
+    const n=Math.floor(ctx.sampleRate*dur);
+    const buf=ctx.createBuffer(1, n, ctx.sampleRate);
+    const d=buf.getChannelData(0);
+    for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*(1-i/n); // decaying noise
+    const src=ctx.createBufferSource(); src.buffer=buf;
+    const f=ctx.createBiquadFilter(); f.type=type; f.frequency.value=freq;
+    const g=ctx.createGain();
+    g.gain.setValueAtTime(gain, now);
+    g.gain.exponentialRampToValueAtTime(0.0001, now+dur);
+    src.connect(f).connect(g).connect(ctx.destination);
+    src.start(now); src.stop(now+dur);
+  },
+  play(name){
+    if(!this.on) return;
+    const ctx=this.ensure(); if(!ctx) return;
+    if(name==="correct"){
+      // bright blade "cling" — two detuned triangle pings ringing up
+      this.tone(ctx,{type:"triangle",freq:1180,dur:.16,gain:.16,glideTo:1320});
+      this.tone(ctx,{type:"triangle",freq:1760,t0:.04,dur:.20,gain:.10,glideTo:1980});
+      this.buzz(18);
+    }else if(name==="wrong"){
+      // low war-drum "thud" — short low sine thump + a muffled noise hit
+      this.tone(ctx,{type:"sine",freq:150,dur:.22,gain:.22,glideTo:70});
+      this.noise(ctx,{dur:.14,gain:.10,type:"lowpass",freq:420});
+      this.buzz([0,40,30,40]);
+    }else if(name==="victory"){
+      // gong/cymbal swell — layered detuned sines + a bright noise wash, long tail
+      [262,392,523,659].forEach((f,i)=> this.tone(ctx,{type:"sine",freq:f,t0:i*0.05,dur:1.1,gain:.10,glideTo:f*0.94}));
+      this.tone(ctx,{type:"sine",freq:118,t0:0,dur:1.3,gain:.16,glideTo:88}); // deep gong body
+      this.noise(ctx,{dur:.9,gain:.06,type:"highpass",freq:2600});            // cymbal shimmer
+      this.buzz([0,60,40,60,40,120]);
+    }
+  }
+};
+
+/* =====================================================================
+   APP STATE
+   ===================================================================== */
+const state = {
+  mode:"quiz", chapter:"all",
+  shuffle:false, onlyMarked:false, onlyWrong:false, smart:false,
+  reviewIds:null,         // transient explicit set (e.g. wrong answers from an exam); not persisted
+  pool:[], idx:0,
+  answered:{},            // poolPos -> chosen index (session, for nav)
+  sessSeen:0, sessCorrect:0,
+  streak:0,               // session consecutive-correct (battle momentum / khí thế)
+  flashRevealed:-1,
+};
+
+/* =====================================================================
+   RESUME LAST POSITION — cak.session = {mode, chapter, qid}
+   Saved whenever the user answers / navigates / changes chapter / switches mode
+   in a study or search mode. Restored on init AFTER the UI is built. Robust to
+   shuffle & smart reordering because we persist the question id, not the index.
+   · mode ∈ quiz | flash | search   (an in-progress exam is NOT resumed — exam
+     always reopens at its setup screen).
+   · Defensive: malformed / old data is ignored and never throws.
+   · Transient reviewIds are never persisted.
+   ===================================================================== */
+function saveSession(){
+  try{
+    if(state.mode!=="quiz" && state.mode!=="flash" && state.mode!=="search") return;
+    if(state.reviewIds) return;   // don't persist a transient "ôn câu sai" pool
+    const sess={ mode:state.mode, chapter:state.chapter };
+    if(state.mode==="search"){ sess.term=$("#searchInput")? $("#searchInput").value : ""; }
+    else { const q=state.pool[state.idx]; if(q) sess.qid=q.id; }
+    localStorage.setItem("cak.session", JSON.stringify(sess));
+  }catch(e){ /* storage full / blocked — ignore, resume is best-effort */ }
+}
+function loadSession(){
+  try{
+    const raw=localStorage.getItem("cak.session"); if(!raw) return null;
+    const s=JSON.parse(raw); if(!s||typeof s!=="object") return null;
+    if(!["quiz","flash","search"].includes(s.mode)) return null;
+    return s;
+  }catch(e){ return null; }
+}
+
+/* =====================================================================
+   HELPERS
+   ===================================================================== */
+const $=s=>document.querySelector(s);
+const $$=s=>document.querySelectorAll(s);
+const shuffleArr=a=>{for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+function escapeHtml(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));}
+const chapShort = q => q.chapter.split(":")[0];      // "Chương I"
+function fmtTime(sec){const m=(sec/60|0),s=sec%60;return (m<10?"0":"")+m+":"+(s<10?"0":"")+s;}
+
+/* Build the chapter <option> list for a given <select>. */
+function chapterOptions(){
+  const chaps=[...new Set(QUESTIONS.map(q=>q.chapter))];
+  let html='<option value="all">Toàn chiến tuyến — tất cả các chương ('+QUESTIONS.length+')</option>';
+  chaps.forEach(c=>{
+    const n=QUESTIONS.filter(q=>q.chapter===c).length;
+    html+=`<option value="${c.replace(/"/g,'&quot;')}">${escapeHtml(c)} (${n})</option>`;
+  });
+  return html;
+}
+
+/* =====================================================================
+   BATTLE BOARD — "Chiến tuyến" (advance-the-general)
+   Hooks into the EXISTING scoring; no separate game engine.
+   · Study: a session streak of consecutive-correct answers moves 帥 toward 將.
+     Each correct = +1 step (advance + gold spark); wrong = streak→0, 帥 retreats.
+     Reaching 將 (streak == BATTLE_STEPS) fires "Phá trận!" — gold burst + 勝 flash,
+     increments lifetime wins (cak.wins), then resets the streak.
+   · Exam: 帥 advances by answered-progress (correctness hidden until submit).
+   Positions are % left within the 6%..94% travel band; transform-only animation.
+   ===================================================================== */
+const BF_MIN=6, BF_MAX=94;                    // % travel band (matches CSS)
+function bfPos(frac){ return BF_MIN + (BF_MAX-BF_MIN)*Math.max(0,Math.min(1,frac)); }
+
+/* Study board: place 帥 from the current streak (0..BATTLE_STEPS).
+   All node lookups are guarded; #bfStatus / #bfStreak are updated via
+   textContent so neither node is ever destroyed across renders. */
+function renderBattlefield(animate){
+  const you=$("#genYou"); if(!you) return;
+  const frac = state.streak/BATTLE_STEPS;
+  you.style.left = bfPos(frac)+"%";
+  const bs=$("#bfStreak"); if(bs) bs.textContent = state.streak;
+  const ss=$("#streakStat"); if(ss) ss.textContent = state.streak;
+  const ws=$("#winsStat"); if(ws) ws.textContent = LS.wins;
+  const st=$("#bfStatus");
+  if(st) st.textContent = state.streak>=BATTLE_STEPS-2 ? "Sắp phá trận!" : "Khí thế";
+}
+function bfSpark(){
+  const sp=$("#bfSpark"), you=$("#genYou"); if(!sp||!you) return;
+  sp.style.left=you.style.left||(BF_MIN+"%");
+  sp.classList.remove("go"); void sp.offsetWidth; sp.classList.add("go");
+}
+/* Advance / retreat 帥 in response to an answer outcome. */
+function battleAdvance(){
+  state.streak++;
+  if(state.streak>=BATTLE_STEPS){ battleVictory(); return; }
+  renderBattlefield(true);
+  const you=$("#genYou");
+  if(you){ you.classList.remove("retreat"); void you.offsetWidth; you.classList.add("advance"); }
+  bfSpark();
+}
+function battleRetreat(){
+  state.streak=0;
+  renderBattlefield(true);
+  const you=$("#genYou");
+  if(you){ you.classList.remove("advance"); void you.offsetWidth; you.classList.add("retreat"); }
+}
+/* "Phá trận!" — line broken. Gold burst + 勝 flash, +1 lifetime win, reset streak. */
+function battleVictory(){
+  LS.wins++; LS.saveWins();
+  sfx.play("victory");   // gong/cymbal swell (+ long haptic if armed)
+  const you=$("#genYou"), foe=$("#genFoe"), vic=$("#bfVictory");
+  if(you) you.style.left = bfPos(1)+"%";
+  if(foe){ foe.classList.remove("topple"); void foe.offsetWidth; foe.classList.add("topple"); }
+  if(vic){ vic.classList.remove("show"); void vic.offsetWidth; vic.classList.add("show"); }
+  goldBurst($("#bfTrack"));
+  // brief reset back to the start line after the flourish
+  setTimeout(()=>{
+    state.streak=0;
+    if(foe) foe.classList.remove("topple");
+    renderBattlefield(false);
+    const y=$("#genYou"); if(y){ y.style.transition="none"; y.style.left=bfPos(0)+"%"; void y.offsetWidth; y.style.transition=""; }
+  },1300);
+  $("#winsStat").textContent=LS.wins;
+}
+/* Scatter gold particles from the center of a container (decorative). */
+function goldBurst(host){
+  if(!host) return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for(let i=0;i<14;i++){
+    const p=document.createElement("span");
+    p.className="bf-particle";
+    const ang=(Math.PI*2*i)/14, dist=40+Math.random()*46;
+    p.style.setProperty("--dx",(Math.cos(ang)*dist).toFixed(0)+"px");
+    p.style.setProperty("--dy",(Math.sin(ang)*dist).toFixed(0)+"px");
+    host.appendChild(p);
+    requestAnimationFrame(()=>p.classList.add("go"));
+    setTimeout(()=>p.remove(),950);
+  }
+}
+/* Exam board: place 帥 by answered-progress fraction. */
+function renderExamBattlefield(){
+  const you=$("#examGenYou"); if(!you) return;
+  const answeredN=exam.answers.filter(a=>a!==undefined).length;
+  const frac = exam.pool.length ? answeredN/exam.pool.length : 0;
+  you.style.left = bfPos(frac)+"%";
+  const st=$("#examBfStatus");
+  if(st) st.textContent = frac>=1 ? "Đã áp sát đại bản doanh — thu quân!" : "Tiến quân "+answeredN+"/"+exam.pool.length;
+}
+
+/* =====================================================================
+   SMART REVIEW — prioritized ordering (KISS, no SR library).
+   Bucket order:  never-seen (c+w==0)  ->  weak (w>c)  ->  rest.
+   Within buckets, least-recently-seen first (missing t = oldest).
+   ===================================================================== */
+function smartSort(list){
+  const bucket=q=>{const s=LS.stats[q.id]; if(!s||(s.c+s.w)===0)return 0; if(s.w>s.c)return 1; return 2;};
+  const seen=q=>{const s=LS.stats[q.id];return s&&s.t?s.t:0;};
+  return list.slice().sort((a,b)=>{
+    const ba=bucket(a),bb=bucket(b);
+    if(ba!==bb) return ba-bb;
+    return seen(a)-seen(b);                // older (smaller t) first
+  });
+}
+/* Count of questions still "due" within a scope: never-seen + weak. */
+function dueCount(list){
+  let n=0;
+  for(const q of list){const s=LS.stats[q.id]; if(!s||(s.c+s.w)===0||s.w>s.c) n++;}
+  return n;
+}
+
+/* =====================================================================
+   POOL BUILDING (study modes)
+   ===================================================================== */
+function scopeList(){
+  // A transient review set (e.g. "ôn câu sai" after an exam) overrides the
+  // normal filters — review exactly those questions, regardless of chapter.
+  if(state.reviewIds) return QUESTIONS.filter(q=>state.reviewIds.has(q.id));
+  return QUESTIONS.filter(q=>{
+    if(state.chapter!=="all" && q.chapter!==state.chapter) return false;
+    if(state.onlyMarked && !LS.marked.has(q.id)) return false;
+    if(state.onlyWrong){ const s=LS.stats[q.id]; if(!s||s.w<=0) return false; }
+    return true;
+  });
+}
+function buildPool(){
+  let pool=scopeList();
+  if(state.smart) pool=smartSort(pool);          // smart order wins
+  else if(state.shuffle) pool=shuffleArr(pool.slice());
+  state.pool=pool; state.idx=0; state.answered={}; state.flashRevealed=-1;
+}
+
+/* =====================================================================
+   RENDER — quiz / flashcard
+   ===================================================================== */
+function render(){
+  const pool=state.pool;
+  $("#poolN").textContent=pool.length;
+  $("#markN").textContent=LS.marked.size;
+  $("#seenAll").textContent=Object.values(LS.stats).filter(s=>s.c+s.w>0).length;
+  $("#score").textContent=state.sessCorrect;
+  $("#answered").textContent=state.sessSeen;
+  $("#pct").textContent=state.sessSeen?Math.round(state.sessCorrect/state.sessSeen*100):0;
+  $("#dueN").textContent=dueCount(scopeList());
+  renderBattlefield(false);
+
+  const card=$("#card");
+  if(!pool.length){
+    card.classList.add("hidden");
+    if(!$("#noPool")){
+      const d=document.createElement("div");d.id="noPool";d.className="empty";
+      d.innerHTML='<span class="big">🪷</span>Chưa có chiêu nào khớp bộ lọc.<br>Hãy đổi chương hoặc bỏ bớt bộ lọc.';
+      $("#studyControls").appendChild(d);
+    }
+    $("#pos").textContent=0;$("#bar").style.width="0%";
+    return;
+  }
+  if($("#noPool")) $("#noPool").remove();
+  card.classList.remove("hidden");
+
+  const q=pool[state.idx];
+  $("#pos").textContent=state.idx+1;
+  $("#bar").style.width=((state.idx+1)/pool.length*100)+"%";
+
+  const s=LS.stats[q.id];
+  let tag=`<span>${escapeHtml(chapShort(q))} · Câu ${q.num}</span>`;
+  if(s&&s.c) tag+=`<span class="badge c">✅ ${s.c}</span>`;
+  if(s&&s.w) tag+=`<span class="badge w">❌ ${s.w}</span>`;
+  $("#qtag").innerHTML=tag;
+
+  const marked=LS.marked.has(q.id);
+  const star=$("#star");
+  star.textContent=marked?"★":"☆"; star.classList.toggle("on",marked); star.setAttribute("aria-pressed",marked);
+
+  $("#stem").textContent=q.stem;
+  const fb=$("#feedback"); fb.textContent=""; fb.className="feedback";
+
+  const chosen=state.answered[state.idx];
+  const reveal = state.mode==="flash" ? (state.flashRevealed===state.idx) : (chosen!==undefined);
+
+  const optsEl=$("#opts"); optsEl.innerHTML="";
+  q.options.forEach((opt,i)=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className="opt";
+    b.innerHTML=`<span class="lbl" data-letter="${LETTERS[i]}" aria-hidden="true">${PIECES[i]}</span><span class="txt"><span class="sr-letter">${LETTERS[i]}. </span>${escapeHtml(opt)}</span><span class="glyph" aria-hidden="true"></span>`;
+    if(reveal){
+      b.classList.add("locked");
+      const g=b.querySelector(".glyph");
+      if(i===q.answer){ b.classList.add("correct"); g.textContent="✓"; }
+      else if(i===chosen){ b.classList.add("wrong"); g.textContent="✗"; }
+    }else if(state.mode==="quiz"){
+      b.addEventListener("click",()=>choose(q,i));
+    }
+    optsEl.appendChild(b);
+  });
+
+  if(state.mode==="quiz" && chosen!==undefined){
+    const ok=chosen===q.answer;
+    fb.textContent = ok ? "✓ Chính xác — khí thế dâng cao!" : `✗ Sai rồi. Đáp án đúng: ${LETTERS[q.answer]}`;
+    fb.className="feedback "+(ok?"ok":"bad");
+  }
+
+  $("#prevBtn").disabled=state.idx===0;
+  $("#nextBtn").textContent = (state.mode==="flash" && !reveal) ? "👁 Hé lộ đáp án"
+      : (state.idx===pool.length-1?"Hoàn tất ✦":"Đề sau →");
+}
+
+function choose(q,i){
+  if(state.answered[state.idx]!==undefined) return;
+  state.answered[state.idx]=i;
+  const ok=i===q.answer;
+  LS.record(q.id, ok);
+  state.sessSeen++; if(ok) state.sessCorrect++;
+  sfx.play(ok ? "correct" : "wrong");   // blade cling / war-drum thud (+ haptics if armed)
+  // Battle board: a correct answer advances 帥; a wrong one breaks momentum.
+  if(ok) battleAdvance(); else battleRetreat();
+  saveSession();
+  render();
+}
+function next(){
+  if(state.mode==="flash" && state.flashRevealed!==state.idx){ state.flashRevealed=state.idx; render(); return; }
+  if(state.idx<state.pool.length-1){ state.idx++; state.flashRevealed=-1; render(); saveSession(); }
+}
+function prev(){ if(state.idx>0){ state.idx--; state.flashRevealed=-1; render(); saveSession(); } }
+function toggleStar(){
+  const q=state.pool[state.idx]; if(!q)return;
+  LS.marked.has(q.id)?LS.marked.delete(q.id):LS.marked.add(q.id);
+  LS.save(); render();
+}
+
+/* =====================================================================
+   SEARCH
+   ===================================================================== */
+function hl(text,kw){
+  const e=escapeHtml(text);
+  if(!kw) return e;
+  const re=new RegExp("("+kw.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi");
+  return e.replace(re,"<mark>$1</mark>");
+}
+function doSearch(){
+  const kw=$("#searchInput").value.trim();
+  const box=$("#searchResults");
+  if(kw.length<2){box.innerHTML='<div class="empty"><span class="big">🔍</span>Gõ ít nhất 2 ký tự để tra cứu trong bí kíp.</div>';return;}
+  const low=kw.toLowerCase();
+  const res=QUESTIONS.filter(q=>q.stem.toLowerCase().includes(low)||q.options.some(o=>o.toLowerCase().includes(low)));
+  if(!res.length){box.innerHTML='<div class="empty"><span class="big">🪶</span>Không tìm thấy chiêu nào khớp “'+escapeHtml(kw)+'”.</div>';return;}
+  box.innerHTML=res.slice(0,80).map(q=>`
+    <div class="result">
+      <div class="meta">${escapeHtml(chapShort(q))} · Câu ${q.num}</div>
+      <div class="stem">${hl(q.stem,kw)}</div>
+      <div class="ans"><span>✓</span><span>${LETTERS[q.answer]}. ${hl(q.options[q.answer],kw)}</span></div>
+    </div>`).join("")+(res.length>80?`<div class="empty">… và ${res.length-80} kết quả khác. Gõ cụ thể hơn để thu hẹp.</div>`:"");
+}
+
+/* =====================================================================
+   EXAM MODE (Thi thử)
+   ===================================================================== */
+const COUNT_PRESETS=[20,40,60,"all"];
+const TIME_PRESETS=[                       // value in minutes, 0 = unlimited
+  {v:15,l:"15 phút"},{v:30,l:"30 phút"},{v:45,l:"45 phút"},{v:0,l:"Không giới hạn"}
+];
+const exam = {
+  scope:"all", count:20, timeMin:0,
+  pool:[], answers:[], flags:new Set(),
+  idx:0, startTs:0, remaining:0, timerId:null, active:false,
+};
+
+function buildExamSetup(){
+  $("#examChapter").innerHTML=chapterOptions();
+  // count segments
+  $("#examCountRow").innerHTML=COUNT_PRESETS.map(c=>{
+    const lab=c==="all"?"Tất cả":(c+" câu");
+    return `<button class="seg" type="button" data-count="${c}" aria-pressed="${c===exam.count}">${lab}</button>`;
+  }).join("");
+  // time segments
+  $("#examTimeRow").innerHTML=TIME_PRESETS.map(t=>
+    `<button class="seg" type="button" data-time="${t.v}" aria-pressed="${t.v===exam.timeMin}">${t.l}</button>`).join("");
+
+  $("#examCountRow").querySelectorAll(".seg").forEach(b=>b.onclick=()=>{
+    exam.count = b.dataset.count==="all" ? "all" : +b.dataset.count;
+    $$("#examCountRow .seg").forEach(x=>x.setAttribute("aria-pressed", x===b));
+  });
+  $("#examTimeRow").querySelectorAll(".seg").forEach(b=>b.onclick=()=>{
+    exam.timeMin=+b.dataset.time;
+    $$("#examTimeRow .seg").forEach(x=>x.setAttribute("aria-pressed", x===b));
+  });
+}
+
+function startExam(){
+  exam.scope=$("#examChapter").value;
+  let src=QUESTIONS.filter(q=>exam.scope==="all"||q.chapter===exam.scope);
+  src=shuffleArr(src.slice());
+  const n = exam.count==="all" ? src.length : Math.min(exam.count, src.length);
+  exam.pool=src.slice(0,n);
+  exam.answers=new Array(n).fill(undefined);
+  exam.flags=new Set();
+  exam.idx=0; exam.active=true; exam.startTs=Date.now();
+
+  $("#examSetup").classList.add("hidden");
+  $("#examResult").classList.add("hidden");
+  $("#examRun").classList.remove("hidden");
+  $("#examTotalN").textContent=n;
+
+  // timer
+  clearInterval(exam.timerId);
+  const timerEl=$("#examTimer");
+  if(exam.timeMin>0){
+    exam.remaining=exam.timeMin*60;
+    timerEl.classList.remove("hidden");
+    updateTimer();
+    exam.timerId=setInterval(()=>{
+      exam.remaining--; updateTimer();
+      if(exam.remaining<=0){ clearInterval(exam.timerId); submitExam(true); }
+    },1000);
+  }else{
+    timerEl.classList.add("hidden");
+  }
+  renderExamJump(); renderExam();
+}
+function updateTimer(){
+  $("#timerText").textContent=fmtTime(Math.max(0,exam.remaining));
+  $("#examTimer").classList.toggle("warn", exam.remaining<=60);
+}
+function renderExamJump(){
+  const grid=$("#examJump"); grid.innerHTML="";
+  exam.pool.forEach((q,i)=>{
+    const c=document.createElement("button");
+    c.type="button"; c.className="jcell";
+    c.textContent=i+1;
+    if(exam.answers[i]!==undefined) c.classList.add("answered");
+    if(i===exam.idx) c.classList.add("cur");
+    if(exam.flags.has(i)) c.classList.add("flag");
+    c.setAttribute("aria-label","Câu "+(i+1)+(exam.answers[i]!==undefined?" (đã trả lời)":""));
+    c.onclick=()=>{exam.idx=i;renderExam();renderExamJump();};
+    grid.appendChild(c);
+  });
+}
+function renderExam(){
+  const q=exam.pool[exam.idx];
+  const answeredN=exam.answers.filter(a=>a!==undefined).length;
+  $("#examAnsweredN").textContent=answeredN;
+  $("#examQtag").innerHTML=`<span>${escapeHtml(chapShort(q))} · Câu ${exam.idx+1}/${exam.pool.length}</span>`;
+  $("#examStem").textContent=q.stem;
+
+  const marked=LS.marked.has(q.id);
+  const star=$("#examStar");
+  star.textContent=marked?"★":"☆"; star.classList.toggle("on",marked); star.setAttribute("aria-pressed",marked);
+
+  const optsEl=$("#examOpts"); optsEl.innerHTML="";
+  q.options.forEach((opt,i)=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className="opt"+(exam.answers[exam.idx]===i?" sel":"");
+    b.innerHTML=`<span class="lbl" data-letter="${LETTERS[i]}" aria-hidden="true">${PIECES[i]}</span><span class="txt"><span class="sr-letter">${LETTERS[i]}. </span>${escapeHtml(opt)}</span><span class="glyph" aria-hidden="true"></span>`;
+    b.addEventListener("click",()=>{
+      exam.answers[exam.idx]= (exam.answers[exam.idx]===i? undefined : i); // tap again to clear
+      renderExam(); renderExamJump();
+    });
+    optsEl.appendChild(b);
+  });
+  $("#examPrev").disabled=exam.idx===0;
+  $("#examNext").disabled=exam.idx===exam.pool.length-1;
+  renderExamBattlefield();
+}
+function examStar(){
+  const q=exam.pool[exam.idx]; if(!q)return;
+  LS.marked.has(q.id)?LS.marked.delete(q.id):LS.marked.add(q.id);
+  LS.save(); renderExam();
+}
+
+function submitExam(auto){
+  const unanswered=exam.answers.filter(a=>a===undefined).length;
+  if(!auto && unanswered>0){
+    if(!confirm("Còn "+unanswered+" câu chưa trả lời. Nộp bài luôn?")) return;
+  }
+  clearInterval(exam.timerId);
+  exam.active=false;
+  const timeTaken = exam.timeMin>0 ? (exam.timeMin*60 - Math.max(0,exam.remaining)) : Math.round((Date.now()-exam.startTs)/1000);
+
+  // grade + feed global stats (powers "Hay sai" + smart review)
+  let correct=0; const byChap={}; const wrongIds=[];
+  exam.pool.forEach((q,i)=>{
+    const ch=chapShort(q);
+    byChap[ch]=byChap[ch]||{c:0,n:0};
+    byChap[ch].n++;
+    const a=exam.answers[i];
+    const ok = a===q.answer;
+    if(a!==undefined){ LS.record(q.id, ok); }     // only graded if attempted
+    if(ok){ correct++; byChap[ch].c++; } else { wrongIds.push(q.id); }
+  });
+
+  renderExamResult(correct, timeTaken, byChap, wrongIds);
+}
+
+function renderExamResult(correct, timeTaken, byChap, wrongIds){
+  const N=exam.pool.length;
+  const pct=N?Math.round(correct/N*100):0;
+  const box=$("#examResult");
+  $("#examRun").classList.add("hidden");
+  box.classList.remove("hidden");
+
+  const chapRows=Object.entries(byChap).map(([name,o])=>{
+    const p=o.n?Math.round(o.c/o.n*100):0;
+    return `<div class="row"><span class="name">${escapeHtml(name)}</span>
+      <span class="meter"><i style="width:${p}%"></i></span>
+      <span class="frac">${o.c}/${o.n}</span></div>`;
+  }).join("");
+
+  const reviewRows=exam.pool.map((q,i)=>{
+    const a=exam.answers[i];
+    const ok=a===q.answer;
+    const yourTxt = a===undefined ? "— (bỏ trống)" : `${LETTERS[a]}. ${escapeHtml(q.options[a])}`;
+    return `<div class="review-item ${ok?'':'bad'}">
+      <div class="rmeta"><span>${escapeHtml(chapShort(q))} · Câu ${i+1}</span><span>${ok?'✓ Đúng':'✗ Sai'}</span></div>
+      <div class="rstem">${escapeHtml(q.stem)}</div>
+      ${ok?'' : `<div class="ln you"><span class="k">Bạn chọn:</span><span>${yourTxt}</span></div>`}
+      <div class="ln cor"><span class="k">Đáp án:</span><span>${LETTERS[q.answer]}. ${escapeHtml(q.options[q.answer])}</span></div>
+    </div>`;
+  }).join("");
+
+  // Frame the outcome as a battle using the EXISTING pct tiers.
+  const win  = pct>=80;
+  const hold = !win && pct>=50;
+  const verdict = win  ? {glyph:"勝", cls:"win",  title:"🏆 Phá đại bản doanh — ĐẠI THẮNG!"}
+                : hold ? {glyph:"和", cls:"hold", title:"⚔️ Cầm cự — trận hoà"}
+                       : {glyph:"退", cls:"loss", title:"📿 Rút quân — cần khổ luyện"};
+
+  box.innerHTML=`
+    <div class="panel">
+      <div class="battle-verdict">
+        <div class="stamp ${verdict.cls}" aria-hidden="true">${verdict.glyph}</div>
+        <h2>${verdict.title}</h2>
+      </div>
+      <div class="score-ring" style="--p:${pct}"><div class="inner">
+        <div class="pct">${pct}%</div><div class="lab">Chiến tích</div></div></div>
+      <div class="res-meta">
+        <span class="pill">Hạ địch <b>${correct}</b>/${N}</span>
+        <span class="pill">Thời gian <b>${fmtTime(timeTaken)}</b></span>
+        <span class="pill">Thất thủ <b>${N-correct}</b></span>
+      </div>
+      <div class="chap-break">
+        <div class="section-title">Chiến công theo mặt trận</div>
+        ${chapRows}
+      </div>
+      <div class="nav">
+        <button class="btn" id="examRetry" type="button">↺ Tái chiến</button>
+        <button class="btn primary" id="examReviewWrong" type="button" ${wrongIds.length?'':'disabled'}>📿 Ôn ${wrongIds.length} chiến đề sai</button>
+      </div>
+    </div>
+    <div class="section-title">Soát lại toàn trận</div>
+    ${reviewRows}
+  `;
+  $("#examRetry").onclick=()=>{ box.classList.add("hidden"); $("#examSetup").classList.remove("hidden"); };
+  $("#examReviewWrong").onclick=()=>{ if(wrongIds.length) jumpToWrongPool(wrongIds); };
+  window.scrollTo({top:0,behavior:"smooth"});
+  // Victory flourish: gong swell + gold particle burst around the seal stamp.
+  if(win){ sfx.play("victory"); const stamp=box.querySelector(".battle-verdict .stamp"); if(stamp) setTimeout(()=>goldBurst(stamp),250); }
+}
+
+/* Review just this exam's wrong questions in Quiz mode, weakest-first.
+   Uses a transient in-memory set so it does NOT touch the user's saved
+   "đánh dấu" stars; any chapter/filter change clears it. */
+function jumpToWrongPool(ids){
+  state.reviewIds=new Set(ids);
+  state.onlyMarked=false; state.onlyWrong=false; state.shuffle=false; state.smart=true;
+  syncChips();
+  setMode("quiz");
+}
+
+/* =====================================================================
+   THEME
+   ===================================================================== */
+function applyTheme(t){
+  document.documentElement.setAttribute("data-theme",t);
+  $("#themeBtn").textContent = t==="dark" ? "🌙" : "☀️";
+  $("#themeBtn").setAttribute("aria-label", t==="dark"?"Chuyển sang giao diện sáng":"Chuyển sang giao diện tối");
+  const meta=document.querySelector('meta[name=theme-color]'); if(meta) meta.content = t==="dark"?"#170d0b":"#efe1c2";
+}
+function toggleTheme(){
+  const cur=document.documentElement.getAttribute("data-theme");
+  const next=cur==="dark"?"light":"dark";
+  localStorage.setItem("cak.theme",next); applyTheme(next);
+}
+
+/* =====================================================================
+   MODE SWITCHING
+   ===================================================================== */
+function syncChips(){
+  $("#cShuffle").setAttribute("aria-pressed",state.shuffle);
+  $("#cMarked").setAttribute("aria-pressed",state.onlyMarked);
+  $("#cWrong").setAttribute("aria-pressed",state.onlyWrong);
+  $("#cSmart").setAttribute("aria-pressed",state.smart);
+}
+function setMode(m){
+  state.mode=m; state.flashRevealed=-1;
+  $$(".tabs button").forEach(b=>b.setAttribute("aria-selected", b.dataset.mode===m));
+  const study = (m==="quiz"||m==="flash");
+  $("#studyControls").classList.toggle("hidden", !study);
+  $("#searchPanel").classList.toggle("hidden", m!=="search");
+  $("#examPanel").classList.toggle("hidden", m!=="exam");
+  $("#scoreWrap").style.display = m==="quiz" ? "" : "none";
+
+  if(m==="search"){ doSearch(); $("#searchInput").focus(); }
+  else if(m==="exam"){
+    if(!exam.active){ $("#examSetup").classList.remove("hidden"); $("#examRun").classList.add("hidden"); $("#examResult").classList.add("hidden"); }
+  }
+  else { buildPool(); render(); }
+  saveSession();   // remember the chosen mode (exam is intentionally NOT persisted by saveSession)
+}
+
+/* =====================================================================
+   WIRE-UP
+   ===================================================================== */
+function chipToggle(el, key, render2){
+  const fn=()=>{ state.reviewIds=null; state[key]=!state[key]; el.setAttribute("aria-pressed",state[key]);
+    if(key==="smart" && state.smart) state.shuffle=false, $("#cShuffle").setAttribute("aria-pressed",false);
+    if(key==="shuffle" && state.shuffle) state.smart=false, $("#cSmart").setAttribute("aria-pressed",false);
+    render2(); };
+  el.addEventListener("click",fn);
+  el.addEventListener("keydown",e=>{ if(e.key===" "||e.key==="Enter"){e.preventDefault();fn();} });
+}
+
+function init(){
+  $("#total").textContent=QUESTIONS.length;
+  $("#chapter").innerHTML=chapterOptions();
+  buildExamSetup();
+
+  // Theme: "Sơn mài đêm trận" (lacquer night, dark) is the signature look, so it's
+  // the default for first-time visitors; a saved choice from the toggle always wins.
+  const saved=localStorage.getItem("cak.theme");
+  applyTheme(saved==="light"||saved==="dark" ? saved : "dark");
+  $("#themeBtn").addEventListener("click",toggleTheme);
+
+  // Battle sound + haptics — default OFF, persisted to cak.sound. Toggling ON is a
+  // user gesture, so it arms (creates/resumes) the AudioContext per autoplay policy.
+  sfx.setOn(sfx.on);   // sync button glyph/aria-pressed to the saved (default off) state
+  $("#soundBtn").addEventListener("click",()=>sfx.toggle());
+
+  // tabs
+  $$(".tabs button").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+
+  // study controls
+  const refresh=()=>{buildPool();render();};
+  $("#chapter").addEventListener("change",e=>{state.reviewIds=null;state.chapter=e.target.value;refresh();saveSession();});
+  chipToggle($("#cShuffle"),"shuffle",refresh);
+  chipToggle($("#cMarked"),"onlyMarked",refresh);
+  chipToggle($("#cWrong"),"onlyWrong",refresh);
+  chipToggle($("#cSmart"),"smart",refresh);
+  $("#prevBtn").addEventListener("click",prev);
+  $("#nextBtn").addEventListener("click",next);
+  $("#star").addEventListener("click",toggleStar);
+  $("#resetBtn").addEventListener("click",()=>{
+    if(confirm("Rút quân về số 0 — xoá toàn bộ chiến công, thống kê và câu đánh dấu?")){
+      localStorage.removeItem("cak.marked");localStorage.removeItem("cak.stats");localStorage.removeItem("cak.wins");
+      localStorage.removeItem("cak.session");
+      LS.marked=new Set();LS.stats={};LS.wins=0;
+      state.sessSeen=0;state.sessCorrect=0;state.streak=0;state.reviewIds=null;
+      refresh();
+    }
+  });
+
+  // search
+  $("#searchInput").addEventListener("input",()=>{doSearch();saveSession();});
+
+  // exam
+  $("#examStart").addEventListener("click",startExam);
+  $("#examSubmit").addEventListener("click",()=>submitExam(false));
+  $("#examPrev").addEventListener("click",()=>{if(exam.idx>0){exam.idx--;renderExam();renderExamJump();}});
+  $("#examNext").addEventListener("click",()=>{if(exam.idx<exam.pool.length-1){exam.idx++;renderExam();renderExamJump();}});
+  $("#examStar").addEventListener("click",examStar);
+
+  // keyboard nav (study + exam, never in search)
+  document.addEventListener("keydown",e=>{
+    const tag=(e.target.tagName||"").toLowerCase();
+    if(tag==="input"||tag==="select"||tag==="textarea") return;
+    if(state.mode==="search") return;
+
+    if(state.mode==="exam" && exam.active){
+      if(e.key==="ArrowRight" && exam.idx<exam.pool.length-1){exam.idx++;renderExam();renderExamJump();}
+      else if(e.key==="ArrowLeft" && exam.idx>0){exam.idx--;renderExam();renderExamJump();}
+      else if(["1","2","3","4"].includes(e.key)){
+        const q=exam.pool[exam.idx],i=+e.key-1;
+        if(q&&i<q.options.length){ exam.answers[exam.idx]=(exam.answers[exam.idx]===i?undefined:i); renderExam();renderExamJump(); }
+      }
+      return;
+    }
+    if(state.mode==="quiz"||state.mode==="flash"){
+      if(e.key==="ArrowRight")next();
+      else if(e.key==="ArrowLeft")prev();
+      else if(["1","2","3","4"].includes(e.key) && state.mode==="quiz"){
+        const q=state.pool[state.idx]; if(q && state.answered[state.idx]===undefined) choose(q,+e.key-1);
+      }
+    }
+  });
+
+  syncChips();
+
+  // Build the default (quiz / all) view first so everything is wired & rendered,
+  // then quietly restore the last place if a valid session exists. Restoring last
+  // never touches the dark-default theme logic (already applied above) and falls
+  // back to the current default on any malformed / missing data.
+  buildPool(); render();
+  restoreSession();
+}
+
+/* Apply cak.session on top of the freshly-built default view. Defensive: any bad
+   field falls back to the default already on screen; never throws. */
+function restoreSession(){
+  const s=loadSession(); if(!s) return;
+  // chapter — only honor it if it still exists in the data set
+  if(s.chapter && (s.chapter==="all" || QUESTIONS.some(q=>q.chapter===s.chapter))){
+    state.chapter=s.chapter;
+    const sel=$("#chapter"); if(sel) sel.value=s.chapter;
+  }
+  if(s.mode==="search"){
+    if(s.term && $("#searchInput")) $("#searchInput").value=s.term;
+    setMode("search");          // builds the search view; focuses input
+    return;
+  }
+  // quiz | flash — switch mode (rebuilds pool for the restored chapter), then
+  // seek to the saved question id within the current pool order.
+  setMode(s.mode);
+  if(s.qid!=null){
+    const pos=state.pool.findIndex(q=>q.id===s.qid);
+    if(pos>=0){ state.idx=pos; render(); }
+  }
+}
+init();
+</script>
+</body>
+</html>
